@@ -1,9 +1,9 @@
 #EXTM3U
 #PLAYLIST:JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil - by source
 #NOTE:Identical streams to the main feed, grouped by upstream source. Sources that contributed nothing have no group.
-#GENERATED:2026-12-05T10:49:30.096Z
-#ENTRIES:745
-#CATALOGUES:19 sources contributed 745 streams
+#GENERATED:2026-12-05T20:35:27.026Z
+#ENTRIES:746
+#CATALOGUES:19 sources contributed 746 streams
 
 #EXTINF:-1 tvg-id="3StarTV" tvg-name="3 Star TV [HLS · TWC Tamil]" tvg-logo="https://www.ashokadigital.net/_next/image?url=https%3A%2F%2Flivetv.ashokadigital.net%2Fupload%2Flogo%2F1746107173_3%2520star%2520logo%2520png%2520copy.png&w=1080&q=75" group-title="TWC Tamil" tvg-language="Tamil" base-name="3 Star TV" stream-type="HLS" stream-source="TWC Tamil",3 Star TV [HLS · TWC Tamil]
 https://stream.onecloudlive.in/threestartv/threestarhd/index.m3u8
@@ -1643,7 +1643,7 @@ https://yupp-geo-us.keralive.workers.dev/020424/colorstamilus_1800/playlist.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=28cc7ab1093057648dc408417bb57d43:45d146719c37669b4ab7f700fe63e82f
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Discovery_Channel_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1796418006~exp=1796504406~acl=/*~hmac=f7667b203e495675a6834a99aec731379edc0cd2f037394ef0c26f52a1443dd7
+https://jiotvmblive.cdn.jio.com/bpk-tv/Discovery_Channel_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1796490010~exp=1796576410~acl=/*~hmac=2dea0e43b22701ee7036888e9fb6bf27c900e9261704c19ea60fa4ddc2a4fc9f
 
 #EXTINF:-1 tvg-id="" tvg-name="deiveegam tv [HLS · JioTV+ 16]" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790782567_Glossy Golden Tamil Temple Emblem.png" group-title="JioTV+ 16" tvg-language="Tamil" base-name="deiveegam tv" stream-type="HLS" stream-source="JioTV+ 16",deiveegam tv [HLS · JioTV+ 16]
 https://app.ashokadigital.net/app/6196d7ff/index.m3u8
@@ -1670,7 +1670,7 @@ https://login.bheem.tv/bpk-tv/22348/output/index.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=531467efbbf156d793766adfe62d6a26:3e4eef5502a6da48b91894c33310ea93
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/J_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1796418006~exp=1796504406~acl=/*~hmac=f7667b203e495675a6834a99aec731379edc0cd2f037394ef0c26f52a1443dd7
+https://jiotvmblive.cdn.jio.com/bpk-tv/J_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1796490010~exp=1796576410~acl=/*~hmac=2dea0e43b22701ee7036888e9fb6bf27c900e9261704c19ea60fa4ddc2a4fc9f
 
 #EXTINF:-1 tvg-id="420" tvg-name="Jaya Max [DASH · ClearKey · JioTV+ 16]" tvg-logo="https://tatalogo.pages.dev/199.png" group-title="JioTV+ 16" tvg-language="Tamil" base-name="Jaya Max" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 16",Jaya Max [DASH · ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1681,7 +1681,7 @@ https://login.bheem.tv/bpk-tv/22374/output/index.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=77a09b13abd85e6eb893529d3688a624:04af864de7da1c053895909d3ff18003,52c48525fde05957bede6c19376af353:023f959ad0852ead9942d13ceeac600b
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Jaya_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1796418006~exp=1796504406~acl=/*~hmac=f7667b203e495675a6834a99aec731379edc0cd2f037394ef0c26f52a1443dd7
+https://jiotvmblive.cdn.jio.com/bpk-tv/Jaya_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1796490010~exp=1796576410~acl=/*~hmac=2dea0e43b22701ee7036888e9fb6bf27c900e9261704c19ea60fa4ddc2a4fc9f
 
 #EXTINF:-1 tvg-id="419" tvg-name="Jaya TV HD [DASH · ClearKey · JioTV+ 16]" tvg-logo="https://tatalogo.pages.dev/708.png" group-title="JioTV+ 16" tvg-language="Tamil" base-name="Jaya TV HD" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 16",Jaya TV HD [DASH · ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1695,7 +1695,7 @@ https://hlsstream.olidigital.in/jjtvnewstamil/jjtvnewstamil/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b9529fa50557513b8dfeca685178e8c6:3ba9d7fec1db0022b75f882a4c68807f,7b081c76dcc05a83a7133e37f68ff1ee:6c3d7dbe7e80afccf7027e7c54c7be1e
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Jothi_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1796418006~exp=1796504406~acl=/*~hmac=f7667b203e495675a6834a99aec731379edc0cd2f037394ef0c26f52a1443dd7
+https://jiotvmblive.cdn.jio.com/bpk-tv/Jothi_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1796490010~exp=1796576410~acl=/*~hmac=2dea0e43b22701ee7036888e9fb6bf27c900e9261704c19ea60fa4ddc2a4fc9f
 
 #EXTINF:-1 tvg-id="ME24Tamil" tvg-name="ME24 Tamil [HLS · JioTV+ 16]" tvg-logo="https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/ME24Tamil.png" group-title="JioTV+ 16" tvg-language="Tamil" base-name="ME24 Tamil" stream-type="HLS" stream-source="JioTV+ 16",ME24 Tamil [HLS · JioTV+ 16]
 https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8
@@ -1707,7 +1707,7 @@ https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-q6b5i9hiuzgr7.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=03695daf557c50ad8e34bec0bf5a1119:c55f1b21cea2377fa5b023534b016f90,3f5db311535350c9a719b5b143ee5891:f77c15699924f37ffe98e0eac8a1b05f
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_News_24x7_MOB/WDVLive/index.mpd?__hdnea__=st=1796418006~exp=1796504406~acl=/*~hmac=f7667b203e495675a6834a99aec731379edc0cd2f037394ef0c26f52a1443dd7
+https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_News_24x7_MOB/WDVLive/index.mpd?__hdnea__=st=1796490010~exp=1796576410~acl=/*~hmac=2dea0e43b22701ee7036888e9fb6bf27c900e9261704c19ea60fa4ddc2a4fc9f
 
 #EXTINF:-1 tvg-id="SelvaTamilTV" tvg-name="Selva Tamil TV [DASH · JioTV+ 16]" tvg-logo="https://play-lh.googleusercontent.com/DzEobB1q02UpgqXpng4DebsPDTQ1bH_jpLfhEr_plkPrDBBPpR5_jvJDq15VAPAanVIwnh5MYLuH8wgc5mUt=w512-h960-rw" group-title="JioTV+ 16" tvg-language="Tamil" base-name="Selva Tamil TV" stream-type="DASH" stream-source="JioTV+ 16",Selva Tamil TV [DASH · JioTV+ 16]
 https://stream.sscloud7.in/live/selvatamiltv/index.mpd
@@ -1747,7 +1747,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5609/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fedc939f3c6b52c782d20b0a459d6ac6:5c03dfa28b790cdda468a01a1da7873c
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyVizha_MOB/WDVLive/index.mpd?__hdnea__=st=1796418006~exp=1796504406~acl=/*~hmac=f7667b203e495675a6834a99aec731379edc0cd2f037394ef0c26f52a1443dd7
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyVizha_MOB/WDVLive/index.mpd?__hdnea__=st=1796490010~exp=1796576410~acl=/*~hmac=2dea0e43b22701ee7036888e9fb6bf27c900e9261704c19ea60fa4ddc2a4fc9f
 
 #EXTINF:-1 tvg-id="" tvg-name="Sooriyan Tv [HLS · JioTV+ 16]" tvg-logo="https://tataprime.files.wordpress.com/2024/03/20240319_2154502881783542987072490.png" group-title="JioTV+ 16" tvg-language="Tamil" base-name="Sooriyan Tv" stream-type="HLS" stream-source="JioTV+ 16",Sooriyan Tv [HLS · JioTV+ 16]
 https://183.giatvcdn.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8
@@ -1898,7 +1898,7 @@ https://stream.onecloudlive.in/thangamtv/thangamtvhd/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cf6ced63e3985712bfac07d09f21f2d6:703e7ab711207c756355edf6c38d96cc
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Travel_XP_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1796418006~exp=1796504406~acl=/*~hmac=f7667b203e495675a6834a99aec731379edc0cd2f037394ef0c26f52a1443dd7
+https://jiotvmblive.cdn.jio.com/bpk-tv/Travel_XP_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1796490010~exp=1796576410~acl=/*~hmac=2dea0e43b22701ee7036888e9fb6bf27c900e9261704c19ea60fa4ddc2a4fc9f
 
 #EXTINF:-1 tvg-id="VTamizh" tvg-name="V Tamizh [HLS · JioTV+ 16]" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1734235815_WhatsApp_Image_2024-12-15_at_8.10.00_AM-removebg-preview.png" group-title="JioTV+ 16" tvg-language="Tamil" base-name="V Tamizh" stream-type="HLS" stream-source="JioTV+ 16",V Tamizh [HLS · JioTV+ 16]
 https://app.ashokadigital.net/app/89c09acf/index.m3u8
@@ -1921,7 +1921,7 @@ https://livetv.hotstar.com/mp1/gec-india-1540068340/fcf299d934c2434b812dbf26d163
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b7c26f031a5518983e34d269f7f9218:acfb670c15004a1b11c5d3dd33dad027
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Vijay_Takkar_MOB/WDVLive/index.mpd?__hdnea__=st=1796418006~exp=1796504406~acl=/*~hmac=f7667b203e495675a6834a99aec731379edc0cd2f037394ef0c26f52a1443dd7
+https://jiotvmblive.cdn.jio.com/bpk-tv/Vijay_Takkar_MOB/WDVLive/index.mpd?__hdnea__=st=1796490010~exp=1796576410~acl=/*~hmac=2dea0e43b22701ee7036888e9fb6bf27c900e9261704c19ea60fa4ddc2a4fc9f
 
 #EXTINF:-1 tvg-id="Willow.us" tvg-name="Willow Cricket [HLS · JioTV+ 16]" tvg-logo="https://i.postimg.cc/RFNMQVQM/j-Na-Ow-Lv-R-400x400-photoaidcom-cropped.png" group-title="JioTV+ 16" tvg-language="English" base-name="Willow Cricket" stream-type="HLS" stream-source="JioTV+ 16",Willow Cricket [HLS · JioTV+ 16]
 https://p4kp.rjmbts.workers.dev/15521.m3u8
@@ -2913,6 +2913,40 @@ https://livestream3.sunnxt.com/491c99fb6d0c49e88e6349170d890a2f/SunNewsB_IN_inde
 #EXTVLCOPT:http-origin=https://www.jiotv.com
 https://livestream2.sunnxt.com/19ee29194c4d4fc286c3e697362e60cd/SunTVHDB_IN_index.mpd
 
+#EXTINF:-1 tvg-id="" tvg-name="[BD] Sony Ten Cricket [HLS · Sports IPTV]" tvg-logo="https://assets-prod.services.toffeelive.com/f_png%2Cw_300%2Cq_85/ra2x_pQBrjBfS2_RWG9l/posters/795170c2-ec78-457e-9fa0-54a23d23361c.webp" group-title="Sports IPTV" tvg-language="English" base-name="[BD] Sony Ten Cricket" stream-type="HLS" stream-source="Sports IPTV",[BD] Sony Ten Cricket [HLS · Sports IPTV]
+https://bldcmprod-cdn.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[BD] Sony Ten Sports 1 HD [HLS · Sports IPTV]" tvg-logo="https://assets-prod.services.toffeelive.com/f_png%2Cw_300%2Cq_85/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports IPTV" tvg-language="English" base-name="[BD] Sony Ten Sports 1 HD" stream-type="HLS" stream-source="Sports IPTV",[BD] Sony Ten Sports 1 HD [HLS · Sports IPTV]
+https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[BD] Sony Ten Sports 5 HD [HLS · Sports IPTV]" tvg-logo="https://assets-prod.services.toffeelive.com/f_png%2Cw_300%2Cq_85/vi5n-JQBv9knK3AHqzTC/posters/d171fd4d-0369-4213-b0c5-e241974f5459.png" group-title="Sports IPTV" tvg-language="English" base-name="[BD] Sony Ten Sports 5 HD" stream-type="HLS" stream-source="Sports IPTV",[BD] Sony Ten Sports 5 HD [HLS · Sports IPTV]
+https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KTVSportPlus.sports" tvg-name="KTV Sport Plus [HLS · Sports IPTV]" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_ktv_sport_plus.jpg" group-title="Sports IPTV" tvg-language="Tamil" base-name="KTV Sport Plus" stream-type="HLS" stream-source="Sports IPTV",KTV Sport Plus [HLS · Sports IPTV]
+#EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
+https://ay-obiram.emonsa4.workers.dev/ktv-sport-plus.m3u8
+
+#EXTINF:-1 tvg-id="TenSports.pk" tvg-name="Ten Sports [HLS · Sports IPTV]" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png" group-title="Sports IPTV" tvg-language="English" base-name="Ten Sports" stream-type="HLS" stream-source="Sports IPTV",Ten Sports [HLS · Sports IPTV]
+https://live.incableinternet.com/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="TenSports.pk" tvg-name="Ten Sports [HLS · Sports IPTV] (2)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png" group-title="Sports IPTV" tvg-language="English" base-name="Ten Sports" stream-type="HLS" stream-source="Sports IPTV",Ten Sports [HLS · Sports IPTV] (2)
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Unbeaten Sports – Pluto TV [HLS · Sports IPTV]" tvg-logo="https://i.imgur.com/UAiv612.png" group-title="Sports IPTV" tvg-language="English" base-name="Unbeaten Sports – Pluto TV" stream-type="HLS" stream-source="Sports IPTV",Unbeaten Sports – Pluto TV [HLS · Sports IPTV]
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64c3b106dac71b00080a26d2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+
+#EXTINF:-1 tvg-id="Willow.us@SD" tvg-name="Willow [HLS · Sports IPTV]" tvg-logo="https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png" group-title="Sports IPTV" tvg-language="English" base-name="Willow" stream-type="HLS" stream-source="Sports IPTV",Willow [HLS · Sports IPTV]
+https://tvsen5.aynaott.com/willowhd/index.m3u8
+
+#EXTINF:-1 tvg-id="custom.willowsports2" tvg-name="Willow Sports 2 [HLS · Sports IPTV]" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/us-willow-sports-hd.png" group-title="Sports IPTV" tvg-language="English" base-name="Willow Sports 2" stream-type="HLS" stream-source="Sports IPTV",Willow Sports 2 [HLS · Sports IPTV]
+https://tvsen7.aynaott.com/Sports1/index.m3u8
+
+#EXTINF:-1 tvg-id="abfabaee-3898-4279-8645-3da5b0232867" tvg-name="Willow TV [HLS · Sports IPTV]" tvg-logo="https://s3.aynaott.com/storage/94a778ec3219f7eb54bdf1ee07a95788" group-title="Sports IPTV" tvg-language="English" base-name="Willow TV" stream-type="HLS" stream-source="Sports IPTV",Willow TV [HLS · Sports IPTV]
+https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7058af1b60fb3bcfd7f687bf5b7866aa
+
+#EXTINF:-1 tvg-id="abfabaee-3898-4279-8645-3da5b0232867" tvg-name="Willow TV [HLS · Sports IPTV] (2)" tvg-logo="https://s3.aynaott.com/storage/94a778ec3219f7eb54bdf1ee07a95788" group-title="Sports IPTV" tvg-language="English" base-name="Willow TV" stream-type="HLS" stream-source="Sports IPTV",Willow TV [HLS · Sports IPTV] (2)
+https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102658&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a9cdf8d7d3bacb7c8aea83611a6c3906
+
 #EXTINF:-1 tvg-id="" tvg-name="Angel TV India (720p) [HLS · Special]" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="Special" tvg-language="Tamil" base-name="Angel TV India (720p)" stream-type="HLS" stream-source="Special",Angel TV India (720p) [HLS · Special]
 https://cdn3.wowza.com/5/TDJ0aWNkNXFxWWta/angeltvcloud/ngrp:angelindia_all/playlist.m3u8
 
@@ -2942,36 +2976,6 @@ https://rtmp.smartstream.video/velichamtv/velichamtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="WILLOW CRICKET HD [HLS · Special]" tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Special" tvg-language="English" base-name="WILLOW CRICKET HD" stream-type="HLS" stream-source="Special",WILLOW CRICKET HD [HLS · Special]
 https://d1bz14289ojrvl.cloudfront.net/out/v1/828288b4f25c407189eb6104893fad9e/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[BD] Sony Ten Cricket [HLS · Sports IPTV]" tvg-logo="https://assets-prod.services.toffeelive.com/f_png%2Cw_300%2Cq_85/ra2x_pQBrjBfS2_RWG9l/posters/795170c2-ec78-457e-9fa0-54a23d23361c.webp" group-title="Sports IPTV" tvg-language="English" base-name="[BD] Sony Ten Cricket" stream-type="HLS" stream-source="Sports IPTV",[BD] Sony Ten Cricket [HLS · Sports IPTV]
-https://bldcmprod-cdn.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[BD] Sony Ten Sports 1 HD [HLS · Sports IPTV]" tvg-logo="https://assets-prod.services.toffeelive.com/f_png%2Cw_300%2Cq_85/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports IPTV" tvg-language="English" base-name="[BD] Sony Ten Sports 1 HD" stream-type="HLS" stream-source="Sports IPTV",[BD] Sony Ten Sports 1 HD [HLS · Sports IPTV]
-https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[BD] Sony Ten Sports 5 HD [HLS · Sports IPTV]" tvg-logo="https://assets-prod.services.toffeelive.com/f_png%2Cw_300%2Cq_85/vi5n-JQBv9knK3AHqzTC/posters/d171fd4d-0369-4213-b0c5-e241974f5459.png" group-title="Sports IPTV" tvg-language="English" base-name="[BD] Sony Ten Sports 5 HD" stream-type="HLS" stream-source="Sports IPTV",[BD] Sony Ten Sports 5 HD [HLS · Sports IPTV]
-https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TenSports.pk" tvg-name="Ten Sports [HLS · Sports IPTV]" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png" group-title="Sports IPTV" tvg-language="English" base-name="Ten Sports" stream-type="HLS" stream-source="Sports IPTV",Ten Sports [HLS · Sports IPTV]
-https://live.incableinternet.com/ten-sports/master.m3u8
-
-#EXTINF:-1 tvg-id="TenSports.pk" tvg-name="Ten Sports [HLS · Sports IPTV] (2)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png" group-title="Sports IPTV" tvg-language="English" base-name="Ten Sports" stream-type="HLS" stream-source="Sports IPTV",Ten Sports [HLS · Sports IPTV] (2)
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Unbeaten Sports – Pluto TV [HLS · Sports IPTV]" tvg-logo="https://i.imgur.com/UAiv612.png" group-title="Sports IPTV" tvg-language="English" base-name="Unbeaten Sports – Pluto TV" stream-type="HLS" stream-source="Sports IPTV",Unbeaten Sports – Pluto TV [HLS · Sports IPTV]
-https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64c3b106dac71b00080a26d2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-
-#EXTINF:-1 tvg-id="Willow.us@SD" tvg-name="Willow [HLS · Sports IPTV]" tvg-logo="https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png" group-title="Sports IPTV" tvg-language="English" base-name="Willow" stream-type="HLS" stream-source="Sports IPTV",Willow [HLS · Sports IPTV]
-https://tvsen5.aynaott.com/willowhd/index.m3u8
-
-#EXTINF:-1 tvg-id="custom.willowsports2" tvg-name="Willow Sports 2 [HLS · Sports IPTV]" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/us-willow-sports-hd.png" group-title="Sports IPTV" tvg-language="English" base-name="Willow Sports 2" stream-type="HLS" stream-source="Sports IPTV",Willow Sports 2 [HLS · Sports IPTV]
-https://tvsen7.aynaott.com/Sports1/index.m3u8
-
-#EXTINF:-1 tvg-id="abfabaee-3898-4279-8645-3da5b0232867" tvg-name="Willow TV [HLS · Sports IPTV]" tvg-logo="https://s3.aynaott.com/storage/94a778ec3219f7eb54bdf1ee07a95788" group-title="Sports IPTV" tvg-language="English" base-name="Willow TV" stream-type="HLS" stream-source="Sports IPTV",Willow TV [HLS · Sports IPTV]
-https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7058af1b60fb3bcfd7f687bf5b7866aa
-
-#EXTINF:-1 tvg-id="abfabaee-3898-4279-8645-3da5b0232867" tvg-name="Willow TV [HLS · Sports IPTV] (2)" tvg-logo="https://s3.aynaott.com/storage/94a778ec3219f7eb54bdf1ee07a95788" group-title="Sports IPTV" tvg-language="English" base-name="Willow TV" stream-type="HLS" stream-source="Sports IPTV",Willow TV [HLS · Sports IPTV] (2)
-https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102658&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a9cdf8d7d3bacb7c8aea83611a6c3906
 
 #EXTINF:-1 tvg-id="ten1.sonyliv" tvg-name="Sony Sports Ten 1 [HLS · Jo/Zoh]" tvg-logo="https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540" group-title="Jo/Zoh" tvg-language="English" base-name="Sony Sports Ten 1" stream-type="HLS" stream-source="Jo/Zoh",Sony Sports Ten 1 [HLS · Jo/Zoh]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
@@ -3074,11 +3078,11 @@ https://cdn-3.pishow.tv/live/1606/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Murasu TV [HLS · Kirubanandem]" tvg-logo="" group-title="Kirubanandem" tvg-language="Tamil" base-name="Murasu TV" stream-type="HLS" stream-source="Kirubanandem",Murasu TV [HLS · Kirubanandem]
 https://segment.yuppcdn.net/050522/murasu/playlist.m3u8
 
-#EXTINF:-1 tvg-id="1090557926_ENG" tvg-name="FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG] [HLS · SonyLIV 3]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg" group-title="SonyLIV 3" tvg-language="English" base-name="FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG]" stream-type="HLS" stream-source="SonyLIV 3",FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG] [HLS · SonyLIV 3]
-https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796510640~acl=/*~id=83900026807940854687340818974011~hmac=37631062eed4789c2d94f28b9d988d64292206d1d215e246f32b6c8e4d9496bc
+#EXTINF:-1 tvg-id="1090558025_ENG" tvg-name="UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG] [HLS · SonyLIV 3]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="SonyLIV 3" tvg-language="English" base-name="UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG]" stream-type="HLS" stream-source="SonyLIV 3",UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG] [HLS · SonyLIV 3]
+https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796545835~acl=/*~id=05368840178450289479984992153038~hmac=8725c4611423d52db4ae1113323189d1c2e484a799016f63732953cbde92ed03
 
-#EXTINF:-1 tvg-id="1090557919_ENG" tvg-name="Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG] [HLS · SonyLIV 3]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg" group-title="SonyLIV 3" tvg-language="English" base-name="Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]" stream-type="HLS" stream-source="SonyLIV 3",Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG] [HLS · SonyLIV 3]
-https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796510640~acl=/*~id=83900026807940854687340818974011~hmac=37631062eed4789c2d94f28b9d988d64292206d1d215e246f32b6c8e4d9496bc
+#EXTINF:-1 tvg-id="1090558025_TAM" tvg-name="UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM] [HLS · SonyLIV 3]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="SonyLIV 3" tvg-language="Tamil" base-name="UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM]" stream-type="HLS" stream-source="SonyLIV 3",UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM] [HLS · SonyLIV 3]
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796545835~acl=/*~id=05368840178450289479984992153038~hmac=8725c4611423d52db4ae1113323189d1c2e484a799016f63732953cbde92ed03
 
 #EXTINF:-1 tvg-id="" tvg-name="WILLOW SPORTS [DASH · ClearKey · Sportlink-wtf/Sport]" tvg-logo="https://i.ibb.co.com/G467bjBD/willowsp.png" group-title="Sportlink-wtf/Sport" tvg-language="English" base-name="WILLOW SPORTS" stream-type="DASH" stream-drm="ClearKey" stream-source="Sportlink-wtf/Sport",WILLOW SPORTS [DASH · ClearKey · Sportlink-wtf/Sport]
 #KODIPROP:inputstream.adaptive.license_type=clearkey

@@ -1,16 +1,16 @@
 # Current curated feed
 
-Generated 2026-12-05T10:49:30.096Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-05T20:35:27.026Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-745 stream options in `jash-live.m3u`: 666 Tamil channels, 0 Bigg Boss Tamil, 79 sports feeds.
-34 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-745 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
+746 stream options in `jash-live.m3u`: 667 Tamil channels, 0 Bigg Boss Tamil, 79 sports feeds.
+44 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+746 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
 | Tamil - Entertainment | 181 |
 | Tamil - News | 58 |
-| Tamil - Movies | 44 |
+| Tamil - Movies | 45 |
 | Tamil - Music | 39 |
 | Tamil - Kids | 31 |
 | Tamil - Comedy | 8 |
@@ -20,8 +20,8 @@ Generated 2026-12-05T10:49:30.096Z by `scripts/curate-live.mjs` — do not edit 
 | Tamil - General | 226 |
 | Sports - Star Sports - Tamil | 8 |
 | Sports - Star Sports - English | 19 |
-| Sports - Sony Sports - Tamil | 7 |
-| Sports - Sony Sports - English | 25 |
+| Sports - Sony Sports - Tamil | 8 |
+| Sports - Sony Sports - English | 24 |
 | Sports - FanCode - English | 2 |
 | Sports - Willow - English | 9 |
 | Sports - Ten Sports - English | 3 |
@@ -43,8 +43,8 @@ Generated 2026-12-05T10:49:30.096Z by `scripts/curate-live.mjs` — do not edit 
 | Pavish TV | 14 |
 | JioTV+ 28 | 13 |
 | JioTV+ 32 | 11 |
+| Sports IPTV | 11 |
 | Special | 10 |
-| Sports IPTV | 10 |
 | Jo/Zoh | 6 |
 | Jo/Zohplx | 5 |
 | Sportlink-wtf/Sports | 5 |
@@ -299,7 +299,7 @@ Generated 2026-12-05T10:49:30.096Z by `scripts/curate-live.mjs` — do not edit 
 - Thanthi TV (576p) [HLS · Tamil World]
 - Zee News Tamil [HLS · JioTV+ 16]
 
-### Tamil - Movies (44)
+### Tamil - Movies (45)
 
 - J Movies [DASH · ClearKey · JTV DRM]
 - J Movies [DASH · ClearKey · JioTV+ 20]
@@ -317,6 +317,7 @@ Generated 2026-12-05T10:49:30.096Z by `scripts/curate-live.mjs` — do not edit 
 - KTV HD [DASH · ClearKey · JTV DRM]
 - KTV News (1080p) [HLS · Tamil World]
 - KTV Sport (1080p) [HLS · Tamil World]
+- KTV Sport Plus [HLS · Sports IPTV]
 - KTV Sport Plus (1080p) [HLS · Tamil World]
 - Max Movies [HLS · TWC Tamil]
 - Raj Digital Plus [DASH · ClearKey · JTV DRM]
@@ -783,7 +784,7 @@ Generated 2026-12-05T10:49:30.096Z by `scripts/curate-live.mjs` — do not edit 
 - Star Sports Select 2 HD [DASH · ClearKey · JTV DRM]
 - Star Sports Select 2 HD [DASH · ClearKey · JioTV+ 20]
 
-### Sports - Sony Sports - Tamil (7)
+### Sports - Sony Sports - Tamil (8)
 
 - Sony LIV Sports 4 Tamil [DASH · JioTV+ 32]
 - Sony LIV Sports 4 Tamil [DASH · ClearKey · JTV DRM]
@@ -792,14 +793,13 @@ Generated 2026-12-05T10:49:30.096Z by `scripts/curate-live.mjs` — do not edit 
 - Sony Ten 4 HD Tamil [HLS · SmartIPTV Jio]
 - Sony Ten 4 Tamil [HLS · SmartIPTV Jio]
 - Sony Ten 4 Tamil [DASH · ClearKey · JioTV+]
+- UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM] [HLS · SonyLIV 3]
 
-### Sports - Sony Sports - English (25)
+### Sports - Sony Sports - English (24)
 
 - [BD] Sony Ten Cricket [HLS · Sports IPTV]
 - [BD] Sony Ten Sports 1 HD [HLS · Sports IPTV]
 - [BD] Sony Ten Sports 5 HD [HLS · Sports IPTV]
-- FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG] [HLS · SonyLIV 3]
-- Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG] [HLS · SonyLIV 3]
 - Sony Sports Ten 1 [HLS · Jo/Zoh]
 - Sony Sports Ten 1 HD [HLS · Jo/Zoh]
 - Sony Sports Ten 1 HD [HLS · JioTV+ 16]
@@ -820,6 +820,7 @@ Generated 2026-12-05T10:49:30.096Z by `scripts/curate-live.mjs` — do not edit 
 - SONY TEN 5 HD [HLS · SmartIPTV Jio]
 - SONY TEN Cricket [HLS · Sportlink-wtf/Sports]
 - SONY TEN Cricket [HLS · JioTV+ 16]
+- UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG] [HLS · SonyLIV 3]
 
 ### Sports - FanCode - English (2)
 
@@ -866,9 +867,9 @@ Generated 2026-12-05T10:49:30.096Z by `scripts/curate-live.mjs` — do not edit 
 | amazeyourself/tamil-local-iptv | static | 45 |
 | Vishvakumar/pavish-family-tv | static | 14 |
 | 3DFM07/smartiptv-api-JioTv.m3u8 | static | 33 |
-| iqbal8846/sports-iptv | static | 10 |
+| iqbal8846/sports-iptv | static | 11 |
 | kirubanandem/iptv_playlist | static | 2 |
-| maybetv/Jo/Zoh.m3u | github | 10 |
+| maybetv/Jo/Zoh.m3u | github | 15 |
 | maybetv/Jo/Zohplx.m3u | github | 5 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
@@ -877,11 +878,11 @@ Generated 2026-12-05T10:49:30.096Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ 16 (jiotv_16) | pinned | 82 |
 | JioTV+ 28 (jiotv_28) | pinned | 13 |
 | Special (special) | pinned | 12 |
-| Prime Sports 1 (prime_sports_one) | pinned | 3 |
+| Prime Sports 1 (prime_sports_one) | pinned | 8 |
 | JioTV+ (jiotv) | discovered | 35 |
 | JioTV+ 24 (jiotv_24) | discovered | 0 |
 | SonyLIV 3 (sonyliv_three) | discovered | 2 |
 
-Sources that returned nothing this run: 18 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 19 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.
