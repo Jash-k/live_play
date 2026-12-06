@@ -1,16 +1,16 @@
 [
   {
-    "name": "Armored MMA LIVE, Indianapolis IN",
-    "family": "Prime Sports",
+    "name": "Burnley Vs Preston North End F.c.",
+    "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
   {
-    "name": "Baltimore Blast at Lehigh Valley Spirits",
+    "name": "Burnley vs. Preston North End",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -20,7 +20,7 @@
     }
   },
   {
-    "name": "D1 Championship Game: Penn State vs. Southern Nazarene",
+    "name": "Burnley vs. Preston North End",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -60,17 +60,7 @@
     }
   },
   {
-    "name": "Fort Lewis at Colorado-Colorado Springs",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
-    }
-  },
-  {
-    "name": "Frost vs. Sea Lions",
+    "name": "Indian Racing Festival Round 6",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -80,7 +70,17 @@
     }
   },
   {
-    "name": "LIVE: Capitol.com Australian Open Day 4",
+    "name": "International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
+    }
+  },
+  {
+    "name": "International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -90,7 +90,7 @@
     }
   },
   {
-    "name": "Mississippi Valley State at Jackson State",
+    "name": "LIVE: F3X3 Africa Cup 2026 - Day Four",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -100,7 +100,17 @@
     }
   },
   {
-    "name": "NLL: Colorado Mammoth vs Las Vegas Desert Dogs",
+    "name": "LIVE: Nedbank Golf Challenge in honour of Gary Player Day 4",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
+    }
+  },
+  {
+    "name": "LIVE: Nedbank Golf Challenge in honour of Gary Player Day 4",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -110,52 +120,22 @@
     }
   },
   {
-    "name": "QMJHL Hockey: Baie-Comeau Drakkar vs Saint John Sea Dogs",
-    "family": "Prime Sports",
+    "name": "Muscat Thunderers Vs Yalla Shabab Giants",
+    "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
-    }
-  },
-  {
-    "name": "Regional Showdown, Match Play - Block 3",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
-    }
-  },
-  {
-    "name": "San Jose Barracuda vs. Texas Stars",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
   {
-    "name": "Snowball Derby at Five Flags Speedway",
-    "family": "Prime Sports",
+    "name": "Sharjah Warriorz Vs Mi Emirates",
+    "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
-    }
-  },
-  {
-    "name": "Snowball Derby at Five Flags Speedway",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
