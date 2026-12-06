@@ -1,9 +1,9 @@
 #EXTM3U
 #PLAYLIST:JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil - by source
 #NOTE:Identical streams to the main feed, grouped by upstream source. Sources that contributed nothing have no group.
-#GENERATED:2026-12-05T20:35:27.026Z
-#ENTRIES:746
-#CATALOGUES:19 sources contributed 746 streams
+#GENERATED:2026-12-06T03:17:01.823Z
+#ENTRIES:745
+#CATALOGUES:19 sources contributed 745 streams
 
 #EXTINF:-1 tvg-id="3StarTV" tvg-name="3 Star TV [HLS · TWC Tamil]" tvg-logo="https://www.ashokadigital.net/_next/image?url=https%3A%2F%2Flivetv.ashokadigital.net%2Fupload%2Flogo%2F1746107173_3%2520star%2520logo%2520png%2520copy.png&w=1080&q=75" group-title="TWC Tamil" tvg-language="Tamil" base-name="3 Star TV" stream-type="HLS" stream-source="TWC Tamil",3 Star TV [HLS · TWC Tamil]
 https://stream.onecloudlive.in/threestartv/threestarhd/index.m3u8
@@ -1759,43 +1759,43 @@ https://applelive.in/vasanthtv/vasanthtv/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd|Cookie="hdntl=exp=1796515276~acl=%2f*~id=38b43e7d4ca71314c04e49ba72838ac7~data=hdntl~hmac=1fd2c838470b16d2134bb07cd51f76ad7315d5ffa12cb6c14105024e6e1f78fc"
+https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd|Cookie="hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0"
 
 #EXTINF:-1 tvg-id="1715911" tvg-name="Star Sports 1 Tamil Digital [ClearKey · JioTV+ 16]" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e8fe964c8ac848b99e157aebfc0d3ff0/version/0/width/300/height/300/" group-title="JioTV+ 16" tvg-language="Tamil" base-name="Star Sports 1 Tamil Digital" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Sports 1 Tamil Digital [ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd|Cookie="hdntl=exp=1796515276~acl=%2f*~id=38b43e7d4ca71314c04e49ba72838ac7~data=hdntl~hmac=1fd2c838470b16d2134bb07cd51f76ad7315d5ffa12cb6c14105024e6e1f78fc"
+https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd|Cookie="hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0"
 
 #EXTINF:-1 tvg-id="1717365" tvg-name="Star Sports 2 Digital [ClearKey · JioTV+ 16]" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f9d93cd4a2d341ca8a0f3a1d39571e4f/version/0/width/300/height/300/" group-title="JioTV+ 16" tvg-language="English" base-name="Star Sports 2 Digital" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Sports 2 Digital [ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd|Cookie="hdntl=exp=1796515276~acl=%2f*~id=38b43e7d4ca71314c04e49ba72838ac7~data=hdntl~hmac=1fd2c838470b16d2134bb07cd51f76ad7315d5ffa12cb6c14105024e6e1f78fc"
+https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd|Cookie="hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0"
 
 #EXTINF:-1 tvg-id="1717367" tvg-name="Star Sports 2 Tamil Digital [ClearKey · JioTV+ 16]" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/95b018e35acc4331847f05f9b6aa5f4f/version/0/width/300/height/300/" group-title="JioTV+ 16" tvg-language="Tamil" base-name="Star Sports 2 Tamil Digital" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Sports 2 Tamil Digital [ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd|Cookie="hdntl=exp=1796515276~acl=%2f*~id=38b43e7d4ca71314c04e49ba72838ac7~data=hdntl~hmac=1fd2c838470b16d2134bb07cd51f76ad7315d5ffa12cb6c14105024e6e1f78fc"
+https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd|Cookie="hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0"
 
 #EXTINF:-1 tvg-id="1717371" tvg-name="Star Sports Select 1 Digital [ClearKey · JioTV+ 16]" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6e2291038aad4041971877fc769e4f75/version/0/width/300/height/300/" group-title="JioTV+ 16" tvg-language="English" base-name="Star Sports Select 1 Digital" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Sports Select 1 Digital [ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd|Cookie="hdntl=exp=1796515276~acl=%2f*~id=38b43e7d4ca71314c04e49ba72838ac7~data=hdntl~hmac=1fd2c838470b16d2134bb07cd51f76ad7315d5ffa12cb6c14105024e6e1f78fc"
+https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd|Cookie="hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0"
 
 #EXTINF:-1 tvg-id="1717372" tvg-name="Star Sports Select 2 Digital [ClearKey · JioTV+ 16]" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6cb2a8e0927d4bdc96d1ef7b7fe1763f/version/0/width/300/height/300/" group-title="JioTV+ 16" tvg-language="English" base-name="Star Sports Select 2 Digital" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Sports Select 2 Digital [ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd|Cookie="hdntl=exp=1796515276~acl=%2f*~id=38b43e7d4ca71314c04e49ba72838ac7~data=hdntl~hmac=1fd2c838470b16d2134bb07cd51f76ad7315d5ffa12cb6c14105024e6e1f78fc"
+https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd|Cookie="hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0"
 
 #EXTINF:-1 tvg-id="1715639" tvg-name="Star Vijay Digital [ClearKey · JioTV+ 16]" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/88ca480c06c24f359dc47329924ea1f7/version/0/width/300/height/300/" group-title="JioTV+ 16" tvg-language="Tamil" base-name="Star Vijay Digital" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Vijay Digital [ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3d16a12b7fe0423d87e00c231d710000:f6aeb5898e5c4d8bab629a9de8befa12
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp1/gec-india-1540068331/e2defeea709d42799aee76fe0d59bbe8/index.mpd|Cookie="hdntl=exp=1796515276~acl=%2f*~id=38b43e7d4ca71314c04e49ba72838ac7~data=hdntl~hmac=1fd2c838470b16d2134bb07cd51f76ad7315d5ffa12cb6c14105024e6e1f78fc"
+https://livetv.hotstar.com/mp1/gec-india-1540068331/e2defeea709d42799aee76fe0d59bbe8/index.mpd|Cookie="hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0"
 
 #EXTINF:-1 tvg-id="ts496" tvg-name="Star Vijay HD [DASH · ClearKey · JioTV+ 16]" tvg-logo="https://tatalogo.pages.dev/496.png" group-title="JioTV+ 16" tvg-language="Tamil" base-name="Star Vijay HD" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Vijay HD [DASH · ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1915,7 +1915,7 @@ https://play.comcities.net/n/fDutV13UDKmAjAAigLqhCg/1795172291/live/VasanthamTV/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=08e4a1c2f55d4ed4878110a640920000:23dc3107bf284a0dbd93b1dc9f142459
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp1/gec-india-1540068340/fcf299d934c2434b812dbf26d16355e8/index.mpd|Cookie="hdntl=exp=1796515276~acl=%2f*~id=38b43e7d4ca71314c04e49ba72838ac7~data=hdntl~hmac=1fd2c838470b16d2134bb07cd51f76ad7315d5ffa12cb6c14105024e6e1f78fc"
+https://livetv.hotstar.com/mp1/gec-india-1540068340/fcf299d934c2434b812dbf26d16355e8/index.mpd|Cookie="hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0"
 
 #EXTINF:-1 tvg-id="3269" tvg-name="Vijay Takkar [DASH · ClearKey · JioTV+ 16]" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-73570-l91cvyrk-v1/imageContent-73570-l91cvyrk-m2.png" group-title="JioTV+ 16" tvg-language="Tamil" base-name="Vijay Takkar" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 16",Vijay Takkar [DASH · ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -3078,11 +3078,8 @@ https://cdn-3.pishow.tv/live/1606/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Murasu TV [HLS · Kirubanandem]" tvg-logo="" group-title="Kirubanandem" tvg-language="Tamil" base-name="Murasu TV" stream-type="HLS" stream-source="Kirubanandem",Murasu TV [HLS · Kirubanandem]
 https://segment.yuppcdn.net/050522/murasu/playlist.m3u8
 
-#EXTINF:-1 tvg-id="1090558025_ENG" tvg-name="UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG] [HLS · SonyLIV 3]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="SonyLIV 3" tvg-language="English" base-name="UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG]" stream-type="HLS" stream-source="SonyLIV 3",UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG] [HLS · SonyLIV 3]
-https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796545835~acl=/*~id=05368840178450289479984992153038~hmac=8725c4611423d52db4ae1113323189d1c2e484a799016f63732953cbde92ed03
-
-#EXTINF:-1 tvg-id="1090558025_TAM" tvg-name="UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM] [HLS · SonyLIV 3]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="SonyLIV 3" tvg-language="Tamil" base-name="UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM]" stream-type="HLS" stream-source="SonyLIV 3",UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM] [HLS · SonyLIV 3]
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796545835~acl=/*~id=05368840178450289479984992153038~hmac=8725c4611423d52db4ae1113323189d1c2e484a799016f63732953cbde92ed03
+#EXTINF:-1 tvg-id="1090558030_ENG" tvg-name="Capital.com Australian Open - Day 4 - 6 Dec 2026 [ENG] [HLS · SonyLIV 3]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113978639310_DP-World_27_Australian-Open_Day-4_landscape_thumb.jpg" group-title="SonyLIV 3" tvg-language="English" base-name="Capital.com Australian Open - Day 4 - 6 Dec 2026 [ENG]" stream-type="HLS" stream-source="SonyLIV 3",Capital.com Australian Open - Day 4 - 6 Dec 2026 [ENG] [HLS · SonyLIV 3]
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Cap0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796570039~acl=/*~id=60401649163903214195057738169170~hmac=afdb1276a9d8fe18a2046e855f1a1e24556c8b1bc0fa2326c62989d8981a0aa4
 
 #EXTINF:-1 tvg-id="" tvg-name="WILLOW SPORTS [DASH · ClearKey · Sportlink-wtf/Sport]" tvg-logo="https://i.ibb.co.com/G467bjBD/willowsp.png" group-title="Sportlink-wtf/Sport" tvg-language="English" base-name="WILLOW SPORTS" stream-type="DASH" stream-drm="ClearKey" stream-source="Sportlink-wtf/Sport",WILLOW SPORTS [DASH · ClearKey · Sportlink-wtf/Sport]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
