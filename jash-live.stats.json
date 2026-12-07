@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:32:35.969Z",
+  "generatedAt": "2026-12-07T15:30:54.844Z",
   "configVersion": 2,
   "playlistTitle": "JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil",
   "filters": {
@@ -206,7 +206,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 682,
+      "parsed": 713,
       "matched": 34,
       "used": 10,
       "error": "",
@@ -281,7 +281,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 102,
+      "parsed": 103,
       "matched": 12,
       "used": 11,
       "error": "",
@@ -414,11 +414,11 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 1463,
-      "matched": 170,
+      "parsed": 1473,
+      "matched": 171,
       "used": 81,
       "error": "",
-      "tamil": 141,
+      "tamil": 142,
       "sports": 29
     },
     {
@@ -560,12 +560,12 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 1,
-      "matched": 1,
-      "used": 0,
+      "parsed": 3,
+      "matched": 3,
+      "used": 3,
       "error": "",
       "tamil": 0,
-      "sports": 1
+      "sports": 3
     },
     {
       "key": "willow_one",
@@ -574,11 +574,13 @@
       "pinned": true,
       "discovery": false,
       "skipped": false,
-      "ok": false,
-      "parsed": 0,
+      "ok": true,
+      "parsed": 2,
       "matched": 0,
       "used": 0,
-      "error": "no playlist entries"
+      "error": "",
+      "tamil": 0,
+      "sports": 0
     },
     {
       "key": "crichd",
@@ -645,7 +647,7 @@
       "parsed": 0,
       "matched": 0,
       "used": 0,
-      "error": "HTTP 502"
+      "error": "HTTP 503"
     },
     {
       "key": "sonylive_5",
@@ -982,19 +984,19 @@
     }
   ],
   "main": {
-    "total": 743,
+    "total": 742,
     "tamilChannels": 666,
     "biggBoss": 0,
-    "sports": 77,
-    "assertedLanguage": 52,
+    "sports": 76,
+    "assertedLanguage": 51,
     "streamTypes": {
       "protocol": {
-        "HLS": 483,
+        "HLS": 482,
         "DASH": 250,
         "unknown": 10
       },
       "drm": {
-        "none": 510,
+        "none": 509,
         "ClearKey": 233
       },
       "source": {
@@ -1010,7 +1012,7 @@
         "JioTV+ 28": 13,
         "JioTV+ 32": 11,
         "Special": 10,
-        "Sports IPTV": 10,
+        "Sports IPTV": 9,
         "Jo/Zoh": 6,
         "Jo/Zohplx": 5,
         "Sportlink-wtf/Sports": 5,
@@ -1019,7 +1021,7 @@
       }
     },
     "channelsWithAlternates": 146,
-    "brands": 496,
+    "brands": 495,
     "byGroup": {
       "Tamil - Entertainment": 181,
       "Tamil - News": 59,
@@ -1036,20 +1038,20 @@
       "Sports - Sony Sports - Tamil": 7,
       "Sports - Sony Sports - English": 23,
       "Sports - FanCode - English": 2,
-      "Sports - Willow - English": 9,
+      "Sports - Willow - English": 8,
       "Sports - Ten Sports - English": 3,
       "Sports - DD Sports - Tamil": 2,
       "Sports - Sports18 - English": 4
     }
   },
   "review": {
-    "total": 35,
+    "total": 39,
     "byGroup": {
-      "Review - language uncertain": 35
+      "Review - language uncertain": 39
     }
   },
   "bySource": {
-    "total": 743,
+    "total": 742,
     "catalogues": {
       "TWC Tamil": 204,
       "Tamil World": 115,
@@ -1063,7 +1065,7 @@
       "JioTV+ 28": 13,
       "JioTV+ 32": 11,
       "Special": 10,
-      "Sports IPTV": 10,
+      "Sports IPTV": 9,
       "Jo/Zoh": 6,
       "Jo/Zohplx": 5,
       "Sportlink-wtf/Sports": 5,
@@ -1072,15 +1074,15 @@
     }
   },
   "dropped": {
-    "unusable name": 1551,
-    "not https": 5202,
+    "unusable name": 1552,
+    "not https": 5214,
     "other regional language": 3714,
-    "not Tamil": 15137,
-    "raw container or audio-only": 34,
+    "not Tamil": 15172,
+    "raw container or audio-only": 29,
     "expired token": 2742,
     "radio/audio channel": 219,
-    "duplicate stream": 366,
-    "alternate stream beyond cap": 267
+    "duplicate stream": 365,
+    "alternate stream beyond cap": 268
   },
   "remapped": [],
   "missingSportsFamilies": [

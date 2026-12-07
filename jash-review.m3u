@@ -1,22 +1,12 @@
 #EXTM3U
 #PLAYLIST:JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil - review queue
 #NOTE:Not part of the main feed: sports rows without a verifiable Tamil/English label.
-#GENERATED:2026-12-07T03:32:35.969Z
-#ENTRIES:35
+#GENERATED:2026-12-07T15:30:54.844Z
+#ENTRIES:39
 
-#EXTINF:-1 tvg-id="B0HT73LPDQ" tvg-name="Alajuelense vs. Cartaginés [DASH · ClearKey · Jo/Zoh]" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c1147a8a-ee2e-465b-8866-8d1617fc4fa7/3/BOXART-16X9/en-US._UR1920%2C1080_CLs%7C1920%2C1080%7C/G/bundle/BottomRightCardGradient16x9.png%2C/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0%2C0%2C1920%2C1080+0%2C0%2C1920%2C1080+1578%2C847%2C263%2C156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Review - language uncertain" base-name="Alajuelense vs. Cartaginés" stream-type="DASH" stream-drm="ClearKey" stream-source="Jo/Zoh",Alajuelense vs. Cartaginés [DASH · ClearKey · Jo/Zoh]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HSLGTD25" tvg-name="Clutch vs. Vanguards [DASH · ClearKey · Jo/Zoh]" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.babf7944-13de-48ff-96ef-93abfb2cd341/3/BOXART-16X9/en-US/1920x1080._UR1920%2C1080_CLs%7C1920%2C1080%7C/G/bundle/BottomRightCardGradient16x9.png%2C/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0%2C0%2C1920%2C1080+0%2C0%2C1920%2C1080+1578%2C847%2C263%2C156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="Review - language uncertain" base-name="Clutch vs. Vanguards" stream-type="DASH" stream-drm="ClearKey" stream-source="Jo/Zoh",Clutch vs. Vanguards [DASH · ClearKey · Jo/Zoh]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd
+#EXTINF:-1 tvg-id="4250654" tvg-name="Bangladesh Vs South Africa [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Bangladesh Vs South Africa" stream-type="HLS" stream-source="Fancode 5",Bangladesh Vs South Africa [HLS · Fancode 5]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+https://in-mc-vod.fancode.com/mumbai/4250654_english_hls_043f3773b067365_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-id="223" tvg-name="DD Sports [HLS · Sportlink-wtf/Sports]" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-941-j5mhk5fc-v1/imageContent-941-j5mhk5fc-m1.png" group-title="Review - language uncertain" base-name="DD Sports" stream-type="HLS" stream-source="Sportlink-wtf/Sports",DD Sports [HLS · Sportlink-wtf/Sports]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
@@ -38,13 +28,27 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=204
 #EXTVLCOPT:http-referrer=https://dishhomego.com.np/
 https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
 
-#EXTINF:-1 tvg-id="4251180" tvg-name="Kuwait Vs Jersey [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Kuwait Vs Jersey" stream-type="HLS" stream-source="Fancode 5",Kuwait Vs Jersey [HLS · Fancode 5]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-https://in-mc-vod.fancode.com/mumbai/4251180_english_hls_61f6d52ef065214_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="B0HS8SNHLC" tvg-name="International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants [DASH · ClearKey · Prime Sports 1]" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2f1a0974-add0-4295-92d4-2c8a30edea9c/2/BOXART-16X9/en-US._UR1920%2C1080_CLs%7C1920%2C1080%7C/G/bundle/BottomRightCardGradient16x9.png%2C/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0%2C0%2C1920%2C1080+0%2C0%2C1920%2C1080+1724%2C885%2C117%2C117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Review - language uncertain" base-name="International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants" stream-type="DASH" stream-drm="ClearKey" stream-source="Prime Sports 1",International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants [DASH · ClearKey · Prime Sports 1]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be336cb1442e5dcc8a411ca21517d5e6:924bccf02b8f7d8c11bafe6ecbaec34a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ll4uplons8/out/v1/d2c050c73a284d77afc5563f6d302488/cenc.mpd
 
-#EXTINF:-1 tvg-id="4251321" tvg-name="Maldives Vs Bahrain [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Maldives Vs Bahrain" stream-type="HLS" stream-source="Fancode 5",Maldives Vs Bahrain [HLS · Fancode 5]
+#EXTINF:-1 tvg-id="4251070" tvg-name="Mi Emirates Vs Gulf Giants [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Mi Emirates Vs Gulf Giants" stream-type="HLS" stream-source="Fancode 5",Mi Emirates Vs Gulf Giants [HLS · Fancode 5]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-https://in-mc-vod.fancode.com/mumbai/4251321_english_hls_da116fb24f69212_1ta-di_h264/index.m3u8
+https://in-mc-vod.fancode.com/mumbai/4251070_english_hls_97b21e7b6920988_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-id="4248760" tvg-name="Pakhtakor Tashkent Vs Tractor [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Pakhtakor Tashkent Vs Tractor" stream-type="HLS" stream-source="Fancode 5",Pakhtakor Tashkent Vs Tractor [HLS · Fancode 5]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+https://in-mc-vod.fancode.com/mumbai/4248760_english_hls_6420a7be1a11136_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-id="B0HSS2V22X" tvg-name="Polish Billiards Championships [DASH · ClearKey · Jo/Zoh]" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.89dca9f4-814d-4457-ad78-7e71450bea5a/6/BOXART-16X9/en-US._UR1920%2C1080_CLs%7C1920%2C1080%7C/G/bundle/BottomRightCardGradient16x9.png%2C/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0%2C0%2C1920%2C1080+0%2C0%2C1920%2C1080+1578%2C847%2C263%2C156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Review - language uncertain" base-name="Polish Billiards Championships" stream-type="DASH" stream-drm="ClearKey" stream-source="Jo/Zoh",Polish Billiards Championships [DASH · ClearKey · Jo/Zoh]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=18ebe4e0e59f5ff07ed9879c4c0e0008:e172cb6887761bf883aa925e173e7b67
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/2idyuu2ecl/out/v1/8b521304de804ce5a5ac4ff27eb85eb3/cenc.mpd
 
 #EXTINF:-1 tvg-id="162" tvg-name="Sony LIV Sports 1 [DASH · JioTV+ 32]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyLIV_Sports_1.png" group-title="Review - language uncertain" base-name="Sony LIV Sports 1" stream-type="DASH" stream-source="JioTV+ 32",Sony LIV Sports 1 [DASH · JioTV+ 32]
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -64,7 +68,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3372
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4e4c5dba5bfe5a7c9338bc086eb80379:b8e8932f440084e1d2b705fa52eef94b
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_1_MOB/WDVLive/index.mpd|User-Agent=Droovy&Cookie=__hdnea__=st=1796563811~exp=1796650211~acl=/*~hmac=631e6c3d7143b1a615e467793337032caed671738e4a99e93b39514aa171665b
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_1_MOB/WDVLive/index.mpd|User-Agent=Droovy&Cookie=__hdnea__=st=1796637611~exp=1796724011~acl=/*~hmac=dd72b138a523866afad95863d35fd7ba50d10a099ef9a88249ba3d58356f0a2d
 
 #EXTINF:-1 tvg-id="3373" tvg-name="Sony LIV Sports 2 [DASH · JioTV+ 32]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyLIV_Sports_2.png" group-title="Review - language uncertain" base-name="Sony LIV Sports 2" stream-type="DASH" stream-source="JioTV+ 32",Sony LIV Sports 2 [DASH · JioTV+ 32]
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -84,7 +88,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3373
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ef24516ae38b50d18049343cd1cd998a:eb4810ec250a1795a0019dba7881ff45
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_2_MOB/WDVLive/index.mpd|User-Agent=Droovy&Cookie=__hdnea__=st=1796563811~exp=1796650211~acl=/*~hmac=631e6c3d7143b1a615e467793337032caed671738e4a99e93b39514aa171665b
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_2_MOB/WDVLive/index.mpd|User-Agent=Droovy&Cookie=__hdnea__=st=1796637611~exp=1796724011~acl=/*~hmac=dd72b138a523866afad95863d35fd7ba50d10a099ef9a88249ba3d58356f0a2d
 
 #EXTINF:-1 tvg-id="3374" tvg-name="Sony LIV Sports 3 [DASH · JioTV+ 32]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyLIV_Sports_3.png" group-title="Review - language uncertain" base-name="Sony LIV Sports 3" stream-type="DASH" stream-source="JioTV+ 32",Sony LIV Sports 3 [DASH · JioTV+ 32]
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -104,7 +108,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3374
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3afa887864e6545aa006db21aeb39054:6b8cce271f3cd923d0df32d45b44f6df
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_3_MOB/WDVLive/index.mpd|User-Agent=Droovy&Cookie=__hdnea__=st=1796563811~exp=1796650211~acl=/*~hmac=631e6c3d7143b1a615e467793337032caed671738e4a99e93b39514aa171665b
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_3_MOB/WDVLive/index.mpd|User-Agent=Droovy&Cookie=__hdnea__=st=1796637611~exp=1796724011~acl=/*~hmac=dd72b138a523866afad95863d35fd7ba50d10a099ef9a88249ba3d58356f0a2d
 
 #EXTINF:-1 tvg-id="3399" tvg-name="Sony LIV Sports 5 [DASH · JioTV+ 32]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyLIV_Sports_5.png" group-title="Review - language uncertain" base-name="Sony LIV Sports 5" stream-type="DASH" stream-source="JioTV+ 32",Sony LIV Sports 5 [DASH · JioTV+ 32]
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -124,7 +128,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3399
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cee8550bf50b569d8ad2ed0c5264f0d2:565a95f1c332c03534e1e5fcc1ff9a8b
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_5_MOB/WDVLive/index.mpd|User-Agent=Droovy&Cookie=__hdnea__=st=1796563811~exp=1796650211~acl=/*~hmac=631e6c3d7143b1a615e467793337032caed671738e4a99e93b39514aa171665b
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_5_MOB/WDVLive/index.mpd|User-Agent=Droovy&Cookie=__hdnea__=st=1796637611~exp=1796724011~acl=/*~hmac=dd72b138a523866afad95863d35fd7ba50d10a099ef9a88249ba3d58356f0a2d
 
 #EXTINF:-1 tvg-id="ten3.sonyliv" tvg-name="Sony Sports Ten 3 [HLS · Jo/Zoh]" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540" group-title="Review - language uncertain" base-name="Sony Sports Ten 3" stream-type="HLS" stream-source="Jo/Zoh",Sony Sports Ten 3 [HLS · Jo/Zoh]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
@@ -132,6 +136,9 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_5_MOB/WDVLive/index.mpd|Us
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com"}
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://sonydismthjgdtarsadfsghdjf.higuifytdrseaw.workers.dev/live/ten3.sonyliv.m3u8
+
+#EXTINF:-1 tvg-id="SonySportsTen3Hindi.in@SD" tvg-name="Sony Sports Ten 3 [HLS · Sports IPTV]" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-3-hindi.png" group-title="Review - language uncertain" base-name="Sony Sports Ten 3" stream-type="HLS" stream-source="Sports IPTV",Sony Sports Ten 3 [HLS · Sports IPTV]
+https://r2.amml.in/sony-ten-3-hd/live.m3u8
 
 #EXTINF:-1 tvg-id="ten3-hd.sonyliv" tvg-name="Sony Sports Ten 3 HD [HLS · Jo/Zoh]" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540" group-title="Review - language uncertain" base-name="Sony Sports Ten 3 HD" stream-type="HLS" stream-source="Jo/Zoh",Sony Sports Ten 3 HD [HLS · Jo/Zoh]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
@@ -171,6 +178,20 @@ https://pubads.g.doubleclick.net/ssai/event/S-q8I27RRzmkb-OIdoaiAw/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SONY TEN SIX HD [HLS · Special]" tvg-logo="https://res.cloudinary.com/Sony-liv/image/fetch/c_fill%2Ce_contrast:30%2Cf_auto%2Cfl_lossy%2Ch_494%2Cq_auto:low%2Cw_344/e_brightness:10/https://origin-staticv2.sonyliv.com/portrait_thumb/SIXHD_Portrait_ThumbNEW.jpg" group-title="Review - language uncertain" base-name="SONY TEN SIX HD" stream-type="HLS" stream-source="Special",SONY TEN SIX HD [HLS · Special]
 https://pubads.g.doubleclick.net/ssai/event/DD7fA-HgSUaLyZp9AjRYxQ/master.m3u8
 
+#EXTINF:-1 tvg-id="B0HR8X6M6Q" tvg-name="South Africa vs. Bangladesh [DASH · ClearKey · Jo/Zoh]" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.72706e13-cdb2-46e4-b825-1c436c7469f3/3/BOXART-16X9/en-US._UR1920%2C1080_CLs%7C1920%2C1080%7C/G/bundle/BottomRightCardGradient16x9.png%2C/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0%2C0%2C1920%2C1080+0%2C0%2C1920%2C1080+1724%2C885%2C117%2C117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Review - language uncertain" base-name="South Africa vs. Bangladesh" stream-type="DASH" stream-drm="ClearKey" stream-source="Jo/Zoh",South Africa vs. Bangladesh [DASH · ClearKey · Jo/Zoh]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=24ca0b18d354cd881fe9fd389cfb9c6d:efc83a48e4a765d581f8be3d5366e71d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w4qodukrxb/out/v1/80dd2534126b4cbe9171cf9317ac3181/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HR8X6M6Q" tvg-name="South Africa vs. Bangladesh [DASH · ClearKey · Prime Sports 1]" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.72706e13-cdb2-46e4-b825-1c436c7469f3/3/BOXART-16X9/en-US._UR1920%2C1080_CLs%7C1920%2C1080%7C/G/bundle/BottomRightCardGradient16x9.png%2C/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0%2C0%2C1920%2C1080+0%2C0%2C1920%2C1080+1724%2C885%2C117%2C117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Review - language uncertain" base-name="South Africa vs. Bangladesh" stream-type="DASH" stream-drm="ClearKey" stream-source="Prime Sports 1",South Africa vs. Bangladesh [DASH · ClearKey · Prime Sports 1]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=24ca0b18d354cd881fe9fd389cfb9c6d:efc83a48e4a765d581f8be3d5366e71d
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/w4qodukrxb/out/v1/80dd2534126b4cbe9171cf9317ac3181/cenc.mpd
+
 #EXTINF:-1 tvg-id="1389" tvg-name="Star Sports 3 [DASH · ClearKey · JTV DRM]" tvg-logo="https://img.media.jio.com/tvpimages/78/2/302117_1749666092192_l_medium.jpg" group-title="Review - language uncertain" base-name="Star Sports 3" stream-type="DASH" stream-drm="ClearKey" stream-source="JTV DRM",Star Sports 3 [DASH · ClearKey · JTV DRM]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2904732c8fb55ebeaa0f59316916997e:f69101b71872dcfb2cd1987d3773c0f4
@@ -181,13 +202,13 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1389
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e4e8647eaf0659ac85f61765a5abcdc1:d749c9b27505beb0e1a8b6c30ca65de6
-https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd|User-Agent=Droovy&Cookie=__hdnea__=st=1796563811~exp=1796650211~acl=/*~hmac=631e6c3d7143b1a615e467793337032caed671738e4a99e93b39514aa171665b
+https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd|User-Agent=Droovy&Cookie=__hdnea__=st=1796637611~exp=1796724011~acl=/*~hmac=dd72b138a523866afad95863d35fd7ba50d10a099ef9a88249ba3d58356f0a2d
 
 #EXTINF:-1 tvg-id="1389" tvg-name="Star Sports 3 [DASH · ClearKey · JioTV+ 16]" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-31405-jm2isen4-v1/imageContent-31405-jm2isen4-m1.png" group-title="Review - language uncertain" base-name="Star Sports 3" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Sports 3 [DASH · ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2904732c8fb55ebeaa0f59316916997e:f69101b71872dcfb2cd1987d3773c0f4,82dc7db814ef5165a3d93102f40a5142:f767c4c59fbfeaf84754994a0ed5dc8b
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1796603136~exp=1796624736~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=64e3109ba638e02d73068d8cb5feed6ed5e58c63e88f4903d60598f089c11b53
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1796646553~exp=1796668153~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=403c063103620deffc7e01e1bedbd3173bad44ebb0e26a90091e75a2581e5526
 
 #EXTINF:-1 tvg-id="1717370" tvg-name="Star Sports 3 Digital [ClearKey · JioTV+ 16]" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/259a7f7956c1436fb09ce89b3f09b890/version/0/width/300/height/300/" group-title="Review - language uncertain" base-name="Star Sports 3 Digital" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Sports 3 Digital [ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -195,6 +216,9 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdn
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd|Cookie="hdntl=exp=1796688058~acl=%2f*~id=85b3ac5a03a9fb6fdd8c4d06a463b7f6~data=hdntl~hmac=ce7daf9f472ae3e033fe32bc3dce366de87d4a89b33c9fbb7ad21a4060fe3e66"
 
-#EXTINF:-1 tvg-id="4251181" tvg-name="United Arab Emirates Vs Canada [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="United Arab Emirates Vs Canada" stream-type="HLS" stream-source="Fancode 5",United Arab Emirates Vs Canada [HLS · Fancode 5]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-https://in-mc-vod.fancode.com/mumbai/4251181_english_hls_fd9d545b9e97314_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="B0HTBQTQSG" tvg-name="The Morning Drive [DASH · ClearKey · Prime Sports 1]" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.1e62c3ae-6073-4b86-8375-d066d207de38/2/BOXART-16X9/en-US._UR1920%2C1080_CLs%7C1920%2C1080%7C/G/bundle/BottomRightCardGradient16x9.png%2C/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0%2C0%2C1920%2C1080+0%2C0%2C1920%2C1080+1578%2C847%2C263%2C156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Review - language uncertain" base-name="The Morning Drive" stream-type="DASH" stream-drm="ClearKey" stream-source="Prime Sports 1",The Morning Drive [DASH · ClearKey · Prime Sports 1]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e14535ab02e4065cc846047f1feee48d:a51c5c164f9a6b0ae751afeec7f85052
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vax19ewjes/out/v1/f077d112d47e4a899664fa27031ba9fa/cenc.mpd

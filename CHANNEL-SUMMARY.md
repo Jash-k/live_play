@@ -1,10 +1,10 @@
 # Current curated feed
 
-Generated 2026-12-07T03:32:35.969Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-07T15:30:54.844Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-743 stream options in `jash-live.m3u`: 666 Tamil channels, 0 Bigg Boss Tamil, 77 sports feeds.
-35 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-743 of those streams are also published in `jash-by-source.m3u`, filed under the 18 sources that supplied them.
+742 stream options in `jash-live.m3u`: 666 Tamil channels, 0 Bigg Boss Tamil, 76 sports feeds.
+39 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+742 of those streams are also published in `jash-by-source.m3u`, filed under the 18 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
@@ -23,7 +23,7 @@ Generated 2026-12-07T03:32:35.969Z by `scripts/curate-live.mjs` — do not edit 
 | Sports - Sony Sports - Tamil | 7 |
 | Sports - Sony Sports - English | 23 |
 | Sports - FanCode - English | 2 |
-| Sports - Willow - English | 9 |
+| Sports - Willow - English | 8 |
 | Sports - Ten Sports - English | 3 |
 | Sports - DD Sports - Tamil | 2 |
 | Sports - Sports18 - English | 4 |
@@ -44,7 +44,7 @@ Generated 2026-12-07T03:32:35.969Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ 28 | 13 |
 | JioTV+ 32 | 11 |
 | Special | 10 |
-| Sports IPTV | 10 |
+| Sports IPTV | 9 |
 | Jo/Zoh | 6 |
 | Jo/Zohplx | 5 |
 | Sportlink-wtf/Sports | 5 |
@@ -823,9 +823,8 @@ Generated 2026-12-07T03:32:35.969Z by `scripts/curate-live.mjs` — do not edit 
 - FANCODE 1 [DASH · ClearKey · Sportlink-wtf/Sports]
 - Fancode HD [DASH · JioTV+ 32]
 
-### Sports - Willow - English (9)
+### Sports - Willow - English (8)
 
-- Willow [HLS · Sports IPTV]
 - Willow Cricket [HLS · JioTV+ 16]
 - WILLOW CRICKET HD [HLS · Special]
 - WILLOW SPORTS [DASH · Sportlink-wtf/Sports]
@@ -874,10 +873,11 @@ Generated 2026-12-07T03:32:35.969Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ 16 (jiotv_16) | pinned | 81 |
 | JioTV+ 28 (jiotv_28) | pinned | 13 |
 | Special (special) | pinned | 12 |
+| Prime Sports 1 (prime_sports_one) | pinned | 3 |
 | JioTV+ (jiotv) | discovered | 35 |
 | JioTV+ 24 (jiotv_24) | discovered | 0 |
 | Fancode 5 (fancode_five) | discovered | 3 |
 
-Sources that returned nothing this run: 25 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 24 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.
