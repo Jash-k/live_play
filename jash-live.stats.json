@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:30:54.844Z",
+  "generatedAt": "2026-12-08T05:05:33.723Z",
   "configVersion": 2,
   "playlistTitle": "JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil",
   "filters": {
@@ -22,7 +22,7 @@
     {
       "id": "snwebdev211-jpg_tamil-world-iptv",
       "url": "https://raw.githubusercontent.com/snwebdev211-jpg/Tamil-World-IPTV/HEAD/playlists/all-sources.m3u",
-      "used": 115
+      "used": 116
     },
     {
       "id": "arunnivas85_iptv-tamil",
@@ -116,11 +116,11 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 11443,
-      "matched": 131,
-      "used": 115,
+      "parsed": 11502,
+      "matched": 132,
+      "used": 116,
       "error": "",
-      "tamil": 128,
+      "tamil": 129,
       "sports": 3
     },
     {
@@ -206,7 +206,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 713,
+      "parsed": 714,
       "matched": 34,
       "used": 10,
       "error": "",
@@ -281,12 +281,12 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 103,
-      "matched": 12,
-      "used": 11,
+      "parsed": 99,
+      "matched": 10,
+      "used": 9,
       "error": "",
       "tamil": 0,
-      "sports": 12
+      "sports": 10
     },
     {
       "key": "maybetv_Jo__Zohplx.m3u",
@@ -559,13 +559,11 @@
       "pinned": true,
       "discovery": false,
       "skipped": false,
-      "ok": true,
-      "parsed": 3,
-      "matched": 3,
-      "used": 3,
-      "error": "",
-      "tamil": 0,
-      "sports": 3
+      "ok": false,
+      "parsed": 0,
+      "matched": 0,
+      "used": 0,
+      "error": "no playlist entries"
     },
     {
       "key": "willow_one",
@@ -574,13 +572,11 @@
       "pinned": true,
       "discovery": false,
       "skipped": false,
-      "ok": true,
-      "parsed": 2,
+      "ok": false,
+      "parsed": 0,
       "matched": 0,
       "used": 0,
-      "error": "",
-      "tamil": 0,
-      "sports": 0
+      "error": "no playlist entries"
     },
     {
       "key": "crichd",
@@ -647,7 +643,7 @@
       "parsed": 0,
       "matched": 0,
       "used": 0,
-      "error": "HTTP 503"
+      "error": "HTTP 502"
     },
     {
       "key": "sonylive_5",
@@ -899,7 +895,7 @@
       "discovery": true,
       "skipped": false,
       "ok": true,
-      "parsed": 3,
+      "parsed": 1,
       "matched": 0,
       "used": 0,
       "error": "discovered but no usable Tamil/sports rows",
@@ -914,7 +910,7 @@
       "discovery": true,
       "skipped": false,
       "ok": true,
-      "parsed": 3,
+      "parsed": 1,
       "matched": 0,
       "used": 0,
       "error": "discovered but no usable Tamil/sports rows",
@@ -959,12 +955,12 @@
       "discovery": true,
       "skipped": false,
       "ok": true,
-      "parsed": 3,
-      "matched": 3,
-      "used": 3,
+      "parsed": 1,
+      "matched": 1,
+      "used": 1,
       "error": "",
       "tamil": 0,
-      "sports": 3,
+      "sports": 1,
       "discovered": true
     },
     {
@@ -984,24 +980,24 @@
     }
   ],
   "main": {
-    "total": 742,
-    "tamilChannels": 666,
+    "total": 743,
+    "tamilChannels": 667,
     "biggBoss": 0,
     "sports": 76,
     "assertedLanguage": 51,
     "streamTypes": {
       "protocol": {
-        "HLS": 482,
+        "HLS": 483,
         "DASH": 250,
         "unknown": 10
       },
       "drm": {
-        "none": 509,
+        "none": 510,
         "ClearKey": 233
       },
       "source": {
         "TWC Tamil": 204,
-        "Tamil World": 115,
+        "Tamil World": 116,
         "JTV DRM": 98,
         "JioTV+ 16": 79,
         "JioTV+ 20": 61,
@@ -1021,11 +1017,11 @@
       }
     },
     "channelsWithAlternates": 146,
-    "brands": 495,
+    "brands": 496,
     "byGroup": {
       "Tamil - Entertainment": 181,
       "Tamil - News": 59,
-      "Tamil - Movies": 44,
+      "Tamil - Movies": 45,
       "Tamil - Music": 39,
       "Tamil - Kids": 31,
       "Tamil - Comedy": 8,
@@ -1045,16 +1041,16 @@
     }
   },
   "review": {
-    "total": 39,
+    "total": 32,
     "byGroup": {
-      "Review - language uncertain": 39
+      "Review - language uncertain": 32
     }
   },
   "bySource": {
-    "total": 742,
+    "total": 743,
     "catalogues": {
       "TWC Tamil": 204,
-      "Tamil World": 115,
+      "Tamil World": 116,
       "JTV DRM": 98,
       "JioTV+ 16": 79,
       "JioTV+ 20": 61,
@@ -1074,10 +1070,10 @@
     }
   },
   "dropped": {
-    "unusable name": 1552,
-    "not https": 5214,
+    "unusable name": 1553,
+    "not https": 5226,
     "other regional language": 3714,
-    "not Tamil": 15172,
+    "not Tamil": 15210,
     "raw container or audio-only": 29,
     "expired token": 2742,
     "radio/audio channel": 219,

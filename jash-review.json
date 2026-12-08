@@ -1,15 +1,5 @@
 [
   {
-    "name": "Bangladesh Vs South Africa",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
-      "origin": "index"
-    }
-  },
-  {
     "name": "DD Sports",
     "family": "DD Sports",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -40,43 +30,13 @@
     }
   },
   {
-    "name": "International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Mi Emirates Vs Gulf Giants",
+    "name": "Nepal A Vs Bahrain",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
       "key": "fancode_five",
       "label": "Fancode 5 (fancode_five)",
       "origin": "index"
-    }
-  },
-  {
-    "name": "Pakhtakor Tashkent Vs Tractor",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Polish Billiards Championships",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
     }
   },
   {
@@ -320,26 +280,6 @@
     }
   },
   {
-    "name": "South Africa vs. Bangladesh",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
-    }
-  },
-  {
-    "name": "South Africa vs. Bangladesh",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
-      "origin": "index"
-    }
-  },
-  {
     "name": "Star Sports 3",
     "family": "Star Sports",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -376,16 +316,6 @@
     "source": {
       "key": "jiotv_16",
       "label": "JioTV+ 16 (jiotv_16)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "The Morning Drive",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
       "origin": "index"
     }
   }

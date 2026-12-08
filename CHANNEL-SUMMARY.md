@@ -1,16 +1,16 @@
 # Current curated feed
 
-Generated 2026-12-07T15:30:54.844Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-08T05:05:33.723Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-742 stream options in `jash-live.m3u`: 666 Tamil channels, 0 Bigg Boss Tamil, 76 sports feeds.
-39 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-742 of those streams are also published in `jash-by-source.m3u`, filed under the 18 sources that supplied them.
+743 stream options in `jash-live.m3u`: 667 Tamil channels, 0 Bigg Boss Tamil, 76 sports feeds.
+32 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+743 of those streams are also published in `jash-by-source.m3u`, filed under the 18 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
 | Tamil - Entertainment | 181 |
 | Tamil - News | 59 |
-| Tamil - Movies | 44 |
+| Tamil - Movies | 45 |
 | Tamil - Music | 39 |
 | Tamil - Kids | 31 |
 | Tamil - Comedy | 8 |
@@ -33,7 +33,7 @@ Generated 2026-12-07T15:30:54.844Z by `scripts/curate-live.mjs` — do not edit 
 | Source | Streams |
 |---|---:|
 | TWC Tamil | 204 |
-| Tamil World | 115 |
+| Tamil World | 116 |
 | JTV DRM | 98 |
 | JioTV+ 16 | 79 |
 | JioTV+ 20 | 61 |
@@ -299,13 +299,14 @@ Generated 2026-12-07T15:30:54.844Z by `scripts/curate-live.mjs` — do not edit 
 - Thanthi TV (576p) [HLS · Tamil World]
 - Zee News Tamil [HLS · JioTV+ 16]
 
-### Tamil - Movies (44)
+### Tamil - Movies (45)
 
 - J Movies [DASH · ClearKey · JTV DRM]
 - J Movies [DASH · ClearKey · JioTV+ 20]
 - J Movies [DASH · ClearKey · JioTV+ 16]
 - KTV [DASH · JioTV+ 32]
 - KTV (Indonesia) (720p) [HLS · Tamil World]
+- KTV (Serbia) (1080p) [HLS · Tamil World]
 - KTV (South Korea) (1080p) [HLS · Tamil World]
 - KTV (Uganda) (1080p) [HLS · Tamil World]
 - KTV 1 (1080p) [HLS · Tamil World]
@@ -856,7 +857,7 @@ Generated 2026-12-07T15:30:54.844Z by `scripts/curate-live.mjs` — do not edit 
 
 | Source | Kind | Entries used |
 |---|---|---:|
-| snwebdev211-jpg/Tamil-World-IPTV | static | 115 |
+| snwebdev211-jpg/Tamil-World-IPTV | static | 116 |
 | arunnivas85/IPTV-Tamil | static | 204 |
 | SIDDXELCE/JTV1MPD | static | 104 |
 | amazeyourself/tamil-local-iptv | static | 45 |
@@ -864,7 +865,7 @@ Generated 2026-12-07T15:30:54.844Z by `scripts/curate-live.mjs` — do not edit 
 | 3DFM07/smartiptv-api-JioTv.m3u8 | static | 33 |
 | iqbal8846/sports-iptv | static | 10 |
 | kirubanandem/iptv_playlist | static | 2 |
-| maybetv/Jo/Zoh.m3u | github | 11 |
+| maybetv/Jo/Zoh.m3u | github | 9 |
 | maybetv/Jo/Zohplx.m3u | github | 5 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
@@ -873,11 +874,10 @@ Generated 2026-12-07T15:30:54.844Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ 16 (jiotv_16) | pinned | 81 |
 | JioTV+ 28 (jiotv_28) | pinned | 13 |
 | Special (special) | pinned | 12 |
-| Prime Sports 1 (prime_sports_one) | pinned | 3 |
 | JioTV+ (jiotv) | discovered | 35 |
 | JioTV+ 24 (jiotv_24) | discovered | 0 |
-| Fancode 5 (fancode_five) | discovered | 3 |
+| Fancode 5 (fancode_five) | discovered | 1 |
 
-Sources that returned nothing this run: 24 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 26 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.
