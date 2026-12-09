@@ -1,10 +1,10 @@
 # Current curated feed
 
-Generated 2026-12-08T18:38:13.530Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-09T04:49:55.557Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-745 stream options in `jash-live.m3u`: 667 Tamil channels, 0 Bigg Boss Tamil, 78 sports feeds.
-39 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-745 of those streams are also published in `jash-by-source.m3u`, filed under the 18 sources that supplied them.
+743 stream options in `jash-live.m3u`: 667 Tamil channels, 0 Bigg Boss Tamil, 76 sports feeds.
+38 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+743 of those streams are also published in `jash-by-source.m3u`, filed under the 17 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
@@ -21,7 +21,7 @@ Generated 2026-12-08T18:38:13.530Z by `scripts/curate-live.mjs` — do not edit 
 | Sports - Star Sports - Tamil | 8 |
 | Sports - Star Sports - English | 19 |
 | Sports - Sony Sports - Tamil | 7 |
-| Sports - Sony Sports - English | 25 |
+| Sports - Sony Sports - English | 23 |
 | Sports - FanCode - English | 2 |
 | Sports - Willow - English | 8 |
 | Sports - Ten Sports - English | 3 |
@@ -48,7 +48,6 @@ Generated 2026-12-08T18:38:13.530Z by `scripts/curate-live.mjs` — do not edit 
 | Jo/Zohplx | 5 |
 | Sportlink-wtf/Sports | 5 |
 | Kirubanandem | 2 |
-| SonyLIV 3 | 2 |
 | Sportlink-wtf/Sport | 1 |
 
 ## Channels (alternate streams of the same brand may repeat)
@@ -793,7 +792,7 @@ Generated 2026-12-08T18:38:13.530Z by `scripts/curate-live.mjs` — do not edit 
 - Sony Ten 4 Tamil [HLS · SmartIPTV Jio]
 - Sony Ten 4 Tamil [DASH · ClearKey · JioTV+]
 
-### Sports - Sony Sports - English (25)
+### Sports - Sony Sports - English (23)
 
 - [BD] Sony Ten Cricket [HLS · Sports IPTV]
 - [BD] Sony Ten Sports 1 HD [HLS · Sports IPTV]
@@ -818,8 +817,6 @@ Generated 2026-12-08T18:38:13.530Z by `scripts/curate-live.mjs` — do not edit 
 - SONY TEN 5 HD [HLS · SmartIPTV Jio]
 - SONY TEN Cricket [HLS · Sportlink-wtf/Sports]
 - SONY TEN Cricket [HLS · JioTV+ 16]
-- Viking FK vs Feyenoord - 8 Dec 2026 [ENG] [HLS · SonyLIV 3]
-- Villarreal CF vs Sabah FC - 8 Dec 2026 [ENG] [HLS · SonyLIV 3]
 
 ### Sports - FanCode - English (2)
 
@@ -867,7 +864,7 @@ Generated 2026-12-08T18:38:13.530Z by `scripts/curate-live.mjs` — do not edit 
 | 3DFM07/smartiptv-api-JioTv.m3u8 | static | 33 |
 | iqbal8846/sports-iptv | static | 10 |
 | kirubanandem/iptv_playlist | static | 2 |
-| maybetv/Jo/Zoh.m3u | github | 11 |
+| maybetv/Jo/Zoh.m3u | github | 9 |
 | maybetv/Jo/Zohplx.m3u | github | 5 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
@@ -875,12 +872,11 @@ Generated 2026-12-08T18:38:13.530Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ 16 (jiotv_16) | pinned | 88 |
 | JioTV+ 28 (jiotv_28) | pinned | 72 |
 | Special (special) | pinned | 12 |
-| Prime Sports 1 (prime_sports_one) | pinned | 3 |
+| Prime Sports 1 (prime_sports_one) | pinned | 1 |
 | JioTV+ (jiotv) | discovered | 35 |
 | JioTV+ 24 (jiotv_24) | discovered | 0 |
-| SonyLIV 3 (sonyliv_three) | discovered | 2 |
-| Fancode 5 (fancode_five) | discovered | 3 |
+| Fancode 5 (fancode_five) | discovered | 6 |
 
-Sources that returned nothing this run: 17 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 24 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.
