@@ -1,10 +1,10 @@
 # Current curated feed
 
-Generated 2026-12-11T23:39:00.492Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-12T14:53:04.119Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-744 stream options in `jash-live.m3u`: 666 Tamil channels, 1 Bigg Boss Tamil, 77 sports feeds.
-37 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-744 of those streams are also published in `jash-by-source.m3u`, filed under the 17 sources that supplied them.
+746 stream options in `jash-live.m3u`: 666 Tamil channels, 1 Bigg Boss Tamil, 79 sports feeds.
+41 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+746 of those streams are also published in `jash-by-source.m3u`, filed under the 18 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
@@ -22,10 +22,10 @@ Generated 2026-12-11T23:39:00.492Z by `scripts/curate-live.mjs` — do not edit 
 | Sports - Star Sports - Tamil | 8 |
 | Sports - Star Sports - English | 21 |
 | Sports - Sony Sports - Tamil | 7 |
-| Sports - Sony Sports - English | 23 |
+| Sports - Sony Sports - English | 24 |
 | Sports - FanCode - English | 2 |
 | Sports - Willow - English | 7 |
-| Sports - Ten Sports - English | 3 |
+| Sports - Ten Sports - English | 4 |
 | Sports - DD Sports - Tamil | 2 |
 | Sports - Sports18 - English | 4 |
 
@@ -36,7 +36,7 @@ Generated 2026-12-11T23:39:00.492Z by `scripts/curate-live.mjs` — do not edit 
 | TWC Tamil | 204 |
 | Tamil World | 116 |
 | JTV DRM | 98 |
-| JioTV+ 16 | 86 |
+| JioTV+ 16 | 87 |
 | JioTV+ 28 | 68 |
 | Tamil Local | 45 |
 | JioTV+ | 35 |
@@ -49,6 +49,7 @@ Generated 2026-12-11T23:39:00.492Z by `scripts/curate-live.mjs` — do not edit 
 | Jo/Zohplx | 5 |
 | Sportlink-wtf/Sports | 5 |
 | Kirubanandem | 2 |
+| SonyLIV 3 | 1 |
 | Sportlink-wtf/Sport | 1 |
 
 ## Channels (alternate streams of the same brand may repeat)
@@ -798,11 +799,12 @@ Generated 2026-12-11T23:39:00.492Z by `scripts/curate-live.mjs` — do not edit 
 - Sony Ten 4 Tamil [HLS · SmartIPTV Jio]
 - Sony Ten 4 Tamil [DASH · ClearKey · JioTV+]
 
-### Sports - Sony Sports - English (23)
+### Sports - Sony Sports - English (24)
 
 - [BD] Sony Ten Cricket [HLS · Sports IPTV]
 - [BD] Sony Ten Sports 1 HD [HLS · Sports IPTV]
 - [BD] Sony Ten Sports 5 HD [HLS · Sports IPTV]
+- Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG] [HLS · SonyLIV 3]
 - Sony Sports Ten 1 [HLS · Jo/Zoh]
 - Sony Sports Ten 1 HD [HLS · Jo/Zoh]
 - Sony Sports Ten 1 HD [HLS · JioTV+ 16]
@@ -839,10 +841,11 @@ Generated 2026-12-11T23:39:00.492Z by `scripts/curate-live.mjs` — do not edit 
 - Willow TV [HLS · Sports IPTV]
 - Willow TV [HLS · Sports IPTV] (2)
 
-### Sports - Ten Sports - English (3)
+### Sports - Ten Sports - English (4)
 
 - Ten Sports [HLS · Sports IPTV]
 - Ten Sports [HLS · Sports IPTV] (2)
+- Ten Sports [HLS · JioTV+ 16]
 - Unbeaten Sports – Pluto TV [HLS · Sports IPTV]
 
 ### Sports - DD Sports - Tamil (2)
@@ -869,19 +872,20 @@ Generated 2026-12-11T23:39:00.492Z by `scripts/curate-live.mjs` — do not edit 
 | 3DFM07/smartiptv-api-JioTv.m3u8 | static | 33 |
 | iqbal8846/sports-iptv | static | 10 |
 | kirubanandem/iptv_playlist | static | 2 |
-| maybetv/Jo/Zoh.m3u | github | 13 |
+| maybetv/Jo/Zoh.m3u | github | 12 |
 | maybetv/Jo/Zohplx.m3u | github | 5 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
 | JioTV+ 32 (jiotv_32) | pinned | 15 |
-| JioTV+ 16 (jiotv_16) | pinned | 88 |
+| JioTV+ 16 (jiotv_16) | pinned | 89 |
 | JioTV+ 28 (jiotv_28) | pinned | 73 |
 | Special (special) | pinned | 12 |
-| Prime Sports 1 (prime_sports_one) | pinned | 1 |
+| Prime Sports 1 (prime_sports_one) | pinned | 3 |
 | JioTV+ (jiotv) | discovered | 35 |
 | JioTV+ 24 (jiotv_24) | discovered | 0 |
-| Fancode 5 (fancode_five) | discovered | 1 |
+| SonyLIV 3 (sonyliv_three) | discovered | 1 |
+| Fancode 5 (fancode_five) | discovered | 4 |
 
-Sources that returned nothing this run: 25 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 17 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.

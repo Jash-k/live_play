@@ -1,9 +1,9 @@
 #EXTM3U
 #PLAYLIST:JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil
 #NOTE:Community source metadata only; playback and rights not independently verified.
-#GENERATED:2026-12-11T23:39:00.492Z
-#ENTRIES:744
-#SUMMARY:666 Tamil channels, 1 Bigg Boss Tamil, 77 sports feeds
+#GENERATED:2026-12-12T14:53:04.119Z
+#ENTRIES:746
+#SUMMARY:666 Tamil channels, 1 Bigg Boss Tamil, 79 sports feeds
 
 #EXTINF:-1 tvg-id="" tvg-name="Bigg Boss Tamil 24/7 [JioTV+ 16]" tvg-logo="https://static.wikia.nocookie.net/bigbrother/images/0/01/Tamil10_Logo.png/revision/latest/thumbnail/width/360/height/360?cb=20260807161818" group-title="Bigg Boss Tamil 24/7" tvg-language="Tamil" base-name="Bigg Boss Tamil 24/7" stream-source="JioTV+ 16",Bigg Boss Tamil 24/7 [JioTV+ 16]
 https://rahulgpr.riobucky17.workers.dev/?id=10450
@@ -117,7 +117,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=569
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=28cc7ab1093057648dc408417bb57d43:45d146719c37669b4ab7f700fe63e82f
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Discovery_Channel_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1796995227~exp=1797081627~acl=/*~hmac=21d804b04b52cb7a3ed1d769f2d5a2f793fe027485ad530e703e59e6560463d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/Discovery_Channel_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1797068105~exp=1797154505~acl=/*~hmac=1541d6983afcd446cd1ab7da014546ba34a2fe389e158c98b6f3d1638f9d9e6c
 
 #EXTINF:-1 tvg-id="569" tvg-name="D Tamil [DASH · ClearKey · JioTV+ 28]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Discovery_Channel_Tamil.png" group-title="Tamil - Entertainment" tvg-language="Tamil" base-name="D Tamil" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 28",D Tamil [DASH · ClearKey · JioTV+ 28]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -196,7 +196,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=418
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=77a09b13abd85e6eb893529d3688a624:04af864de7da1c053895909d3ff18003,52c48525fde05957bede6c19376af353:023f959ad0852ead9942d13ceeac600b
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Jaya_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1796995227~exp=1797081627~acl=/*~hmac=21d804b04b52cb7a3ed1d769f2d5a2f793fe027485ad530e703e59e6560463d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/Jaya_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1797068105~exp=1797154505~acl=/*~hmac=1541d6983afcd446cd1ab7da014546ba34a2fe389e158c98b6f3d1638f9d9e6c
 
 #EXTINF:-1 tvg-id="418" tvg-name="Jaya Plus [DASH · ClearKey · JioTV+ 28]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jaya_Plus.png" group-title="Tamil - Entertainment" tvg-language="Tamil" base-name="Jaya Plus" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 28",Jaya Plus [DASH · ClearKey · JioTV+ 28]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -231,7 +231,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=2768
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b9529fa50557513b8dfeca685178e8c6:3ba9d7fec1db0022b75f882a4c68807f,7b081c76dcc05a83a7133e37f68ff1ee:6c3d7dbe7e80afccf7027e7c54c7be1e
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Jothi_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1796995227~exp=1797081627~acl=/*~hmac=21d804b04b52cb7a3ed1d769f2d5a2f793fe027485ad530e703e59e6560463d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/Jothi_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1797068105~exp=1797154505~acl=/*~hmac=1541d6983afcd446cd1ab7da014546ba34a2fe389e158c98b6f3d1638f9d9e6c
 
 #EXTINF:-1 tvg-id="2768" tvg-name="Jothi TV [DASH · ClearKey · JioTV+ 28]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jothi_TV.png" group-title="Tamil - Entertainment" tvg-language="Tamil" base-name="Jothi TV" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 28",Jothi TV [DASH · ClearKey · JioTV+ 28]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -492,13 +492,13 @@ https://applelive.in/vasanthtv/vasanthtv/index.m3u8?origin=github.com/amazeyours
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=652811d06b3545a3a1f20c1b03700000:d3db194166ee44b3b5c9c719aa9cdd63
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp1/gec-india-1540057060/15ef978ea9f449a2a8c97f7c05e618c5/index.mpd|Cookie="hdntl=exp=1797033663~acl=%2f*~id=0f480d2d70231765c48a80488d49bbd5~data=hdntl~hmac=799d58c631ddf37e62e4538cbb13f6df7d28f2a2dc2aded634ee482dfe8cca1e"
+https://livetv.hotstar.com/mp1/gec-india-1540057060/15ef978ea9f449a2a8c97f7c05e618c5/index.mpd|Cookie="hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a"
 
 #EXTINF:-1 tvg-id="1715639" tvg-name="Star Vijay Digital [ClearKey · JioTV+ 16]" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/88ca480c06c24f359dc47329924ea1f7/version/0/width/300/height/300/" group-title="Tamil - Entertainment" tvg-language="Tamil" base-name="Star Vijay Digital" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Vijay Digital [ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3d16a12b7fe0423d87e00c231d710000:f6aeb5898e5c4d8bab629a9de8befa12
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp1/gec-india-1540068331/e2defeea709d42799aee76fe0d59bbe8/index.mpd|Cookie="hdntl=exp=1797033663~acl=%2f*~id=0f480d2d70231765c48a80488d49bbd5~data=hdntl~hmac=799d58c631ddf37e62e4538cbb13f6df7d28f2a2dc2aded634ee482dfe8cca1e"
+https://livetv.hotstar.com/mp1/gec-india-1540068331/e2defeea709d42799aee76fe0d59bbe8/index.mpd|Cookie="hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a"
 
 #EXTINF:-1 tvg-id="368" tvg-name="Star Vijay HD [DASH · ClearKey · JTV DRM]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Vijay_HD.png" group-title="Tamil - Entertainment" tvg-language="Tamil" base-name="Star Vijay HD" stream-type="DASH" stream-drm="ClearKey" stream-source="JTV DRM",Star Vijay HD [DASH · ClearKey · JTV DRM]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -510,7 +510,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=368
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=25dd000e5523540cbd82ae7957fef7d7:f1d145d84b648242ef0b3ad2cac7eeb8
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Vijay_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1796995227~exp=1797081627~acl=/*~hmac=21d804b04b52cb7a3ed1d769f2d5a2f793fe027485ad530e703e59e6560463d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Vijay_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1797068105~exp=1797154505~acl=/*~hmac=1541d6983afcd446cd1ab7da014546ba34a2fe389e158c98b6f3d1638f9d9e6c
 
 #EXTINF:-1 tvg-id="StarVijay.in@UK" tvg-name="Star Vijay UK (396p) [HLS · Tamil World]" tvg-logo="https://i.imgur.com/dZtJHAe.png" group-title="Tamil - Entertainment" tvg-language="Tamil" base-name="Star Vijay UK (396p)" stream-type="HLS" stream-source="Tamil World",Star Vijay UK (396p) [HLS · Tamil World]
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
@@ -522,7 +522,7 @@ https://stream.galaxyott.live/live/subintv/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=03fff2c1ecea574b98da00b05c2a0be9:41670b42142fa8ba6bd3cf9fc2ae8cf5
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_Life_MOB/WDVLive/index.mpd?__hdnea__=st=1796995227~exp=1797081627~acl=/*~hmac=21d804b04b52cb7a3ed1d769f2d5a2f793fe027485ad530e703e59e6560463d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_Life_MOB/WDVLive/index.mpd?__hdnea__=st=1797068105~exp=1797154505~acl=/*~hmac=1541d6983afcd446cd1ab7da014546ba34a2fe389e158c98b6f3d1638f9d9e6c
 
 #EXTINF:-1 tvg-id="194391" tvg-name="Sun Life [DASH · JioTV+ 32]" tvg-logo="https://sund-images.sunnxt.com/194391/1000x1000_SunLife_194391_7eae9e31-0509-459a-bcde-e39122e04b0e.png" group-title="Tamil - Entertainment" tvg-language="Tamil" base-name="Sun Life" stream-type="DASH" stream-source="JioTV+ 32",Sun Life [DASH · JioTV+ 32]
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -748,7 +748,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1131
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=08e4a1c2f55d4ed4878110a640920000:23dc3107bf284a0dbd93b1dc9f142459
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp1/gec-india-1540068340/fcf299d934c2434b812dbf26d16355e8/index.mpd|Cookie="hdntl=exp=1797033663~acl=%2f*~id=0f480d2d70231765c48a80488d49bbd5~data=hdntl~hmac=799d58c631ddf37e62e4538cbb13f6df7d28f2a2dc2aded634ee482dfe8cca1e"
+https://livetv.hotstar.com/mp1/gec-india-1540068340/fcf299d934c2434b812dbf26d16355e8/index.mpd|Cookie="hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a"
 
 #EXTINF:-1 tvg-id="3266" tvg-name="Vijay Super HD [DASH · ClearKey · JTV DRM]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Vijay_Super_HD.png" group-title="Tamil - Entertainment" tvg-language="Tamil" base-name="Vijay Super HD" stream-type="DASH" stream-drm="ClearKey" stream-source="JTV DRM",Vijay Super HD [DASH · ClearKey · JTV DRM]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -760,7 +760,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3266
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=accd6f6ff0f55c1db84694101db6fd2d:64b60808649a36fff96fd10016cf0add
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Vijay_Super_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1796995227~exp=1797081627~acl=/*~hmac=21d804b04b52cb7a3ed1d769f2d5a2f793fe027485ad530e703e59e6560463d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/Vijay_Super_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1797068105~exp=1797154505~acl=/*~hmac=1541d6983afcd446cd1ab7da014546ba34a2fe389e158c98b6f3d1638f9d9e6c
 
 #EXTINF:-1 tvg-id="3269" tvg-name="Vijay Takkar [DASH · ClearKey · JTV DRM]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Vijay_Takkar.png" group-title="Tamil - Entertainment" tvg-language="Tamil" base-name="Vijay Takkar" stream-type="DASH" stream-drm="ClearKey" stream-source="JTV DRM",Vijay Takkar [DASH · ClearKey · JTV DRM]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -772,7 +772,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3269
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b7c26f031a5518983e34d269f7f9218:acfb670c15004a1b11c5d3dd33dad027
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Vijay_Takkar_MOB/WDVLive/index.mpd?__hdnea__=st=1796995227~exp=1797081627~acl=/*~hmac=21d804b04b52cb7a3ed1d769f2d5a2f793fe027485ad530e703e59e6560463d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/Vijay_Takkar_MOB/WDVLive/index.mpd?__hdnea__=st=1797068105~exp=1797154505~acl=/*~hmac=1541d6983afcd446cd1ab7da014546ba34a2fe389e158c98b6f3d1638f9d9e6c
 
 #EXTINF:-1 tvg-id="3269" tvg-name="Vijay Takkar [DASH · ClearKey · JioTV+ 28]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Vijay_Takkar.png" group-title="Tamil - Entertainment" tvg-language="Tamil" base-name="Vijay Takkar" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 28",Vijay Takkar [DASH · ClearKey · JioTV+ 28]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1028,7 +1028,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=767
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=03695daf557c50ad8e34bec0bf5a1119:c55f1b21cea2377fa5b023534b016f90,3f5db311535350c9a719b5b143ee5891:f77c15699924f37ffe98e0eac8a1b05f
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_News_24x7_MOB/WDVLive/index.mpd?__hdnea__=st=1796995227~exp=1797081627~acl=/*~hmac=21d804b04b52cb7a3ed1d769f2d5a2f793fe027485ad530e703e59e6560463d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_News_24x7_MOB/WDVLive/index.mpd?__hdnea__=st=1797068105~exp=1797154505~acl=/*~hmac=1541d6983afcd446cd1ab7da014546ba34a2fe389e158c98b6f3d1638f9d9e6c
 
 #EXTINF:-1 tvg-id="767" tvg-name="Raj News 24x7 [DASH · ClearKey · JioTV+ 28]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Raj_News_24x7.png" group-title="Tamil - News" tvg-language="Tamil" base-name="Raj News 24x7" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 28",Raj News 24x7 [DASH · ClearKey · JioTV+ 28]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1069,7 +1069,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=676
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e8b0b960d29658969d74da596e2787e1:9b4051847231c9e1fd717df5aa5e0eea
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_News_MOB/WDVLive/index.mpd?__hdnea__=st=1796995227~exp=1797081627~acl=/*~hmac=21d804b04b52cb7a3ed1d769f2d5a2f793fe027485ad530e703e59e6560463d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_News_MOB/WDVLive/index.mpd?__hdnea__=st=1797068105~exp=1797154505~acl=/*~hmac=1541d6983afcd446cd1ab7da014546ba34a2fe389e158c98b6f3d1638f9d9e6c
 
 #EXTINF:-1 tvg-id="2958" tvg-name="Tamilan Television [HLS · SmartIPTV Jio]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Tamilan_Television.png" group-title="Tamil - News" tvg-language="Tamil" base-name="Tamilan Television" stream-type="HLS" stream-source="SmartIPTV Jio",Tamilan Television [HLS · SmartIPTV Jio]
 https://fifabangladesh.live/@RANAPKX73/stream.m3u8?id=2958&e=.m3u8
@@ -1118,7 +1118,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=417
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=531467efbbf156d793766adfe62d6a26:3e4eef5502a6da48b91894c33310ea93
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/J_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1796995227~exp=1797081627~acl=/*~hmac=21d804b04b52cb7a3ed1d769f2d5a2f793fe027485ad530e703e59e6560463d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/J_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1797068105~exp=1797154505~acl=/*~hmac=1541d6983afcd446cd1ab7da014546ba34a2fe389e158c98b6f3d1638f9d9e6c
 
 #EXTINF:-1 tvg-id="417" tvg-name="J Movies [DASH · ClearKey · JioTV+ 28]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/J_Movies.png" group-title="Tamil - Movies" tvg-language="Tamil" base-name="J Movies" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 28",J Movies [DASH · ClearKey · JioTV+ 28]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1219,7 +1219,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5609/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fedc939f3c6b52c782d20b0a459d6ac6:5c03dfa28b790cdda468a01a1da7873c
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyVizha_MOB/WDVLive/index.mpd?__hdnea__=st=1796995227~exp=1797081627~acl=/*~hmac=21d804b04b52cb7a3ed1d769f2d5a2f793fe027485ad530e703e59e6560463d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyVizha_MOB/WDVLive/index.mpd?__hdnea__=st=1797068105~exp=1797154505~acl=/*~hmac=1541d6983afcd446cd1ab7da014546ba34a2fe389e158c98b6f3d1638f9d9e6c
 
 #EXTINF:-1 tvg-id="StarTamilTelevision.lk@SD" tvg-name="Star Tamil Television (360p) [HLS · Tamil World]" tvg-logo="https://i.imgur.com/fjHcr9z.jpg" group-title="Tamil - Movies" tvg-language="Tamil" base-name="Star Tamil Television (360p)" stream-type="HLS" stream-source="Tamil World",Star Tamil Television (360p) [HLS · Tamil World]
 https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=
@@ -1902,7 +1902,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=814
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cf6ced63e3985712bfac07d09f21f2d6:703e7ab711207c756355edf6c38d96cc
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Travel_XP_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1796995227~exp=1797081627~acl=/*~hmac=21d804b04b52cb7a3ed1d769f2d5a2f793fe027485ad530e703e59e6560463d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/Travel_XP_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1797068105~exp=1797154505~acl=/*~hmac=1541d6983afcd446cd1ab7da014546ba34a2fe389e158c98b6f3d1638f9d9e6c
 
 #EXTINF:-1 tvg-id="814" tvg-name="Travelxp Tamil [DASH · ClearKey · JioTV+ 28]" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Travel_XP_Tamil.png" group-title="Tamil - Lifestyle" tvg-language="Tamil" base-name="Travelxp Tamil" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 28",Travelxp Tamil [DASH · ClearKey · JioTV+ 28]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2709,7 +2709,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1124
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd|Cookie="hdntl=exp=1797033663~acl=%2f*~id=0f480d2d70231765c48a80488d49bbd5~data=hdntl~hmac=799d58c631ddf37e62e4538cbb13f6df7d28f2a2dc2aded634ee482dfe8cca1e"
+https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd|Cookie="hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a"
 
 #EXTINF:-1 tvg-id="3277" tvg-name="Star Sports 1 Tamil HD [DASH · ClearKey · JTV DRM]" tvg-logo="https://img.media.jio.com/tvpimages/19/19/302122_1749662923298_l_medium.jpg" group-title="Sports - Star Sports - Tamil" tvg-language="Tamil" base-name="Star Sports 1 Tamil HD" stream-type="DASH" stream-drm="ClearKey" stream-source="JTV DRM",Star Sports 1 Tamil HD [DASH · ClearKey · JTV DRM]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2733,7 +2733,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=2853
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd|Cookie="hdntl=exp=1797033663~acl=%2f*~id=0f480d2d70231765c48a80488d49bbd5~data=hdntl~hmac=799d58c631ddf37e62e4538cbb13f6df7d28f2a2dc2aded634ee482dfe8cca1e"
+https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd|Cookie="hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a"
 
 #EXTINF:-1 tvg-id="3273" tvg-name="Star Sports 2 Tamil HD [DASH · ClearKey · JTV DRM]" tvg-logo="https://img.media.jio.com/tvpimages/50/43/302120_1749664850896_l_medium.jpg" group-title="Sports - Star Sports - Tamil" tvg-language="Tamil" base-name="Star Sports 2 Tamil HD" stream-type="DASH" stream-drm="ClearKey" stream-source="JTV DRM",Star Sports 2 Tamil HD [DASH · ClearKey · JTV DRM]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2757,7 +2757,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1142
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd|Cookie="hdntl=exp=1797033663~acl=%2f*~id=0f480d2d70231765c48a80488d49bbd5~data=hdntl~hmac=799d58c631ddf37e62e4538cbb13f6df7d28f2a2dc2aded634ee482dfe8cca1e"
+https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd|Cookie="hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a"
 
 #EXTINF:-1 tvg-id="" tvg-name="STAR SPORTS 1 ENGLISH 4K* [HLS · Sportlink-wtf/Sports]" tvg-logo="" group-title="Sports - Star Sports - English" tvg-language="English" base-name="STAR SPORTS 1 ENGLISH 4K*" stream-type="HLS" stream-source="Sportlink-wtf/Sports",STAR SPORTS 1 ENGLISH 4K* [HLS · Sportlink-wtf/Sports]
 https://streamhub.dhruvpatil681.workers.dev/1088.m3u8
@@ -2778,7 +2778,7 @@ https://game.playindia.fun/Jtv/RiYlIZ/Jtv.mpd?id=1106
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc04426ac28359a7b620934ddbbecb7c:0074c460557b1f21a60fa0aada550e3a,8fc8499852ea5182b2a9307bd921cea1:c0ff2fbd59e26d6633f98af470c4d7b6
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797020679~exp=1797042279~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=ba32909ccfb2411034763897f2529e56ad489ea80455b477cdc318552a598051
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797078776~exp=1797100376~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=dcef33b7e554f2b0c03a01076d1c3652efc817acc6f7633c72c89665aa8d6cf4
 
 #EXTINF:-1 tvg-id="1141" tvg-name="Star Sports 2 [DASH · ClearKey · JTV DRM]" tvg-logo="https://img.media.jio.com/tvpimages/11/30/302116_1749666029079_l_medium.jpg" group-title="Sports - Star Sports - English" tvg-language="English" base-name="Star Sports 2" stream-type="DASH" stream-drm="ClearKey" stream-source="JTV DRM",Star Sports 2 [DASH · ClearKey · JTV DRM]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2790,7 +2790,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1141
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd|Cookie="hdntl=exp=1797033663~acl=%2f*~id=0f480d2d70231765c48a80488d49bbd5~data=hdntl~hmac=799d58c631ddf37e62e4538cbb13f6df7d28f2a2dc2aded634ee482dfe8cca1e"
+https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd|Cookie="hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a"
 
 #EXTINF:-1 tvg-id="" tvg-name="STAR SPORTS 2 ENGLISH 4K* [HLS · Sportlink-wtf/Sports]" tvg-logo="" group-title="Sports - Star Sports - English" tvg-language="English" base-name="STAR SPORTS 2 ENGLISH 4K*" stream-type="HLS" stream-source="Sportlink-wtf/Sports",STAR SPORTS 2 ENGLISH 4K* [HLS · Sportlink-wtf/Sports]
 https://streamhub.dhruvpatil681.workers.dev/1450.m3u8
@@ -2811,7 +2811,7 @@ https://game.playindia.fun/Jtv/RiYlIZ/Jtv.mpd?id=1109
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2c443dffefb256a5b7a1364cc4af3529:1d78f35200eb5977a95de669788cf128,25fbb2a932b25e9aacae947b2f873d3c:ac6a6a416b9d26be6819e80c2fe5d39f
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd?__hdnea__=st=1797020679~exp=1797042279~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=25fd3ca13307593bf66b297b341084bcca6aacf19cc8671367c25c1fb3c90e5a
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd?__hdnea__=st=1797078776~exp=1797100376~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=1a0bbc1175dc73764055b213b07b77091ecd67d86f46e9059c4f684c83def3b7
 
 #EXTINF:-1 tvg-id="1389" tvg-name="Star Sports 3 [DASH · ClearKey · Jo/Zohplx]" tvg-logo="https://img.media.jio.com/tvpimages/78/2/302117_1749666092192_l_medium.jpg" group-title="Sports - Star Sports - English" tvg-language="English" base-name="Star Sports 3" stream-type="DASH" stream-drm="ClearKey" stream-source="Jo/Zohplx",Star Sports 3 [DASH · ClearKey · Jo/Zohplx]
 #EXTVLCOPT:http-user-agent=Denver1769
@@ -2838,7 +2838,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1123
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd|Cookie="hdntl=exp=1797033663~acl=%2f*~id=0f480d2d70231765c48a80488d49bbd5~data=hdntl~hmac=799d58c631ddf37e62e4538cbb13f6df7d28f2a2dc2aded634ee482dfe8cca1e"
+https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd|Cookie="hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a"
 
 #EXTINF:-1 tvg-id="460" tvg-name="Star Sports Select 1 HD [DASH · ClearKey · JTV DRM]" tvg-logo="https://img.media.jio.com/tvpimages/96/65/302113_1749664252703_l_medium.jpg" group-title="Sports - Star Sports - English" tvg-language="English" base-name="Star Sports Select 1 HD" stream-type="DASH" stream-drm="ClearKey" stream-source="JTV DRM",Star Sports Select 1 HD [DASH · ClearKey · JTV DRM]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2856,7 +2856,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1114
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd|Cookie="hdntl=exp=1797033663~acl=%2f*~id=0f480d2d70231765c48a80488d49bbd5~data=hdntl~hmac=799d58c631ddf37e62e4538cbb13f6df7d28f2a2dc2aded634ee482dfe8cca1e"
+https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd|Cookie="hdntl=exp=1797120068~acl=%2f*~id=a39d449d4c7d8f91e269581ba67d296f~data=hdntl~hmac=14246840b97216b14aed64e46625ca1e428aa74c790270b2cb80692e29c48f8a"
 
 #EXTINF:-1 tvg-id="461" tvg-name="Star Sports Select 2 HD [DASH · ClearKey · JTV DRM]" tvg-logo="https://img.media.jio.com/tvpimages/98/79/302114_1749665414817_l_medium.jpg" group-title="Sports - Star Sports - English" tvg-language="English" base-name="Star Sports Select 2 HD" stream-type="DASH" stream-drm="ClearKey" stream-source="JTV DRM",Star Sports Select 2 HD [DASH · ClearKey · JTV DRM]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2914,6 +2914,9 @@ https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[BD] Sony Ten Sports 5 HD [HLS · Sports IPTV]" tvg-logo="https://assets-prod.services.toffeelive.com/f_png%2Cw_300%2Cq_85/vi5n-JQBv9knK3AHqzTC/posters/d171fd4d-0369-4213-b0c5-e241974f5459.png" group-title="Sports - Sony Sports - English" tvg-language="English" base-name="[BD] Sony Ten Sports 5 HD" stream-type="HLS" stream-source="Sports IPTV",[BD] Sony Ten Sports 5 HD [HLS · Sports IPTV]
 https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="1090559055_ENG" tvg-name="Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG] [HLS · SonyLIV 3]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg" group-title="Sports - Sony Sports - English" tvg-language="English" base-name="Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG]" stream-type="HLS" stream-source="SonyLIV 3",Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG] [HLS · SonyLIV 3]
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797130004~acl=/*~id=48263930749241477412821873388011~hmac=4b762b593caded59b92a88a5c307232a8cdcee4c69de7ccf8c243532b8b07852
 
 #EXTINF:-1 tvg-id="ten1.sonyliv" tvg-name="Sony Sports Ten 1 [HLS · Jo/Zoh]" tvg-logo="https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540" group-title="Sports - Sony Sports - English" tvg-language="English" base-name="Sony Sports Ten 1" stream-type="HLS" stream-source="Jo/Zoh",Sony Sports Ten 1 [HLS · Jo/Zoh]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
@@ -3067,6 +3070,9 @@ https://live.incableinternet.com/ten-sports/master.m3u8
 
 #EXTINF:-1 tvg-id="TenSports.pk" tvg-name="Ten Sports [HLS · Sports IPTV] (2)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png" group-title="Sports - Ten Sports - English" tvg-language="English" base-name="Ten Sports" stream-type="HLS" stream-source="Sports IPTV",Ten Sports [HLS · Sports IPTV] (2)
 https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Ten Sports [HLS · JioTV+ 16]" tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/10-by-xfireflix.png" group-title="Sports - Ten Sports - English" tvg-language="English" base-name="Ten Sports" stream-type="HLS" stream-source="JioTV+ 16",Ten Sports [HLS · JioTV+ 16]
+https://cdn4.mjunoon.tv:8087/streamtest/157-3M/chunks.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Unbeaten Sports – Pluto TV [HLS · Sports IPTV]" tvg-logo="https://i.imgur.com/UAiv612.png" group-title="Sports - Ten Sports - English" tvg-language="English" base-name="Unbeaten Sports – Pluto TV" stream-type="HLS" stream-source="Sports IPTV",Unbeaten Sports – Pluto TV [HLS · Sports IPTV]
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64c3b106dac71b00080a26d2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
