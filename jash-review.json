@@ -1,6 +1,6 @@
 [
   {
-    "name": "ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19",
+    "name": "ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -20,7 +20,7 @@
     }
   },
   {
-    "name": "Bhagwanpur Heroes Vs Har Ki Pauri Knight",
+    "name": "Auction",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "name": "Bhutan Vs Bahrain",
+    "name": "Bahrain Vs Maldives",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -40,22 +40,12 @@
     }
   },
   {
-    "name": "Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers",
+    "name": "Bangladesh U19 vs. United Arab Emirates U19",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
       "key": "prime_sports_one",
       "label": "Prime Sports 1 (prime_sports_one)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Bihar Yoddhas Vs Mumbai Xtreme",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
@@ -90,6 +80,16 @@
     }
   },
   {
+    "name": "IPL 2027 Player Auction - IPL 2027 Auction",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "Jamaica Scorpions vs Barbados Pride",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -110,32 +110,12 @@
     }
   },
   {
-    "name": "Pakistan U19 vs. Indonesia U19",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
-      "origin": "index"
-    }
-  },
-  {
     "name": "RCD Mallorca vs Valencia CF",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Roorkee Striker Vs Ganga Warriors",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
@@ -390,17 +370,17 @@
     }
   },
   {
-    "name": "Star Sports 3 Digital",
-    "family": "Star Sports",
+    "name": "Unknown Match",
+    "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "jiotv_16",
-      "label": "JioTV+ 16 (jiotv_16)",
-      "origin": "index"
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
     }
   },
   {
-    "name": "Sydney Sixers Vs Brisbane Heat",
+    "name": "Up Challengers Vs Bengaluru Thunders",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -420,13 +400,23 @@
     }
   },
   {
-    "name": "WPT Cash Game No Limit Holdem - Part 3",
+    "name": "WPT Bay 101 Shooting Star Championship Final Table",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
       "key": "maybetv_Jo__Zoh.m3u",
       "label": "maybetv/Jo/Zoh.m3u",
       "origin": "github"
+    }
+  },
+  {
+    "name": "Yalla Shabab Giants Vs Royal Oman Stallions",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
     }
   }
 ]
