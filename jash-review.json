@@ -1,5 +1,25 @@
 [
   {
+    "name": "Al Hilal Sfc Vs Abha Club",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Al Riyadh Sc Vs Al Ittihad",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "Athletic Club vs CA Osasuna",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -10,22 +30,12 @@
     }
   },
   {
-    "name": "Australia vs. New Zealand",
-    "family": "Prime Sports",
+    "name": "Chennai Kings Vs Delhi Legends",
+    "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
-    }
-  },
-  {
-    "name": "Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
@@ -34,19 +44,9 @@
     "family": "DD Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
-    }
-  },
-  {
-    "name": "DD Sports",
-    "family": "DD Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
+      "key": "sportlive18_Sportlink-wtf__Sports.m3u",
+      "label": "sportlive18/Sportlink-wtf/Sports.m3u",
+      "origin": "github"
     }
   },
   {
@@ -60,7 +60,27 @@
     }
   },
   {
-    "name": "England Vs South Africa",
+    "name": "DD Sports HD",
+    "family": "DD Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "sportlive18_Sportlink-wtf__Sports.m3u",
+      "label": "sportlive18/Sportlink-wtf/Sports.m3u",
+      "origin": "github"
+    }
+  },
+  {
+    "name": "Delaware vs. Stony Brook",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Dubai Capitals Vs Mi Emirates",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -70,13 +90,23 @@
     }
   },
   {
-    "name": "Hobart Hurricanes Vs Brisbane Heat",
+    "name": "Germany Vs Netherlands",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
       "key": "fancode_five",
       "label": "Fancode 5 (fancode_five)",
       "origin": "index"
+    }
+  },
+  {
+    "name": "International League T20 2026 - Eliminator - Mi Emirates vs Dubai Capitals",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
     }
   },
   {
@@ -86,6 +116,16 @@
     "source": {
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Jwala Kings Vs Bhagwanpur Heroes",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
@@ -100,17 +140,7 @@
     }
   },
   {
-    "name": "Mustafa Fragrance House Strikers Vs Yalla Shabab Giants",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "New South Wales Breakers Vs Act Meteors",
+    "name": "Muscat Thunderers Vs Royal Oman Stallions",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -364,8 +394,8 @@
     "family": "Star Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "jiotv_16",
-      "label": "JioTV+ 16 (jiotv_16)",
+      "key": "jiotv_20",
+      "label": "JioTV+ 20 (jiotv_20)",
       "origin": "index"
     }
   },
@@ -374,8 +404,8 @@
     "family": "Star Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "jiotv_28",
-      "label": "JioTV+ 28 (jiotv_28)",
+      "key": "jiotv_16",
+      "label": "JioTV+ 16 (jiotv_16)",
       "origin": "index"
     }
   },
@@ -390,12 +420,12 @@
     }
   },
   {
-    "name": "Vedanta Royal Vs Har Ki Pauri Knight",
-    "family": "FanCode",
+    "name": "Star Sports Khel",
+    "family": "Star Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
+      "key": "jiotv_20",
+      "label": "JioTV+ 20 (jiotv_20)",
       "origin": "index"
     }
   },
