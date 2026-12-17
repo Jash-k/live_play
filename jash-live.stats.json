@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:26:05.096Z",
+  "generatedAt": "2026-12-17T08:31:13.413Z",
   "configVersion": 2,
   "playlistTitle": "JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil",
   "filters": {
@@ -281,12 +281,12 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 112,
-      "matched": 7,
-      "used": 6,
+      "parsed": 104,
+      "matched": 6,
+      "used": 5,
       "error": "",
       "tamil": 0,
-      "sports": 7
+      "sports": 6
     },
     {
       "key": "maybetv_Jo__Zohplx.m3u",
@@ -489,7 +489,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 531,
+      "parsed": 535,
       "matched": 5,
       "used": 0,
       "error": "",
@@ -561,11 +561,11 @@
       "skipped": false,
       "ok": true,
       "parsed": 3,
-      "matched": 2,
-      "used": 2,
+      "matched": 1,
+      "used": 1,
       "error": "",
       "tamil": 0,
-      "sports": 2
+      "sports": 1
     },
     {
       "key": "willow_one",
@@ -575,7 +575,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 1,
+      "parsed": 3,
       "matched": 0,
       "used": 0,
       "error": "",
@@ -899,7 +899,7 @@
       "discovery": true,
       "skipped": false,
       "ok": true,
-      "parsed": 1,
+      "parsed": 4,
       "matched": 0,
       "used": 0,
       "error": "discovered but no usable Tamil/sports rows",
@@ -914,7 +914,7 @@
       "discovery": true,
       "skipped": false,
       "ok": true,
-      "parsed": 1,
+      "parsed": 5,
       "matched": 0,
       "used": 0,
       "error": "discovered but no usable Tamil/sports rows",
@@ -959,12 +959,12 @@
       "discovery": true,
       "skipped": false,
       "ok": true,
-      "parsed": 1,
-      "matched": 1,
-      "used": 1,
+      "parsed": 5,
+      "matched": 5,
+      "used": 5,
       "error": "",
       "tamil": 0,
-      "sports": 1,
+      "sports": 5,
       "discovered": true
     },
     {
@@ -1047,9 +1047,9 @@
     }
   },
   "review": {
-    "total": 39,
+    "total": 41,
     "byGroup": {
-      "Review - language uncertain": 39
+      "Review - language uncertain": 41
     }
   },
   "bySource": {
@@ -1077,10 +1077,10 @@
     }
   },
   "dropped": {
-    "unusable name": 1527,
-    "not https": 5124,
+    "unusable name": 1533,
+    "not https": 5127,
     "other regional language": 3249,
-    "not Tamil": 14391,
+    "not Tamil": 14389,
     "raw container or audio-only": 32,
     "expired token": 3748,
     "radio/audio channel": 219,
