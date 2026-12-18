@@ -1,11 +1,61 @@
 [
   {
+    "name": "ACC Women's U19 Asia Cup 2026 - Semi Final 1 - Sri Lanka Women U19 vs Pakistan Women U19",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Adelaide Strikers Vs Melbourne Stars",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "Athletic Club vs CA Osasuna",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "AUM vs UAH - Men's Basketball",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
+    }
+  },
+  {
+    "name": "Australia Women Vs Sri Lanka Women",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Big Bash League 2026-27 - 5th Match - Melbourne Stars vs Adelaide Strikers",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
       "origin": "index"
     }
   },
@@ -40,13 +90,33 @@
     }
   },
   {
-    "name": "Goldeneyes vs. Frost",
+    "name": "England Vs South Africa",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "First Semifinal: Sri Lanka U19 vs. Pakistan U19",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
       "key": "prime_sports_one",
       "label": "Prime Sports 1 (prime_sports_one)",
       "origin": "index"
+    }
+  },
+  {
+    "name": "Goldeneyes vs. Frost",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
     }
   },
   {
@@ -70,7 +140,17 @@
     }
   },
   {
-    "name": "New Zealand Vs Australia",
+    "name": "Maldives Vs Bahrain",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Philippines Vs Thailand",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -86,6 +166,16 @@
     "source": {
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Roorkee Striker Vs Bhagwanpur Heroes",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
