@@ -1,5 +1,15 @@
 [
   {
+    "name": "Aston Villa Women Vs London City Lionesses",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "Athletic Club vs CA Osasuna",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -10,7 +20,7 @@
     }
   },
   {
-    "name": "Bahrain Vs Bhutan",
+    "name": "Belgium Women Vs Netherlands Women",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -20,7 +30,37 @@
     }
   },
   {
-    "name": "Brisbane Roar Vs Western Sydney Wanderers",
+    "name": "Big Bash League 2026-27 - 6th Match - Sydney Thunder vs Sydney Sixers",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
+    }
+  },
+  {
+    "name": "Birmingham City F.c. Vs West Ham United",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Birmingham City vs. West Ham United",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Brighton And Hove Albion Women Vs Chelsea F.c. Women",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -60,13 +100,13 @@
     }
   },
   {
-    "name": "England Vs South Africa",
-    "family": "FanCode",
+    "name": "India vs. Sri Lanka",
+    "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
-      "origin": "index"
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
     }
   },
   {
@@ -80,26 +120,6 @@
     }
   },
   {
-    "name": "Jwala Kings Vs Ganga Warriors",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "LFA 248: Costa vs Hartshorn Prelims",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
-    }
-  },
-  {
     "name": "Machida Zelvia vs Shabab Al Ahli",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -107,16 +127,6 @@
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
       "origin": "index"
-    }
-  },
-  {
-    "name": "Match 3: Las Vegas - Winner Takes All",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
     }
   },
   {
@@ -130,7 +140,7 @@
     }
   },
   {
-    "name": "Royal Oman Stallions Vs Ias Invincibles",
+    "name": "Sevilla Fc Vs Racing Club De Santander",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -360,13 +370,23 @@
     }
   },
   {
-    "name": "St. Louis Ambush at Milwaukee Wave",
+    "name": "South Africa vs. India",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "South Africa Women vs. India Women",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
+      "origin": "index"
     }
   },
   {
@@ -410,7 +430,7 @@
     }
   },
   {
-    "name": "Thailand Vs Singapore",
+    "name": "Vedanta Royal Vs Roorkee Striker",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {

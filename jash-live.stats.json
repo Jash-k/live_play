@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:58:43.881Z",
+  "generatedAt": "2026-12-19T14:15:44.519Z",
   "configVersion": 2,
   "playlistTitle": "JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil",
   "filters": {
@@ -116,7 +116,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 11439,
+      "parsed": 11428,
       "matched": 129,
       "used": 113,
       "error": "",
@@ -206,12 +206,12 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 621,
-      "matched": 22,
+      "parsed": 674,
+      "matched": 23,
       "used": 12,
       "error": "",
       "tamil": 2,
-      "sports": 20
+      "sports": 21
     },
     {
       "key": "shivaprakashr16dev_tamil-working",
@@ -281,12 +281,12 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 99,
-      "matched": 8,
-      "used": 7,
+      "parsed": 105,
+      "matched": 7,
+      "used": 6,
       "error": "",
       "tamil": 0,
-      "sports": 8
+      "sports": 7
     },
     {
       "key": "maybetv_Jo__Zohplx.m3u",
@@ -560,12 +560,12 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 2,
-      "matched": 0,
-      "used": 0,
+      "parsed": 5,
+      "matched": 4,
+      "used": 3,
       "error": "",
       "tamil": 0,
-      "sports": 0
+      "sports": 4
     },
     {
       "key": "willow_one",
@@ -575,7 +575,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 2,
+      "parsed": 3,
       "matched": 0,
       "used": 0,
       "error": "",
@@ -1047,9 +1047,9 @@
     }
   },
   "review": {
-    "total": 43,
+    "total": 45,
     "byGroup": {
-      "Review - language uncertain": 43
+      "Review - language uncertain": 45
     }
   },
   "bySource": {
@@ -1078,14 +1078,14 @@
   },
   "dropped": {
     "unusable name": 1527,
-    "not https": 5175,
+    "not https": 5198,
     "other regional language": 3248,
-    "not Tamil": 14341,
+    "not Tamil": 14366,
     "raw container or audio-only": 28,
     "expired token": 3748,
     "radio/audio channel": 219,
-    "duplicate stream": 229,
-    "alternate stream beyond cap": 244
+    "duplicate stream": 230,
+    "alternate stream beyond cap": 245
   },
   "remapped": [],
   "missingSportsFamilies": [
