@@ -1,9 +1,9 @@
 # Current curated feed
 
-Generated 2026-12-19T01:22:07.631Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-19T07:58:43.881Z by `scripts/curate-live.mjs` — do not edit by hand.
 
 747 stream options in `jash-live.m3u`: 663 Tamil channels, 1 Bigg Boss Tamil, 83 sports feeds.
-41 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+43 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
 747 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
@@ -348,8 +348,8 @@ Generated 2026-12-19T01:22:07.631Z by `scripts/curate-live.mjs` — do not edit 
 - Thalaa TV (1080p) [HLS · Tamil World]
 - Tharun Movies [HLS · TWC Tamil]
 - Zee Thirai [DASH · TWC Tamil]
-- Zee Thirai [DASH · ClearKey · JioTV+ 16]
 - Zee Thirai HD [DASH · ClearKey · JTV DRM]
+- Zee Thirai HD [DASH · ClearKey · JioTV+ 16]
 
 ### Tamil - Music (39)
 
@@ -875,7 +875,7 @@ Generated 2026-12-19T01:22:07.631Z by `scripts/curate-live.mjs` — do not edit 
 | iqbal8846/sports-iptv | static | 12 |
 | kirubanandem/iptv_playlist | static | 2 |
 | maybetv/Jo/Zoh2.m3u | github | 6 |
-| maybetv/Jo/Zoh.m3u | github | 6 |
+| maybetv/Jo/Zoh.m3u | github | 7 |
 | maybetv/Jo/Zohplx.m3u | github | 5 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
@@ -883,10 +883,9 @@ Generated 2026-12-19T01:22:07.631Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ 16 (jiotv_16) | pinned | 86 |
 | JioTV+ 28 (jiotv_28) | pinned | 73 |
 | Special (special) | pinned | 12 |
-| Prime Sports 1 (prime_sports_one) | pinned | 3 |
 | JioTV+ (jiotv) | discovered | 8 |
 | JioTV+ 24 (jiotv_24) | discovered | 34 |
-| Fancode 5 (fancode_five) | discovered | 2 |
+| Fancode 5 (fancode_five) | discovered | 6 |
 
 Sources that returned nothing this run: 24 of 63. See `jash-live.stats.json`.
 
