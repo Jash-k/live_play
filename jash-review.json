@@ -1,15 +1,5 @@
 [
   {
-    "name": "Angelo State vs UC-Colorado Springs - Men's Basketball",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
-    }
-  },
-  {
     "name": "Athletic Club vs CA Osasuna",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -50,17 +40,7 @@
     }
   },
   {
-    "name": "FC Bayern München vs. Panathinaikos Aktor",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
-    }
-  },
-  {
-    "name": "Frosinone vs. Lazio",
+    "name": "Illinois Springfield vs MSU Billings - Men's Basketball",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -80,7 +60,7 @@
     }
   },
   {
-    "name": "Lecce vs. Inter",
+    "name": "LFA 248: Costa vs Hartshorn Prelims",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -100,6 +80,26 @@
     }
   },
   {
+    "name": "Match 3: Las Vegas - Winner Takes All",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "New Zealand Vs Australia",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "RCD Mallorca vs Valencia CF",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -114,9 +114,9 @@
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
-      "origin": "index"
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
     }
   },
   {
@@ -340,6 +340,16 @@
     }
   },
   {
+    "name": "St. Louis Ambush at Milwaukee Wave",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "Star Sports 3",
     "family": "Star Sports",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -380,7 +390,7 @@
     }
   },
   {
-    "name": "West Bromwich Albion F.c. Vs Sheffield United F.c.",
+    "name": "Tasmania Women Vs Victoria Women",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
