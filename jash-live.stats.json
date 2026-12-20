@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:27:25.985Z",
+  "generatedAt": "2026-12-20T18:29:37.601Z",
   "configVersion": 2,
   "playlistTitle": "JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil",
   "filters": {
@@ -52,7 +52,7 @@
     {
       "id": "iqbal8846_sports-iptv",
       "url": "https://raw.githubusercontent.com/iqbal8846/sports-iptv/HEAD/output/sports_all.m3u",
-      "used": 13
+      "used": 12
     },
     {
       "id": "shivaprakashr16dev_tamil-working",
@@ -78,7 +78,6 @@
     "discovered": [
       "jiotv",
       "jiotv_24",
-      "sonyliv_three",
       "fancode_five"
     ]
   },
@@ -207,12 +206,12 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 832,
-      "matched": 25,
-      "used": 13,
+      "parsed": 623,
+      "matched": 21,
+      "used": 12,
       "error": "",
       "tamil": 2,
-      "sports": 23
+      "sports": 19
     },
     {
       "key": "shivaprakashr16dev_tamil-working",
@@ -282,7 +281,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 100,
+      "parsed": 108,
       "matched": 8,
       "used": 7,
       "error": "",
@@ -490,7 +489,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 537,
+      "parsed": 544,
       "matched": 6,
       "used": 0,
       "error": "",
@@ -561,12 +560,12 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 3,
-      "matched": 2,
-      "used": 2,
+      "parsed": 4,
+      "matched": 4,
+      "used": 3,
       "error": "",
       "tamil": 0,
-      "sports": 2
+      "sports": 4
     },
     {
       "key": "willow_one",
@@ -576,7 +575,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 2,
+      "parsed": 1,
       "matched": 0,
       "used": 0,
       "error": "",
@@ -648,7 +647,7 @@
       "parsed": 0,
       "matched": 0,
       "used": 0,
-      "error": "HTTP 502"
+      "error": "HTTP 503"
     },
     {
       "key": "sonylive_5",
@@ -657,13 +656,11 @@
       "pinned": false,
       "discovery": true,
       "skipped": false,
-      "ok": true,
-      "parsed": 3,
+      "ok": false,
+      "parsed": 0,
       "matched": 0,
       "used": 0,
-      "error": "discovered but no usable Tamil/sports rows",
-      "tamil": 0,
-      "sports": 0
+      "error": "no playlist entries"
     },
     {
       "key": "all_in_one_two",
@@ -784,13 +781,11 @@
       "pinned": false,
       "discovery": true,
       "skipped": false,
-      "ok": true,
-      "parsed": 3,
+      "ok": false,
+      "parsed": 0,
       "matched": 0,
       "used": 0,
-      "error": "discovered but no usable Tamil/sports rows",
-      "tamil": 0,
-      "sports": 0
+      "error": "no playlist entries"
     },
     {
       "key": "sonyliv_one_backup",
@@ -799,13 +794,11 @@
       "pinned": false,
       "discovery": true,
       "skipped": false,
-      "ok": true,
-      "parsed": 3,
+      "ok": false,
+      "parsed": 0,
       "matched": 0,
       "used": 0,
-      "error": "discovered but no usable Tamil/sports rows",
-      "tamil": 0,
-      "sports": 0
+      "error": "no playlist entries"
     },
     {
       "key": "sonyliv_two",
@@ -814,13 +807,11 @@
       "pinned": false,
       "discovery": true,
       "skipped": false,
-      "ok": true,
-      "parsed": 3,
+      "ok": false,
+      "parsed": 0,
       "matched": 0,
       "used": 0,
-      "error": "discovered but no usable Tamil/sports rows",
-      "tamil": 0,
-      "sports": 0
+      "error": "no playlist entries"
     },
     {
       "key": "sonyliv_two_backup",
@@ -829,13 +820,11 @@
       "pinned": false,
       "discovery": true,
       "skipped": false,
-      "ok": true,
-      "parsed": 3,
+      "ok": false,
+      "parsed": 0,
       "matched": 0,
       "used": 0,
-      "error": "discovered but no usable Tamil/sports rows",
-      "tamil": 0,
-      "sports": 0
+      "error": "no playlist entries"
     },
     {
       "key": "sonyliv_three",
@@ -844,14 +833,11 @@
       "pinned": false,
       "discovery": true,
       "skipped": false,
-      "ok": true,
-      "parsed": 3,
-      "matched": 2,
-      "used": 2,
-      "error": "",
-      "tamil": 0,
-      "sports": 2,
-      "discovered": true
+      "ok": false,
+      "parsed": 0,
+      "matched": 0,
+      "used": 0,
+      "error": "no playlist entries"
     },
     {
       "key": "sonyliv_four",
@@ -860,13 +846,11 @@
       "pinned": false,
       "discovery": true,
       "skipped": false,
-      "ok": true,
-      "parsed": 2,
+      "ok": false,
+      "parsed": 0,
       "matched": 0,
       "used": 0,
-      "error": "discovered but no usable Tamil/sports rows",
-      "tamil": 0,
-      "sports": 0
+      "error": "no playlist entries"
     },
     {
       "key": "willow_one_backup",
@@ -915,7 +899,7 @@
       "discovery": true,
       "skipped": false,
       "ok": true,
-      "parsed": 6,
+      "parsed": 8,
       "matched": 0,
       "used": 0,
       "error": "discovered but no usable Tamil/sports rows",
@@ -930,7 +914,7 @@
       "discovery": true,
       "skipped": false,
       "ok": true,
-      "parsed": 6,
+      "parsed": 8,
       "matched": 0,
       "used": 0,
       "error": "discovered but no usable Tamil/sports rows",
@@ -975,12 +959,12 @@
       "discovery": true,
       "skipped": false,
       "ok": true,
-      "parsed": 6,
-      "matched": 6,
-      "used": 6,
+      "parsed": 9,
+      "matched": 9,
+      "used": 9,
       "error": "",
       "tamil": 0,
-      "sports": 6,
+      "sports": 9,
       "discovered": true
     },
     {
@@ -1000,19 +984,19 @@
     }
   ],
   "main": {
-    "total": 751,
+    "total": 748,
     "tamilChannels": 663,
     "biggBoss": 1,
-    "sports": 87,
-    "assertedLanguage": 48,
+    "sports": 84,
+    "assertedLanguage": 47,
     "streamTypes": {
       "protocol": {
-        "HLS": 488,
+        "HLS": 485,
         "DASH": 252,
         "unknown": 11
       },
       "drm": {
-        "none": 516,
+        "none": 513,
         "ClearKey": 235
       },
       "source": {
@@ -1025,8 +1009,8 @@
         "JioTV+ 24": 34,
         "SmartIPTV Jio": 29,
         "Pavish TV": 15,
-        "Sports IPTV": 12,
         "JioTV+ 32": 11,
+        "Sports IPTV": 11,
         "Special": 10,
         "Jo/Zoh2": 6,
         "Jo/Zohplx": 5,
@@ -1034,12 +1018,11 @@
         "Jo/Zoh": 3,
         "JioTV+": 3,
         "Kirubanandem": 2,
-        "SonyLIV 3": 2,
         "Sportlink-wtf/Sport": 1
       }
     },
     "channelsWithAlternates": 146,
-    "brands": 502,
+    "brands": 500,
     "byGroup": {
       "Bigg Boss Tamil 24/7": 1,
       "Tamil - Entertainment": 180,
@@ -1055,22 +1038,22 @@
       "Sports - Star Sports - Tamil": 8,
       "Sports - Star Sports - English": 21,
       "Sports - Sony Sports - Tamil": 7,
-      "Sports - Sony Sports - English": 31,
+      "Sports - Sony Sports - English": 29,
       "Sports - FanCode - English": 2,
-      "Sports - Willow - English": 8,
+      "Sports - Willow - English": 7,
       "Sports - Ten Sports - English": 4,
       "Sports - DD Sports - Tamil": 2,
       "Sports - Sports18 - English": 4
     }
   },
   "review": {
-    "total": 45,
+    "total": 49,
     "byGroup": {
-      "Review - language uncertain": 45
+      "Review - language uncertain": 49
     }
   },
   "bySource": {
-    "total": 751,
+    "total": 748,
     "catalogues": {
       "TWC Tamil": 204,
       "Tamil World": 114,
@@ -1081,8 +1064,8 @@
       "JioTV+ 24": 34,
       "SmartIPTV Jio": 29,
       "Pavish TV": 15,
-      "Sports IPTV": 12,
       "JioTV+ 32": 11,
+      "Sports IPTV": 11,
       "Special": 10,
       "Jo/Zoh2": 6,
       "Jo/Zohplx": 5,
@@ -1090,20 +1073,19 @@
       "JioTV+": 3,
       "Jo/Zoh": 3,
       "Kirubanandem": 2,
-      "SonyLIV 3": 2,
       "Sportlink-wtf/Sport": 1
     }
   },
   "dropped": {
-    "unusable name": 1533,
-    "not https": 5276,
-    "other regional language": 3255,
-    "not Tamil": 14414,
-    "raw container or audio-only": 28,
+    "unusable name": 1521,
+    "not https": 5182,
+    "other regional language": 3247,
+    "not Tamil": 14324,
+    "raw container or audio-only": 26,
     "expired token": 3748,
     "radio/audio channel": 219,
-    "duplicate stream": 231,
-    "alternate stream beyond cap": 246
+    "duplicate stream": 232,
+    "alternate stream beyond cap": 243
   },
   "remapped": [],
   "missingSportsFamilies": [

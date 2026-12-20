@@ -1,21 +1,11 @@
 [
   {
-    "name": "ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19",
-    "family": "Prime Sports",
+    "name": "Al Nassr Fc Vs Al Kholood Club",
+    "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
-    }
-  },
-  {
-    "name": "ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
@@ -30,37 +20,7 @@
     }
   },
   {
-    "name": "Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
-    }
-  },
-  {
-    "name": "Charlton Athletic F.c Women Vs Arsenal Women",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Charlton vs. Arsenal",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Cricket-BBL 2026-27: Scorchers vs Hurricanes - 7th Match",
+    "name": "Bristol Bears vs Harlequin F.C. - Rugby",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -100,7 +60,7 @@
     }
   },
   {
-    "name": "England Vs South Africa",
+    "name": "Deportivo Alaves Vs Elche Cf",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -110,13 +70,43 @@
     }
   },
   {
-    "name": "Germany Women Vs Belgium Women",
+    "name": "Genoa vs. Udinese",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Getafe Cf Vs Levante",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
       "key": "fancode_five",
       "label": "Fancode 5 (fancode_five)",
       "origin": "index"
+    }
+  },
+  {
+    "name": "Gulf Giants Vs Abu Dhabi Knight Riders",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "International League T20 2026 - Final - Abu Dhabi Knight Riders vs Gulf Giants",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
     }
   },
   {
@@ -126,16 +116,6 @@
     "source": {
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Jwala Kings Vs Har Ki Pauri Knight",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
@@ -150,7 +130,27 @@
     }
   },
   {
-    "name": "Manchester City Women Vs Everton Women",
+    "name": "Man Utd vs. Spurs",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
+    }
+  },
+  {
+    "name": "Muscat Thunderers Vs Yalla Shabab Giants",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Ny Vs Atl",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -170,12 +170,22 @@
     }
   },
   {
-    "name": "Royal Oman Stallions Vs Majees Titans",
-    "family": "FanCode",
+    "name": "Richmond vs. Charleston",
+    "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Rockstar Energy Open",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
       "origin": "index"
     }
   },
@@ -400,6 +410,26 @@
     }
   },
   {
+    "name": "Spain Women Vs Netherlands Women",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Sporting De Gijón Vs Leganes",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "Star Sports 3",
     "family": "Star Sports",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -436,6 +466,16 @@
     "source": {
       "key": "jiotv_16",
       "label": "JioTV+ 16 (jiotv_16)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "West Indies Women Vs Pakistan Women",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },

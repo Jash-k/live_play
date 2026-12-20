@@ -1,9 +1,9 @@
 #EXTM3U
 #PLAYLIST:JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil
 #NOTE:Community source metadata only; playback and rights not independently verified.
-#GENERATED:2026-12-20T12:27:25.985Z
-#ENTRIES:751
-#SUMMARY:663 Tamil channels, 1 Bigg Boss Tamil, 87 sports feeds
+#GENERATED:2026-12-20T18:29:37.601Z
+#ENTRIES:748
+#SUMMARY:663 Tamil channels, 1 Bigg Boss Tamil, 84 sports feeds
 
 #EXTINF:-1 tvg-id="" tvg-name="Bigg Boss Tamil 24/7 [JioTV+ 16]" tvg-logo="https://static.wikia.nocookie.net/bigbrother/images/0/01/Tamil10_Logo.png/revision/latest/thumbnail/width/360/height/360?cb=20260807161818" group-title="Bigg Boss Tamil 24/7" tvg-language="Tamil" base-name="Bigg Boss Tamil 24/7" stream-source="JioTV+ 16",Bigg Boss Tamil 24/7 [JioTV+ 16]
 https://rahulgpr.riobucky17.workers.dev/?id=10450
@@ -2768,7 +2768,7 @@ https://game.playindia.fun/Jtv/RiYlIZ/Jtv.mpd?id=1106
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc04426ac28359a7b620934ddbbecb7c:0074c460557b1f21a60fa0aada550e3a,8fc8499852ea5182b2a9307bd921cea1:c0ff2fbd59e26d6633f98af470c4d7b6
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797757841~exp=1797779441~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=6505522e3132c86b8b8431bdff986b6e86876594d30e64677a23ec86eeffe1b6
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797780847~exp=1797802447~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=08cada3542386084bbc3fb7b07a3ce66ee3a2e0688b81d5a7fcacc594c889c95
 
 #EXTINF:-1 tvg-id="1141" tvg-name="Star Sports 2 [DASH · ClearKey · JTV DRM]" tvg-logo="https://img.media.jio.com/tvpimages/11/30/302116_1749666029079_l_medium.jpg" group-title="Sports - Star Sports - English" tvg-language="English" base-name="Star Sports 2" stream-type="DASH" stream-drm="ClearKey" stream-source="JTV DRM",Star Sports 2 [DASH · ClearKey · JTV DRM]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2801,7 +2801,7 @@ https://game.playindia.fun/Jtv/RiYlIZ/Jtv.mpd?id=1109
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2c443dffefb256a5b7a1364cc4af3529:1d78f35200eb5977a95de669788cf128,25fbb2a932b25e9aacae947b2f873d3c:ac6a6a416b9d26be6819e80c2fe5d39f
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd?__hdnea__=st=1797757841~exp=1797779441~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=d4dabd3a16bc604feaf1c94c19fb98e78355b1152d14b4a623e4fa25d3c8877a
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd?__hdnea__=st=1797780847~exp=1797802447~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=880e37527d5fb1dd6a86216e38d7530724b288f1764b876f63a08114644e677a
 
 #EXTINF:-1 tvg-id="1389" tvg-name="Star Sports 3 [DASH · ClearKey · Jo/Zohplx]" tvg-logo="https://img.media.jio.com/tvpimages/78/2/302117_1749666092192_l_medium.jpg" group-title="Sports - Star Sports - English" tvg-language="English" base-name="Star Sports 3" stream-type="DASH" stream-drm="ClearKey" stream-source="Jo/Zohplx",Star Sports 3 [DASH · ClearKey · Jo/Zohplx]
 #EXTVLCOPT:http-user-agent=Denver1769
@@ -3020,12 +3020,6 @@ https://bd.drmlive.net/toffee/cdn/live/ten_cricket/playlist.m3u8
 #EXTINF:-1 tvg-id="ten_cricket" tvg-name="SONY TEN Cricket [HLS · JioTV+ 16]" tvg-logo="https://images.toffeelive.com/images/program/301891/logo/240x240/mobile_logo_578686001735197654.png" group-title="Sports - Sony Sports - English" tvg-language="English" base-name="SONY TEN Cricket" stream-type="HLS" stream-source="JioTV+ 16",SONY TEN Cricket [HLS · JioTV+ 16]
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 
-#EXTINF:-1 tvg-id="1090559930_ENG" tvg-name="Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG] [HLS · SonyLIV 3]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="Sports - Sony Sports - English" tvg-language="English" base-name="Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG]" stream-type="HLS" stream-source="SonyLIV 3",Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG] [HLS · SonyLIV 3]
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797812798~acl=/*~id=56001081377226612213218297034165~hmac=a2786cd337153e8e173bbee2d2fa738adc0698833c09d03541be9c228be29e28
-
-#EXTINF:-1 tvg-id="1090560124_ENG" tvg-name="Sri Lanka vs India - Final - 20 Dec 2026 [ENG] [HLS · SonyLIV 3]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031292/1797664549938972_AC26_womens_U19_final_SL_vs_INDIA_live_landscape_thumb.jpg" group-title="Sports - Sony Sports - English" tvg-language="English" base-name="Sri Lanka vs India - Final - 20 Dec 2026 [ENG]" stream-type="HLS" stream-source="SonyLIV 3",Sri Lanka vs India - Final - 20 Dec 2026 [ENG] [HLS · SonyLIV 3]
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797812798~acl=/*~id=56001081377226612213218297034165~hmac=a2786cd337153e8e173bbee2d2fa738adc0698833c09d03541be9c228be29e28
-
 #EXTINF:-1 tvg-id="fancode1" tvg-name="FANCODE 1 [DASH · ClearKey · Sportlink-wtf/Sports]" tvg-logo="https://i.ibb.co/jvS7zkgW/images.png" group-title="Sports - FanCode - English" tvg-language="English" base-name="FANCODE 1" stream-type="DASH" stream-drm="ClearKey" stream-source="Sportlink-wtf/Sports",FANCODE 1 [DASH · ClearKey · Sportlink-wtf/Sports]
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -3045,9 +3039,6 @@ https://tvsen5.aynaott.com/willowhd/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="WILLOW CRICKET HD [HLS · Special]" tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sports - Willow - English" tvg-language="English" base-name="WILLOW CRICKET HD" stream-type="HLS" stream-source="Special",WILLOW CRICKET HD [HLS · Special]
 https://d1bz14289ojrvl.cloudfront.net/out/v1/828288b4f25c407189eb6104893fad9e/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Willow HD TV [HLS · Sports IPTV]" tvg-logo="https://s3.aynaott.com/storage/94a778ec3219f7eb54bdf1ee07a95788" group-title="Sports - Willow - English" tvg-language="English" base-name="Willow HD TV" stream-type="HLS" stream-source="Sports IPTV",Willow HD TV [HLS · Sports IPTV]
-https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1779283803&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=2fe7bf4f892cf09f80087b8146545bad
 
 #EXTINF:-1 tvg-id="willowsports" tvg-name="WILLOW SPORTS [DASH · Sportlink-wtf/Sports]" tvg-logo="https://i.ibb.co/mV3bdZvn/images-3.png" group-title="Sports - Willow - English" tvg-language="English" base-name="WILLOW SPORTS" stream-type="DASH" stream-source="Sportlink-wtf/Sports",WILLOW SPORTS [DASH · Sportlink-wtf/Sports]
 #KODIPROP:inputstream=inputstream.adaptive
