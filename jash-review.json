@@ -1,5 +1,25 @@
 [
   {
+    "name": "ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
+    }
+  },
+  {
+    "name": "ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "Athletic Club vs CA Osasuna",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -10,7 +30,37 @@
     }
   },
   {
-    "name": "Charge vs. Sirens",
+    "name": "Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
+    }
+  },
+  {
+    "name": "Charlton Athletic F.c Women Vs Arsenal Women",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Charlton vs. Arsenal",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Cricket-BBL 2026-27: Scorchers vs Hurricanes - 7th Match",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
@@ -50,6 +100,26 @@
     }
   },
   {
+    "name": "England Vs South Africa",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Germany Women Vs Belgium Women",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "Jamaica Scorpions vs Barbados Pride",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -60,13 +130,13 @@
     }
   },
   {
-    "name": "Kansas City Comets vs. Lehigh Valley Spirits",
-    "family": "Prime Sports",
+    "name": "Jwala Kings Vs Har Ki Pauri Knight",
+    "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
     }
   },
   {
@@ -80,12 +150,12 @@
     }
   },
   {
-    "name": "NLL: Oshawa FireWolves vs San Diego Seals",
-    "family": "Prime Sports",
+    "name": "Manchester City Women Vs Everton Women",
+    "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
@@ -96,6 +166,16 @@
     "source": {
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Royal Oman Stallions Vs Majees Titans",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
