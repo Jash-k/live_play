@@ -1,10 +1,10 @@
 # Current curated feed
 
-Generated 2026-12-20T23:37:45.302Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-21T05:47:49.816Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-749 stream options in `jash-live.m3u`: 663 Tamil channels, 1 Bigg Boss Tamil, 85 sports feeds.
+748 stream options in `jash-live.m3u`: 663 Tamil channels, 1 Bigg Boss Tamil, 84 sports feeds.
 38 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-749 of those streams are also published in `jash-by-source.m3u`, filed under the 20 sources that supplied them.
+748 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
@@ -22,7 +22,7 @@ Generated 2026-12-20T23:37:45.302Z by `scripts/curate-live.mjs` — do not edit 
 | Sports - Star Sports - Tamil | 8 |
 | Sports - Star Sports - English | 21 |
 | Sports - Sony Sports - Tamil | 7 |
-| Sports - Sony Sports - English | 30 |
+| Sports - Sony Sports - English | 29 |
 | Sports - FanCode - English | 2 |
 | Sports - Willow - English | 7 |
 | Sports - Ten Sports - English | 4 |
@@ -51,7 +51,6 @@ Generated 2026-12-20T23:37:45.302Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ | 3 |
 | Jo/Zoh | 3 |
 | Kirubanandem | 2 |
-| SonyLIV 3 | 1 |
 | Sportlink-wtf/Sport | 1 |
 
 ## Channels (alternate streams of the same brand may repeat)
@@ -798,12 +797,11 @@ Generated 2026-12-20T23:37:45.302Z by `scripts/curate-live.mjs` — do not edit 
 - Sony Ten 4 Tamil [HLS · SmartIPTV Jio]
 - Sony Ten 4 Tamil [DASH · ClearKey · JioTV+ 24]
 
-### Sports - Sony Sports - English (30)
+### Sports - Sony Sports - English (29)
 
 - [BD] Sony Ten Cricket [HLS · Sports IPTV]
 - [BD] Sony Ten Sports 1 HD [HLS · Sports IPTV]
 - [BD] Sony Ten Sports 5 HD [HLS · Sports IPTV]
-- 2nd ODI - 21 Dec 2026 [ENG] [HLS · SonyLIV 3]
 - Sony Sports Ten 1 [HLS · Sports IPTV]
 - Sony Sports Ten 1 [HLS · Jo/Zoh2]
 - Sony Sports Ten 1 HD [HLS · Jo/Zoh2]
@@ -878,7 +876,7 @@ Generated 2026-12-20T23:37:45.302Z by `scripts/curate-live.mjs` — do not edit 
 | iqbal8846/sports-iptv | static | 12 |
 | kirubanandem/iptv_playlist | static | 2 |
 | maybetv/Jo/Zoh2.m3u | github | 6 |
-| maybetv/Jo/Zoh.m3u | github | 7 |
+| maybetv/Jo/Zoh.m3u | github | 6 |
 | maybetv/Jo/Zohplx.m3u | github | 5 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
@@ -888,9 +886,8 @@ Generated 2026-12-20T23:37:45.302Z by `scripts/curate-live.mjs` — do not edit 
 | Special (special) | pinned | 12 |
 | JioTV+ (jiotv) | discovered | 8 |
 | JioTV+ 24 (jiotv_24) | discovered | 34 |
-| SonyLIV 3 (sonyliv_three) | discovered | 1 |
-| Fancode 5 (fancode_five) | discovered | 1 |
+| Fancode 5 (fancode_five) | discovered | 2 |
 
-Sources that returned nothing this run: 18 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 20 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.

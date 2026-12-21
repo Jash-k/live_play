@@ -10,6 +10,16 @@
     }
   },
   {
+    "name": "Canada Vs Uganda",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "DD Sports",
     "family": "DD Sports",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -60,13 +70,13 @@
     }
   },
   {
-    "name": "Monster Jam LIVE From Anaheim, CA",
-    "family": "Prime Sports",
+    "name": "Nepal Vs Kuwait",
+    "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
     }
   },
   {
@@ -340,16 +350,6 @@
     }
   },
   {
-    "name": "Tasmania Women Vs Victoria Women",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
-      "origin": "index"
-    }
-  },
-  {
     "name": "Windward Islands Volcanoes vs Guyana Harpy Eagles",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -360,7 +360,7 @@
     }
   },
   {
-    "name": "Winter Showcase: Long Island Nets vs. Rio Grande Valley Vipers",
+    "name": "Winter Showcase: Oklahoma City Blue vs. Cleveland Charge",
     "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
