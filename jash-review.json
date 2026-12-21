@@ -1,5 +1,15 @@
 [
   {
+    "name": "Al Riyadh Sc Vs Al Hilal Sfc",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "Athletic Club vs CA Osasuna",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -10,13 +20,13 @@
     }
   },
   {
-    "name": "Canada Vs Uganda",
-    "family": "FanCode",
+    "name": "Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat",
+    "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
-      "origin": "index"
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
     }
   },
   {
@@ -50,6 +60,16 @@
     }
   },
   {
+    "name": "Ganga Warriors Vs Bhagwanpur Heroes",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "Jamaica Scorpions vs Barbados Pride",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -66,16 +86,6 @@
     "source": {
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Nepal Vs Kuwait",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
@@ -357,26 +367,6 @@
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
       "origin": "index"
-    }
-  },
-  {
-    "name": "Winter Showcase: Oklahoma City Blue vs. Cleveland Charge",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
-    }
-  },
-  {
-    "name": "WPT Prime Championship Final Table",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "maybetv_Jo__Zoh.m3u",
-      "label": "maybetv/Jo/Zoh.m3u",
-      "origin": "github"
     }
   }
 ]

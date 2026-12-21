@@ -1,17 +1,24 @@
 #EXTM3U
 #PLAYLIST:JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil - review queue
 #NOTE:Not part of the main feed: sports rows without a verifiable Tamil/English label.
-#GENERATED:2026-12-21T05:47:49.816Z
-#ENTRIES:38
+#GENERATED:2026-12-21T15:35:27.859Z
+#ENTRIES:37
+
+#EXTINF:-1 tvg-id="4251002" tvg-name="Al Riyadh Sc Vs Al Hilal Sfc [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Al Riyadh Sc Vs Al Hilal Sfc" stream-type="HLS" stream-source="Fancode 5",Al Riyadh Sc Vs Al Hilal Sfc [HLS · Fancode 5]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+https://in-mc-vod.fancode.com/mumbai/4251002_english_hls_9b3feb99e447730_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Athletic Club vs CA Osasuna [HLS · JioTV+]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/131151_5427_ATH_OSN_FC-Web.png" group-title="Review - language uncertain" base-name="Athletic Club vs CA Osasuna" stream-type="HLS" stream-source="JioTV+",Athletic Club vs CA Osasuna [HLS · JioTV+]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://www.fancode.com/
 https://dai-partner.fancode.com/primary/131151_english_hls_8336bb11413648_1ta-di_h264/index.m3u8
 
-#EXTINF:-1 tvg-id="4251200" tvg-name="Canada Vs Uganda [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Canada Vs Uganda" stream-type="HLS" stream-source="Fancode 5",Canada Vs Uganda [HLS · Fancode 5]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-https://in-mc-vod.fancode.com/mumbai/4251200_english_hls_fc7962e09763969_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="B0HRMD58Q9" tvg-name="Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat [DASH · ClearKey · Jo/Zoh]" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c3845246-ea2f-4076-850b-61b23df58a97/2/BOXART-16X9/en-US._UR1920%2C1080_CLs%7C1920%2C1080%7C/G/bundle/BottomRightCardGradient16x9.png%2C/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0%2C0%2C1920%2C1080+0%2C0%2C1920%2C1080+1724%2C885%2C117%2C117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Review - language uncertain" base-name="Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat" stream-type="DASH" stream-drm="ClearKey" stream-source="Jo/Zoh",Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat [DASH · ClearKey · Jo/Zoh]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=00ba1246b8dc4783fb36511dc0333e1f:0626f88483f3aec1592f4ef815b92ebc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ofvvguo95r/out/v1/ba44a38786294251a32bc59dcc215d2c/cenc.mpd
 
 #EXTINF:-1 tvg-id="223" tvg-name="DD Sports [HLS · Sportlink-wtf/Sports]" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-941-j5mhk5fc-v1/imageContent-941-j5mhk5fc-m1.png" group-title="Review - language uncertain" base-name="DD Sports" stream-type="HLS" stream-source="Sportlink-wtf/Sports",DD Sports [HLS · Sportlink-wtf/Sports]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
@@ -33,6 +40,10 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=204
 #EXTVLCOPT:http-referrer=https://dishhomego.com.np/
 https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
 
+#EXTINF:-1 tvg-id="4251658" tvg-name="Ganga Warriors Vs Bhagwanpur Heroes [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Ganga Warriors Vs Bhagwanpur Heroes" stream-type="HLS" stream-source="Fancode 5",Ganga Warriors Vs Bhagwanpur Heroes [HLS · Fancode 5]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+https://in-mc-vod.fancode.com/mumbai/4251658_english_hls_50a1940f5016129_1ta-di_h264/index.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Jamaica Scorpions vs Barbados Pride [HLS · JioTV+]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-Test_web.jpg" group-title="Review - language uncertain" base-name="Jamaica Scorpions vs Barbados Pride" stream-type="HLS" stream-source="JioTV+",Jamaica Scorpions vs Barbados Pride [HLS · JioTV+]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://www.fancode.com/
@@ -42,10 +53,6 @@ https://in-mc-fblive.fancode.com/mumbai/141951_english_hls_2bb96b873655442_1ta-d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://www.fancode.com/
 https://in-mc-fblive.fancode.com/mumbai/141678_english_hls_8ab66fba0a64507_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 tvg-id="4251201" tvg-name="Nepal Vs Kuwait [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Nepal Vs Kuwait" stream-type="HLS" stream-source="Fancode 5",Nepal Vs Kuwait [HLS · Fancode 5]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-https://in-mc-vod.fancode.com/mumbai/4251201_english_hls_1578ab36d687449_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="RCD Mallorca vs Valencia CF [HLS · JioTV+]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/131154_5427_MRC_VAL_FC-Web.png" group-title="Review - language uncertain" base-name="RCD Mallorca vs Valencia CF" stream-type="HLS" stream-source="JioTV+",RCD Mallorca vs Valencia CF [HLS · JioTV+]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -175,7 +182,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1389
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2904732c8fb55ebeaa0f59316916997e:f69101b71872dcfb2cd1987d3773c0f4,82dc7db814ef5165a3d93102f40a5142:f767c4c59fbfeaf84754994a0ed5dc8b
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1797823795~exp=1797845395~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=6fb8cabf94d3fd9d3a8dbee4bdb5616d261453ae8529950d6715e43759475212
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1797856363~exp=1797877963~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=62bb6f20f8c0b1be31cfd3c5ca8b21107f836c404a58efd7f935c29fb07c634e
 
 #EXTINF:-1 tvg-id="1389" tvg-name="Star Sports 3 [DASH · ClearKey · JioTV+ 28]" tvg-logo="https://img.media.jio.com/tvpimages/78/2/302117_1749666092192_l_medium.jpg" group-title="Review - language uncertain" base-name="Star Sports 3" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 28",Star Sports 3 [DASH · ClearKey · JioTV+ 28]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -193,17 +200,3 @@ https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c04512
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://www.fancode.com/
 https://in-mc-fblive.fancode.com/mumbai/141952_english_hls_5c3f8113e668281_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 tvg-id="B0HSF4KQLJ" tvg-name="Winter Showcase: Oklahoma City Blue vs. Cleveland Charge [DASH · ClearKey · Jo/Zoh]" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a5519996-843d-483a-b402-2da270049f77/2/BOXART-16X9/en-US._UR1920%2C1080_CLs%7C1920%2C1080%7C/G/bundle/BottomRightCardGradient16x9.png%2C/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0%2C0%2C1920%2C1080+0%2C0%2C1920%2C1080+1578%2C847%2C263%2C156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Review - language uncertain" base-name="Winter Showcase: Oklahoma City Blue vs. Cleveland Charge" stream-type="DASH" stream-drm="ClearKey" stream-source="Jo/Zoh",Winter Showcase: Oklahoma City Blue vs. Cleveland Charge [DASH · ClearKey · Jo/Zoh]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4ee9b41e5053ef434c13dbb783df9e32:a275236600bfaedf230286f7b71b0a99
-https://ABBI5XWAAAAAAAAMKVAUPCQL2M5PA.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprPDofBhprKHOfA2pjbG91ZGZyb250AngoZmlkOjAxYTI5NjAzLWE2ZmMtNzY5ZS04ZTgzLTQyOWFmY2Q1ZTIwYxkBOKEFoQJ4My82YnNvMWRiZGJuL291dC92MS85ZGJkN2U1MTljZjM0ZmUyYTUzYTg1ZWU4NWJjNDA3Zlgg7buVNfYQ-n6YC_r3J_eov7IiW9iQWCOdsi1hwRaGk3M/IAD/eca36ed77d48423598032b063e0426c5/v1/dash/487368008139/imdbtv_amzn1_dv_live_csid_e651883d-0750-447f-a030-e1edfc2e264a_us-east-1_iad_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/6bso1dbdbn/out/v1/9dbd7e519cf34fe2a53a85ee85bc407f/ae701c5c-6974-418f-9529-167df5b142a3-cenc.mpd?aws.sessionId=64c80b74-04b2-40f9-befa-75640d9f490a
-
-#EXTINF:-1 tvg-id="B0HSY17QGS" tvg-name="WPT Prime Championship Final Table [DASH · ClearKey · Jo/Zoh]" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5e04c92f-2438-448d-9efa-7feafd79b1f7/6/BOXART-16X9/en-US._UR1920%2C1080_CLs%7C1920%2C1080%7C/G/bundle/BottomRightCardGradient16x9.png%2C/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0%2C0%2C1920%2C1080+0%2C0%2C1920%2C1080+1578%2C847%2C263%2C156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Review - language uncertain" base-name="WPT Prime Championship Final Table" stream-type="DASH" stream-drm="ClearKey" stream-source="Jo/Zoh",WPT Prime Championship Final Table [DASH · ClearKey · Jo/Zoh]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0
-https://a39live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprPCUKBhprKF6KA2Zha2FtYWkCeChmaWQ6MDFhMjk1YjEtNGU2OS03NGQyLWJkNWYtZWRhYTZiM2UzZGZjGQE4oQWhAngzL2RqdXZvZjhhczIvb3V0L3YxL2M2NmYyMzQ3MTU0MTQzNDRhMDUyY2YyOWYzOTAxNmNkWCBi9GGYvwykJmZTXMDZ6fUkjf4YzAYY29gs5-wKuF-Caw/IAD/5918655e115844c2b6759d1937cce66c/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-east-1_iad_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/djuvof8as2/out/v1/c66f234715414344a052cf29f39016cd/42650e56-2104-40af-aac2-a2b0f3004a90-cenc.mpd?aws.sessionId=5e642faf-5a42-4b1e-8f34-5e7501cc03e6
