@@ -1,10 +1,10 @@
 # Current curated feed
 
-Generated 2026-12-21T23:04:17.063Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-22T06:48:01.232Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-748 stream options in `jash-live.m3u`: 663 Tamil channels, 1 Bigg Boss Tamil, 84 sports feeds.
-37 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-748 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
+749 stream options in `jash-live.m3u`: 663 Tamil channels, 1 Bigg Boss Tamil, 85 sports feeds.
+39 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+749 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
@@ -24,7 +24,7 @@ Generated 2026-12-21T23:04:17.063Z by `scripts/curate-live.mjs` — do not edit 
 | Sports - Sony Sports - Tamil | 7 |
 | Sports - Sony Sports - English | 29 |
 | Sports - FanCode - English | 2 |
-| Sports - Willow - English | 7 |
+| Sports - Willow - English | 8 |
 | Sports - Ten Sports - English | 4 |
 | Sports - DD Sports - Tamil | 2 |
 | Sports - Sports18 - English | 4 |
@@ -42,8 +42,8 @@ Generated 2026-12-21T23:04:17.063Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ 24 | 34 |
 | SmartIPTV Jio | 29 |
 | Pavish TV | 15 |
+| Sports IPTV | 12 |
 | JioTV+ 32 | 11 |
-| Sports IPTV | 11 |
 | Special | 10 |
 | Jo/Zoh2 | 6 |
 | Jo/Zohplx | 5 |
@@ -834,10 +834,11 @@ Generated 2026-12-21T23:04:17.063Z by `scripts/curate-live.mjs` — do not edit 
 - FANCODE 1 [DASH · ClearKey · Sportlink-wtf/Sports]
 - Fancode HD [DASH · JioTV+ 32]
 
-### Sports - Willow - English (7)
+### Sports - Willow - English (8)
 
 - Willow (720p) [HLS · Tamil World]
 - WILLOW CRICKET HD [HLS · Special]
+- Willow HD TV [HLS · Sports IPTV]
 - WILLOW SPORTS [DASH · Sportlink-wtf/Sports]
 - WILLOW SPORTS [DASH · ClearKey · Sportlink-wtf/Sport]
 - Willow Sports (1080p) [HLS · Tamil World]
@@ -873,10 +874,10 @@ Generated 2026-12-21T23:04:17.063Z by `scripts/curate-live.mjs` — do not edit 
 | amazeyourself/tamil-local-iptv | static | 45 |
 | Vishvakumar/pavish-family-tv | static | 15 |
 | 3DFM07/smartiptv-api-JioTv.m3u8 | static | 33 |
-| iqbal8846/sports-iptv | static | 12 |
+| iqbal8846/sports-iptv | static | 13 |
 | kirubanandem/iptv_playlist | static | 2 |
 | maybetv/Jo/Zoh2.m3u | github | 6 |
-| maybetv/Jo/Zoh.m3u | github | 6 |
+| maybetv/Jo/Zoh.m3u | github | 8 |
 | maybetv/Jo/Zohplx.m3u | github | 5 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
@@ -884,10 +885,10 @@ Generated 2026-12-21T23:04:17.063Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ 16 (jiotv_16) | pinned | 86 |
 | JioTV+ 28 (jiotv_28) | pinned | 73 |
 | Special (special) | pinned | 12 |
-| Prime Sports 1 (prime_sports_one) | pinned | 1 |
 | JioTV+ (jiotv) | discovered | 8 |
 | JioTV+ 24 (jiotv_24) | discovered | 34 |
+| Fancode 5 (fancode_five) | discovered | 1 |
 
-Sources that returned nothing this run: 28 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 26 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.
