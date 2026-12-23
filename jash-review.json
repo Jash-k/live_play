@@ -10,16 +10,6 @@
     }
   },
   {
-    "name": "Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
-      "origin": "index"
-    }
-  },
-  {
     "name": "DD Sports",
     "family": "DD Sports",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -47,16 +37,6 @@
       "key": "sportlive18_Sportlink-wtf__Sports.m3u",
       "label": "sportlive18/Sportlink-wtf/Sports.m3u",
       "origin": "github"
-    }
-  },
-  {
-    "name": "Ganga Warriors Vs Roorkee Striker",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
-      "origin": "index"
     }
   },
   {
@@ -314,9 +294,9 @@
     "family": "Star Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "maybetv_Jo__Zoh2.m3u",
-      "label": "maybetv/Jo/Zoh2.m3u",
-      "origin": "github"
+      "key": "siddxelce_jtv1mpd",
+      "label": "SIDDXELCE/JTV1MPD",
+      "origin": "static"
     }
   },
   {
@@ -324,9 +304,9 @@
     "family": "Star Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "siddxelce_jtv1mpd",
-      "label": "SIDDXELCE/JTV1MPD",
-      "origin": "static"
+      "key": "jiotv_16",
+      "label": "JioTV+ 16 (jiotv_16)",
+      "origin": "index"
     }
   },
   {
@@ -350,22 +330,22 @@
     }
   },
   {
-    "name": "Sydney Thunder Vs Adelaide Strikers",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
-      "origin": "index"
-    }
-  },
-  {
     "name": "Windward Islands Volcanoes vs Guyana Harpy Eagles",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Yalla Shabab Giants Vs Majees Titans",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   }
