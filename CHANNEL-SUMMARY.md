@@ -1,10 +1,10 @@
 # Current curated feed
 
-Generated 2026-12-23T19:03:08.754Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-24T00:26:39.213Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-747 stream options in `jash-live.m3u`: 663 Tamil channels, 0 Bigg Boss Tamil, 84 sports feeds.
-35 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-747 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
+748 stream options in `jash-live.m3u`: 663 Tamil channels, 0 Bigg Boss Tamil, 85 sports feeds.
+36 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+748 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
@@ -23,7 +23,7 @@ Generated 2026-12-23T19:03:08.754Z by `scripts/curate-live.mjs` — do not edit 
 | Sports - Sony Sports - Tamil | 7 |
 | Sports - Sony Sports - English | 29 |
 | Sports - FanCode - English | 2 |
-| Sports - Willow - English | 7 |
+| Sports - Willow - English | 8 |
 | Sports - Ten Sports - English | 4 |
 | Sports - DD Sports - Tamil | 2 |
 | Sports - Sports18 - English | 4 |
@@ -41,8 +41,8 @@ Generated 2026-12-23T19:03:08.754Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ 24 | 34 |
 | SmartIPTV Jio | 29 |
 | Pavish TV | 15 |
+| Sports IPTV | 12 |
 | JioTV+ 32 | 11 |
-| Sports IPTV | 11 |
 | Special | 10 |
 | Jo/Zoh2 | 6 |
 | Jo/Zohplx | 5 |
@@ -797,8 +797,8 @@ Generated 2026-12-23T19:03:08.754Z by `scripts/curate-live.mjs` — do not edit 
 - [BD] Sony Ten Cricket [HLS · Sports IPTV]
 - [BD] Sony Ten Sports 1 HD [HLS · Sports IPTV]
 - [BD] Sony Ten Sports 5 HD [HLS · Sports IPTV]
-- Sony Sports Ten 1 [HLS · Sports IPTV]
 - Sony Sports Ten 1 [HLS · Jo/Zoh2]
+- Sony Sports Ten 1 HD [HLS · Sports IPTV]
 - Sony Sports Ten 1 HD [HLS · Jo/Zoh2]
 - Sony Sports Ten 1 HD SonyLiv [HLS · Jo/Zoh]
 - Sony Sports Ten 2 [HLS · Sports IPTV]
@@ -806,8 +806,8 @@ Generated 2026-12-23T19:03:08.754Z by `scripts/curate-live.mjs` — do not edit 
 - Sony Sports Ten 2 HD [HLS · Jo/Zoh2]
 - Sony Sports Ten 2 HD SonyLiv [HLS · Jo/Zoh]
 - Sony Sports Ten 2 SD SonyLiv [HLS · JioTV+]
-- Sony Sports Ten 5 [HLS · Sports IPTV]
 - Sony Sports Ten 5 [HLS · Jo/Zoh2]
+- Sony Sports Ten 5 HD [HLS · Sports IPTV]
 - Sony Sports Ten 5 HD [HLS · Jo/Zoh2]
 - Sony Sports Ten 5 HD SonyLiv [HLS · Jo/Zoh]
 - Sony Sports Ten 5 SD SonyLiv [HLS · JioTV+]
@@ -829,10 +829,11 @@ Generated 2026-12-23T19:03:08.754Z by `scripts/curate-live.mjs` — do not edit 
 - FANCODE 1 [DASH · ClearKey · Sportlink-wtf/Sports]
 - Fancode HD [DASH · JioTV+ 32]
 
-### Sports - Willow - English (7)
+### Sports - Willow - English (8)
 
 - Willow (720p) [HLS · Tamil World]
 - WILLOW CRICKET HD [HLS · Special]
+- Willow HD TV [HLS · Sports IPTV]
 - WILLOW SPORTS [DASH · Sportlink-wtf/Sports]
 - WILLOW SPORTS [DASH · ClearKey · Sportlink-wtf/Sport]
 - Willow Sports (1080p) [HLS · Tamil World]
@@ -868,10 +869,10 @@ Generated 2026-12-23T19:03:08.754Z by `scripts/curate-live.mjs` — do not edit 
 | amazeyourself/tamil-local-iptv | static | 45 |
 | Vishvakumar/pavish-family-tv | static | 15 |
 | 3DFM07/smartiptv-api-JioTv.m3u8 | static | 33 |
-| iqbal8846/sports-iptv | static | 12 |
+| iqbal8846/sports-iptv | static | 13 |
 | kirubanandem/iptv_playlist | static | 2 |
 | maybetv/Jo/Zoh2.m3u | github | 6 |
-| maybetv/Jo/Zoh.m3u | github | 4 |
+| maybetv/Jo/Zoh.m3u | github | 5 |
 | maybetv/Jo/Zohplx.m3u | github | 5 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |

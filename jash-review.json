@@ -1,5 +1,15 @@
 [
   {
+    "name": "Armani Olimpia Milano vs. Paris",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
+    }
+  },
+  {
     "name": "Athletic Club vs CA Osasuna",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -56,6 +66,16 @@
     "source": {
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
+      "origin": "index"
+    }
+  },
+  {
+    "name": "Ny Vs Det",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
@@ -336,16 +356,6 @@
     "source": {
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Yalla Shabab Giants Vs Majees Titans",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   }
