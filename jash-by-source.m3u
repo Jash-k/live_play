@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST:JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil - by source
 #NOTE:Identical streams to the main feed, grouped by upstream source. Sources that contributed nothing have no group.
-#GENERATED:2026-12-24T00:26:39.213Z
+#GENERATED:2026-12-24T08:55:47.358Z
 #ENTRIES:748
 #CATALOGUES:19 sources contributed 748 streams
 
@@ -1759,7 +1759,7 @@ https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc04426ac28359a7b620934ddbbecb7c:0074c460557b1f21a60fa0aada550e3a,8fc8499852ea5182b2a9307bd921cea1:c0ff2fbd59e26d6633f98af470c4d7b6
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1798061595~exp=1798083195~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=cace3aee3d9c00c5797bd7e3df0c7ccbb0ce563eaffd4cabae0f2f9bc5edf70d
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1798093977~exp=1798115577~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=46b48e1139dbc99e9ea35a417d54f653758961d9cd8b7cae97374b4e2649680f
 
 #EXTINF:-1 tvg-id="1715911" tvg-name="Star Sports 1 Tamil Digital [ClearKey · JioTV+ 16]" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e8fe964c8ac848b99e157aebfc0d3ff0/version/0/width/300/height/300/" group-title="JioTV+ 16" tvg-language="Tamil" base-name="Star Sports 1 Tamil Digital" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Sports 1 Tamil Digital [ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1777,7 +1777,7 @@ https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2c443dffefb256a5b7a1364cc4af3529:1d78f35200eb5977a95de669788cf128,25fbb2a932b25e9aacae947b2f873d3c:ac6a6a416b9d26be6819e80c2fe5d39f
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd?__hdnea__=st=1798061595~exp=1798083195~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=d32abbb06de85fe35c5c614cc3d3935359bcf69bb7f19482f32b1a98b5e390bd
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd?__hdnea__=st=1798093977~exp=1798115577~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=b8ce2870e686766e6913029b34060267498229e24560b73df792909f32c3003c
 
 #EXTINF:-1 tvg-id="1717367" tvg-name="Star Sports 2 Tamil Digital [ClearKey · JioTV+ 16]" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/95b018e35acc4331847f05f9b6aa5f4f/version/0/width/300/height/300/" group-title="JioTV+ 16" tvg-language="Tamil" base-name="Star Sports 2 Tamil Digital" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Sports 2 Tamil Digital [ClearKey · JioTV+ 16]
 #KODIPROP:inputstream.adaptive.license_type=clearkey

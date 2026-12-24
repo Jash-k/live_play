@@ -1,20 +1,20 @@
 #EXTM3U
 #PLAYLIST:JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil - review queue
 #NOTE:Not part of the main feed: sports rows without a verifiable Tamil/English label.
-#GENERATED:2026-12-24T00:26:39.213Z
-#ENTRIES:36
-
-#EXTINF:-1 tvg-id="B0HVL2LF14" tvg-name="Armani Olimpia Milano vs. Paris [DASH · ClearKey · Jo/Zoh]" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.e4311f92-7a35-49e5-8e0d-4656ca13b961/4/BOXART-16X9/en-US._UR1920%2C1080_CLs%7C1920%2C1080%7C/G/bundle/BottomRightCardGradient16x9.png%2C/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0%2C0%2C1920%2C1080+0%2C0%2C1920%2C1080+1578%2C847%2C263%2C156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Review - language uncertain" base-name="Armani Olimpia Milano vs. Paris" stream-type="DASH" stream-drm="ClearKey" stream-source="Jo/Zoh",Armani Olimpia Milano vs. Paris [DASH · ClearKey · Jo/Zoh]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd
+#GENERATED:2026-12-24T08:55:47.358Z
+#ENTRIES:37
 
 #EXTINF:-1 tvg-id="" tvg-name="Athletic Club vs CA Osasuna [HLS · JioTV+]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/131151_5427_ATH_OSN_FC-Web.png" group-title="Review - language uncertain" base-name="Athletic Club vs CA Osasuna" stream-type="HLS" stream-source="JioTV+",Athletic Club vs CA Osasuna [HLS · JioTV+]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://www.fancode.com/
 https://dai-partner.fancode.com/primary/131151_english_hls_8336bb11413648_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-id="B0HSVMHX3J" tvg-name="Big Bash League 2026-27 - 11th Match -Melbourne Renegades vs Hobart Hurricanes [DASH · ClearKey · Prime Sports 1]" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.935fa4ae-1ab2-469a-8238-6b98ddb3c93b/2/BOXART-16X9/en-US._UR1920%2C1080_CLs%7C1920%2C1080%7C/G/bundle/BottomRightCardGradient16x9.png%2C/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0%2C0%2C1920%2C1080+0%2C0%2C1920%2C1080+1724%2C885%2C117%2C117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Review - language uncertain" base-name="Big Bash League 2026-27 - 11th Match -Melbourne Renegades vs Hobart Hurricanes" stream-type="DASH" stream-drm="ClearKey" stream-source="Prime Sports 1",Big Bash League 2026-27 - 11th Match -Melbourne Renegades vs Hobart Hurricanes [DASH · ClearKey · Prime Sports 1]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2717c045e3e42c1b729fdb1cdf7e374d:621d1c57998329407ed3579751ff20d6
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ciznaqmhb9/out/v1/09e1ae2f5773493c9f45524f518317a6/cenc.mpd
 
 #EXTINF:-1 tvg-id="223" tvg-name="DD Sports [HLS · Sportlink-wtf/Sports]" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-941-j5mhk5fc-v1/imageContent-941-j5mhk5fc-m1.png" group-title="Review - language uncertain" base-name="DD Sports" stream-type="HLS" stream-source="Sportlink-wtf/Sports",DD Sports [HLS · Sportlink-wtf/Sports]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
@@ -36,6 +36,10 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=204
 #EXTVLCOPT:http-referrer=https://dishhomego.com.np/
 https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
 
+#EXTINF:-1 tvg-id="4251277" tvg-name="Hobart Hurricanes Vs Melbourne Renegades [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Hobart Hurricanes Vs Melbourne Renegades" stream-type="HLS" stream-source="Fancode 5",Hobart Hurricanes Vs Melbourne Renegades [HLS · Fancode 5]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+https://in-mc-vod.fancode.com/mumbai/4251277_english_hls_588c016b3393054_7ta-di_h264/index.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Jamaica Scorpions vs Barbados Pride [HLS · JioTV+]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-Test_web.jpg" group-title="Review - language uncertain" base-name="Jamaica Scorpions vs Barbados Pride" stream-type="HLS" stream-source="JioTV+",Jamaica Scorpions vs Barbados Pride [HLS · JioTV+]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://www.fancode.com/
@@ -45,10 +49,6 @@ https://in-mc-fblive.fancode.com/mumbai/141951_english_hls_2bb96b873655442_1ta-d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://www.fancode.com/
 https://in-mc-fblive.fancode.com/mumbai/141678_english_hls_8ab66fba0a64507_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 tvg-id="4250625" tvg-name="Ny Vs Det [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Ny Vs Det" stream-type="HLS" stream-source="Fancode 5",Ny Vs Det [HLS · Fancode 5]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-https://in-mc-vod.fancode.com/mumbai/4250625_english_hls_738cfed0a499097_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="RCD Mallorca vs Valencia CF [HLS · JioTV+]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/131154_5427_MRC_VAL_FC-Web.png" group-title="Review - language uncertain" base-name="RCD Mallorca vs Valencia CF" stream-type="HLS" stream-source="JioTV+",RCD Mallorca vs Valencia CF [HLS · JioTV+]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -178,7 +178,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1389
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2904732c8fb55ebeaa0f59316916997e:f69101b71872dcfb2cd1987d3773c0f4,82dc7db814ef5165a3d93102f40a5142:f767c4c59fbfeaf84754994a0ed5dc8b
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1798061594~exp=1798083194~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=0951f5a04a5d44f2dfde5e636d67eeea145353c4910fa79fd8a10c48b3c81fbb
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1798093977~exp=1798115577~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=5b8c0ccb0ddd71b84de2492d6aa7dfe87a637ff476e0e974e6040135dc657790
 
 #EXTINF:-1 tvg-id="1389" tvg-name="Star Sports 3 [DASH · ClearKey · JioTV+ 28]" tvg-logo="https://img.media.jio.com/tvpimages/78/2/302117_1749666092192_l_medium.jpg" group-title="Review - language uncertain" base-name="Star Sports 3" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 28",Star Sports 3 [DASH · ClearKey · JioTV+ 28]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -191,6 +191,10 @@ https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd|Cookie="hdntl=exp=1798121932~acl=%2f*~id=5b25cf2c66c15acc0e7fd9ced5fb694e~data=hdntl~hmac=d0a6173d505c306de8d391fceb3a547efb3debe25faa848cfa6349de51dff26f"
+
+#EXTINF:-1 tvg-id="4251686" tvg-name="Walton Vs Fortune [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Walton Vs Fortune" stream-type="HLS" stream-source="Fancode 5",Walton Vs Fortune [HLS · Fancode 5]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+https://in-mc-vod.fancode.com/mumbai/4251686_english_hls_e31599890766587_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Windward Islands Volcanoes vs Guyana Harpy Eagles [HLS · JioTV+]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-Test_web.jpg" group-title="Review - language uncertain" base-name="Windward Islands Volcanoes vs Guyana Harpy Eagles" stream-type="HLS" stream-source="JioTV+",Windward Islands Volcanoes vs Guyana Harpy Eagles [HLS · JioTV+]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0

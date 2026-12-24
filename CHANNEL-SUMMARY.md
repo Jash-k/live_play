@@ -1,9 +1,9 @@
 # Current curated feed
 
-Generated 2026-12-24T00:26:39.213Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-24T08:55:47.358Z by `scripts/curate-live.mjs` — do not edit by hand.
 
 748 stream options in `jash-live.m3u`: 663 Tamil channels, 0 Bigg Boss Tamil, 85 sports feeds.
-36 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+37 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
 748 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
@@ -872,7 +872,7 @@ Generated 2026-12-24T00:26:39.213Z by `scripts/curate-live.mjs` — do not edit 
 | iqbal8846/sports-iptv | static | 13 |
 | kirubanandem/iptv_playlist | static | 2 |
 | maybetv/Jo/Zoh2.m3u | github | 6 |
-| maybetv/Jo/Zoh.m3u | github | 5 |
+| maybetv/Jo/Zoh.m3u | github | 4 |
 | maybetv/Jo/Zohplx.m3u | github | 5 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
@@ -880,10 +880,11 @@ Generated 2026-12-24T00:26:39.213Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ 16 (jiotv_16) | pinned | 85 |
 | JioTV+ 28 (jiotv_28) | pinned | 73 |
 | Special (special) | pinned | 12 |
+| Prime Sports 1 (prime_sports_one) | pinned | 1 |
 | JioTV+ (jiotv) | discovered | 8 |
 | JioTV+ 24 (jiotv_24) | discovered | 34 |
-| Fancode 5 (fancode_five) | discovered | 1 |
+| Fancode 5 (fancode_five) | discovered | 2 |
 
-Sources that returned nothing this run: 26 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 24 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.
