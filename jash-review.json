@@ -10,16 +10,6 @@
     }
   },
   {
-    "name": "Big Bash League 2026-27 - 11th Match -Melbourne Renegades vs Hobart Hurricanes",
-    "family": "Prime Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "prime_sports_one",
-      "label": "Prime Sports 1 (prime_sports_one)",
-      "origin": "index"
-    }
-  },
-  {
     "name": "DD Sports",
     "family": "DD Sports",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -50,12 +40,22 @@
     }
   },
   {
-    "name": "Hobart Hurricanes Vs Melbourne Renegades",
-    "family": "FanCode",
+    "name": "India vs. Sri Lanka",
+    "family": "Prime Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
+      "key": "maybetv_Jo__Zoh.m3u",
+      "label": "maybetv/Jo/Zoh.m3u",
+      "origin": "github"
+    }
+  },
+  {
+    "name": "India vs. Sri Lanka",
+    "family": "Prime Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "prime_sports_one",
+      "label": "Prime Sports 1 (prime_sports_one)",
       "origin": "index"
     }
   },
@@ -346,16 +346,6 @@
     "source": {
       "key": "jiotv_16",
       "label": "JioTV+ 16 (jiotv_16)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Walton Vs Fortune",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
