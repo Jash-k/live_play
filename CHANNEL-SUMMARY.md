@@ -1,10 +1,10 @@
 # Current curated feed
 
-Generated 2026-12-24T17:18:13.461Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-24T23:00:01.447Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-748 stream options in `jash-live.m3u`: 663 Tamil channels, 0 Bigg Boss Tamil, 85 sports feeds.
-36 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-748 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
+746 stream options in `jash-live.m3u`: 663 Tamil channels, 0 Bigg Boss Tamil, 83 sports feeds.
+34 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+746 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
@@ -19,7 +19,7 @@ Generated 2026-12-24T17:18:13.461Z by `scripts/curate-live.mjs` — do not edit 
 | Tamil - Infotainment | 12 |
 | Tamil - General | 225 |
 | Sports - Star Sports - Tamil | 8 |
-| Sports - Star Sports - English | 21 |
+| Sports - Star Sports - English | 19 |
 | Sports - Sony Sports - Tamil | 7 |
 | Sports - Sony Sports - English | 29 |
 | Sports - FanCode - English | 2 |
@@ -35,7 +35,7 @@ Generated 2026-12-24T17:18:13.461Z by `scripts/curate-live.mjs` — do not edit 
 | TWC Tamil | 204 |
 | Tamil World | 114 |
 | JTV DRM | 98 |
-| JioTV+ 16 | 83 |
+| JioTV+ 16 | 81 |
 | JioTV+ 28 | 68 |
 | Tamil Local | 45 |
 | JioTV+ 24 | 34 |
@@ -758,20 +758,18 @@ Generated 2026-12-24T17:18:13.461Z by `scripts/curate-live.mjs` — do not edit 
 - Star Sports 2 Tamil HD [DASH · ClearKey · JTV DRM]
 - Star Sports 2 Tamil HD [DASH · ClearKey · Jo/Zohplx]
 
-### Sports - Star Sports - English (21)
+### Sports - Star Sports - English (19)
 
 - Star Sports 1 [DASH · ClearKey · JTV DRM]
 - Star Sports 1 Digital [ClearKey · JioTV+ 16]
 - STAR SPORTS 1 ENGLISH 4K* [HLS · Sportlink-wtf/Sports]
 - Star Sports 1 HD [DASH · ClearKey · JTV DRM]
 - Star Sports 1 HD [DASH · ClearKey · Jo/Zohplx]
-- Star Sports 1 Select HD [DASH · ClearKey · JioTV+ 16]
 - Star Sports 2 [DASH · ClearKey · JTV DRM]
 - Star Sports 2 Digital [ClearKey · JioTV+ 16]
 - STAR SPORTS 2 ENGLISH 4K* [HLS · Sportlink-wtf/Sports]
 - Star Sports 2 HD [DASH · ClearKey · JTV DRM]
 - Star Sports 2 HD [DASH · ClearKey · Jo/Zohplx]
-- Star Sports 2 Select HD [DASH · ClearKey · JioTV+ 16]
 - Star Sports 3 [DASH · ClearKey · Jo/Zohplx]
 - Star Sports Select 1 [DASH · JioTV+ 32]
 - Star Sports Select 1 [DASH · ClearKey · JTV DRM]
@@ -871,19 +869,18 @@ Generated 2026-12-24T17:18:13.461Z by `scripts/curate-live.mjs` — do not edit 
 | 3DFM07/smartiptv-api-JioTv.m3u8 | static | 33 |
 | iqbal8846/sports-iptv | static | 13 |
 | kirubanandem/iptv_playlist | static | 2 |
-| maybetv/Jo/Zoh2.m3u | github | 6 |
-| maybetv/Jo/Zoh.m3u | github | 5 |
+| maybetv/Jo/Zoh2.m3u | github | 7 |
+| maybetv/Jo/Zoh.m3u | github | 4 |
 | maybetv/Jo/Zohplx.m3u | github | 5 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
 | JioTV+ 32 (jiotv_32) | pinned | 15 |
-| JioTV+ 16 (jiotv_16) | pinned | 85 |
+| JioTV+ 16 (jiotv_16) | pinned | 82 |
 | JioTV+ 28 (jiotv_28) | pinned | 73 |
 | Special (special) | pinned | 12 |
-| Prime Sports 1 (prime_sports_one) | pinned | 1 |
 | JioTV+ (jiotv) | discovered | 8 |
 | JioTV+ 24 (jiotv_24) | discovered | 34 |
 
-Sources that returned nothing this run: 25 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 29 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.
