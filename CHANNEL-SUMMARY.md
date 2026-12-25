@@ -1,9 +1,9 @@
 # Current curated feed
 
-Generated 2026-12-25T13:59:13.281Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-25T19:54:07.914Z by `scripts/curate-live.mjs` — do not edit by hand.
 
 749 stream options in `jash-live.m3u`: 664 Tamil channels, 0 Bigg Boss Tamil, 85 sports feeds.
-35 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+34 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
 749 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
@@ -883,8 +883,7 @@ Generated 2026-12-25T13:59:13.281Z by `scripts/curate-live.mjs` — do not edit 
 | Special (special) | pinned | 12 |
 | JioTV+ (jiotv) | discovered | 8 |
 | JioTV+ 24 (jiotv_24) | discovered | 34 |
-| Fancode 5 (fancode_five) | discovered | 1 |
 
-Sources that returned nothing this run: 27 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 30 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.
