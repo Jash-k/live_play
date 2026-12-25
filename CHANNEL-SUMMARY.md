@@ -1,6 +1,6 @@
 # Current curated feed
 
-Generated 2026-12-24T23:00:01.447Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-25T06:13:35.363Z by `scripts/curate-live.mjs` — do not edit by hand.
 
 746 stream options in `jash-live.m3u`: 663 Tamil channels, 0 Bigg Boss Tamil, 83 sports feeds.
 34 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.

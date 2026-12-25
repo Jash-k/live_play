@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:00:01.447Z",
+  "generatedAt": "2026-12-25T06:13:35.363Z",
   "configVersion": 2,
   "playlistTitle": "JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil",
   "filters": {
@@ -205,7 +205,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 736,
+      "parsed": 747,
       "matched": 24,
       "used": 13,
       "error": "",
@@ -642,7 +642,7 @@
       "parsed": 0,
       "matched": 0,
       "used": 0,
-      "error": "HTTP 502"
+      "error": "HTTP 503"
     },
     {
       "key": "sonylive_5",
@@ -1064,10 +1064,10 @@
     }
   },
   "dropped": {
-    "not https": 5399,
+    "not https": 5409,
     "unusable name": 1529,
     "other regional language": 3248,
-    "not Tamil": 14192,
+    "not Tamil": 14193,
     "raw container or audio-only": 26,
     "expired token": 3756,
     "radio/audio channel": 219,
