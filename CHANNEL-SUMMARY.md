@@ -1,14 +1,14 @@
 # Current curated feed
 
-Generated 2026-12-25T06:13:35.363Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-25T13:59:13.281Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-746 stream options in `jash-live.m3u`: 663 Tamil channels, 0 Bigg Boss Tamil, 83 sports feeds.
-34 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-746 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
+749 stream options in `jash-live.m3u`: 664 Tamil channels, 0 Bigg Boss Tamil, 85 sports feeds.
+35 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+749 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
-| Tamil - Entertainment | 180 |
+| Tamil - Entertainment | 181 |
 | Tamil - News | 58 |
 | Tamil - Movies | 45 |
 | Tamil - Music | 39 |
@@ -19,7 +19,7 @@ Generated 2026-12-25T06:13:35.363Z by `scripts/curate-live.mjs` — do not edit 
 | Tamil - Infotainment | 12 |
 | Tamil - General | 225 |
 | Sports - Star Sports - Tamil | 8 |
-| Sports - Star Sports - English | 19 |
+| Sports - Star Sports - English | 21 |
 | Sports - Sony Sports - Tamil | 7 |
 | Sports - Sony Sports - English | 29 |
 | Sports - FanCode - English | 2 |
@@ -35,7 +35,7 @@ Generated 2026-12-25T06:13:35.363Z by `scripts/curate-live.mjs` — do not edit 
 | TWC Tamil | 204 |
 | Tamil World | 114 |
 | JTV DRM | 98 |
-| JioTV+ 16 | 81 |
+| JioTV+ 16 | 84 |
 | JioTV+ 28 | 68 |
 | Tamil Local | 45 |
 | JioTV+ 24 | 34 |
@@ -54,7 +54,7 @@ Generated 2026-12-25T06:13:35.363Z by `scripts/curate-live.mjs` — do not edit 
 
 ## Channels (alternate streams of the same brand may repeat)
 
-### Tamil - Entertainment (180)
+### Tamil - Entertainment (181)
 
 - Aadhavan Tamil TV [TamilStream] [HLS · Tamil Local]
 - Aaryaa TV [HLS · JioTV+ 24]
@@ -94,6 +94,7 @@ Generated 2026-12-25T06:13:35.363Z by `scripts/curate-live.mjs` — do not edit 
 - Dheeran TV (576p) [HLS · Tamil World]
 - IBC Tamil [HLS · JioTV+ 16]
 - IBC Tamil (1080p) [HLS · Tamil World]
+- Imai Tv [HLS · JioTV+ 16]
 - Imai TV [HLS · Tamil Local]
 - Imai TV (1080p) [HLS · Pavish TV]
 - Imai TV (576i) [HLS · Tamil World]
@@ -758,18 +759,20 @@ Generated 2026-12-25T06:13:35.363Z by `scripts/curate-live.mjs` — do not edit 
 - Star Sports 2 Tamil HD [DASH · ClearKey · JTV DRM]
 - Star Sports 2 Tamil HD [DASH · ClearKey · Jo/Zohplx]
 
-### Sports - Star Sports - English (19)
+### Sports - Star Sports - English (21)
 
 - Star Sports 1 [DASH · ClearKey · JTV DRM]
 - Star Sports 1 Digital [ClearKey · JioTV+ 16]
 - STAR SPORTS 1 ENGLISH 4K* [HLS · Sportlink-wtf/Sports]
 - Star Sports 1 HD [DASH · ClearKey · JTV DRM]
 - Star Sports 1 HD [DASH · ClearKey · Jo/Zohplx]
+- Star Sports 1 Select HD [DASH · ClearKey · JioTV+ 16]
 - Star Sports 2 [DASH · ClearKey · JTV DRM]
 - Star Sports 2 Digital [ClearKey · JioTV+ 16]
 - STAR SPORTS 2 ENGLISH 4K* [HLS · Sportlink-wtf/Sports]
 - Star Sports 2 HD [DASH · ClearKey · JTV DRM]
 - Star Sports 2 HD [DASH · ClearKey · Jo/Zohplx]
+- Star Sports 2 Select HD [DASH · ClearKey · JioTV+ 16]
 - Star Sports 3 [DASH · ClearKey · Jo/Zohplx]
 - Star Sports Select 1 [DASH · JioTV+ 32]
 - Star Sports Select 1 [DASH · ClearKey · JTV DRM]
@@ -869,18 +872,19 @@ Generated 2026-12-25T06:13:35.363Z by `scripts/curate-live.mjs` — do not edit 
 | 3DFM07/smartiptv-api-JioTv.m3u8 | static | 33 |
 | iqbal8846/sports-iptv | static | 13 |
 | kirubanandem/iptv_playlist | static | 2 |
-| maybetv/Jo/Zoh2.m3u | github | 7 |
+| maybetv/Jo/Zoh2.m3u | github | 6 |
 | maybetv/Jo/Zoh.m3u | github | 4 |
 | maybetv/Jo/Zohplx.m3u | github | 5 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
 | JioTV+ 32 (jiotv_32) | pinned | 15 |
-| JioTV+ 16 (jiotv_16) | pinned | 82 |
+| JioTV+ 16 (jiotv_16) | pinned | 86 |
 | JioTV+ 28 (jiotv_28) | pinned | 73 |
 | Special (special) | pinned | 12 |
 | JioTV+ (jiotv) | discovered | 8 |
 | JioTV+ 24 (jiotv_24) | discovered | 34 |
+| Fancode 5 (fancode_five) | discovered | 1 |
 
-Sources that returned nothing this run: 29 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 27 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.
