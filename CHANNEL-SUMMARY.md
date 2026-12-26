@@ -1,10 +1,10 @@
 # Current curated feed
 
-Generated 2026-12-26T13:15:50.288Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-26T18:54:20.565Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-750 stream options in `jash-live.m3u`: 663 Tamil channels, 0 Bigg Boss Tamil, 87 sports feeds.
-37 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-750 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
+749 stream options in `jash-live.m3u`: 663 Tamil channels, 0 Bigg Boss Tamil, 86 sports feeds.
+34 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+749 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
@@ -23,7 +23,7 @@ Generated 2026-12-26T13:15:50.288Z by `scripts/curate-live.mjs` — do not edit 
 | Sports - Sony Sports - Tamil | 7 |
 | Sports - Sony Sports - English | 29 |
 | Sports - FanCode - English | 4 |
-| Sports - Willow - English | 8 |
+| Sports - Willow - English | 7 |
 | Sports - Ten Sports - English | 4 |
 | Sports - DD Sports - Tamil | 2 |
 | Sports - Sports18 - English | 4 |
@@ -36,20 +36,20 @@ Generated 2026-12-26T13:15:50.288Z by `scripts/curate-live.mjs` — do not edit 
 | Tamil World | 112 |
 | JTV DRM | 98 |
 | JioTV+ 16 | 87 |
-| JioTV+ 28 | 68 |
+| JioTV+ 28 | 67 |
 | Tamil Local | 45 |
 | JioTV+ 24 | 34 |
 | SmartIPTV Jio | 29 |
 | Pavish TV | 15 |
-| Sports IPTV | 12 |
-| JioTV+ 32 | 11 |
+| Sports IPTV | 11 |
+| JioTV+ 32 | 10 |
 | Special | 10 |
+| Jo/Zoh | 9 |
 | Jo/Zoh2 | 6 |
-| Jo/Zohplx | 5 |
 | Sportlink-wtf/Sports | 5 |
 | JioTV+ | 3 |
-| Jo/Zoh | 3 |
 | Kirubanandem | 2 |
+| Jo/Zohplx | 1 |
 | Sportlink-wtf/Sport | 1 |
 
 ## Channels (alternate streams of the same brand may repeat)
@@ -752,11 +752,11 @@ Generated 2026-12-26T13:15:50.288Z by `scripts/curate-live.mjs` — do not edit 
 - Star Sports 1 Tamil [DASH · ClearKey · JTV DRM]
 - Star Sports 1 Tamil Digital [ClearKey · JioTV+ 16]
 - Star Sports 1 Tamil HD [DASH · ClearKey · JTV DRM]
-- Star Sports 1 Tamil HD [DASH · ClearKey · Jo/Zohplx]
+- Star Sports 1 Tamil HD [DASH · ClearKey · Jo/Zoh]
 - Star Sports 2 Tamil [DASH · ClearKey · JTV DRM]
 - Star Sports 2 Tamil Digital [ClearKey · JioTV+ 16]
 - Star Sports 2 Tamil HD [DASH · ClearKey · JTV DRM]
-- Star Sports 2 Tamil HD [DASH · ClearKey · Jo/Zohplx]
+- Star Sports 2 Tamil HD [DASH · ClearKey · Jo/Zoh]
 
 ### Sports - Star Sports - English (21)
 
@@ -764,23 +764,23 @@ Generated 2026-12-26T13:15:50.288Z by `scripts/curate-live.mjs` — do not edit 
 - Star Sports 1 Digital [ClearKey · JioTV+ 16]
 - STAR SPORTS 1 ENGLISH 4K* [HLS · Sportlink-wtf/Sports]
 - Star Sports 1 HD [DASH · ClearKey · JTV DRM]
-- Star Sports 1 HD [DASH · ClearKey · Jo/Zohplx]
+- Star Sports 1 HD [DASH · ClearKey · Jo/Zoh]
 - Star Sports 1 Select HD [DASH · ClearKey · JioTV+ 16]
 - Star Sports 2 [DASH · ClearKey · JTV DRM]
 - Star Sports 2 Digital [ClearKey · JioTV+ 16]
 - STAR SPORTS 2 ENGLISH 4K* [HLS · Sportlink-wtf/Sports]
 - Star Sports 2 HD [DASH · ClearKey · JTV DRM]
-- Star Sports 2 HD [DASH · ClearKey · Jo/Zohplx]
+- Star Sports 2 HD [DASH · ClearKey · Jo/Zoh]
 - Star Sports 2 Select HD [DASH · ClearKey · JioTV+ 16]
 - Star Sports 3 [DASH · ClearKey · Jo/Zohplx]
-- Star Sports Select 1 [DASH · JioTV+ 32]
 - Star Sports Select 1 [DASH · ClearKey · JTV DRM]
 - Star Sports Select 1 Digital [ClearKey · JioTV+ 16]
 - Star Sports Select 1 HD [DASH · ClearKey · JTV DRM]
+- Star Sports Select 1 HD [DASH · ClearKey · Jo/Zoh]
 - Star Sports Select 2 [DASH · ClearKey · JTV DRM]
 - Star Sports Select 2 Digital [ClearKey · JioTV+ 16]
 - Star Sports Select 2 HD [DASH · ClearKey · JTV DRM]
-- Star Sports Select 2 HD [DASH · ClearKey · JioTV+ 28]
+- Star Sports Select 2 HD [DASH · ClearKey · Jo/Zoh]
 
 ### Sports - Sony Sports - Tamil (7)
 
@@ -831,11 +831,10 @@ Generated 2026-12-26T13:15:50.288Z by `scripts/curate-live.mjs` — do not edit 
 - FANCODE 2 [DASH · ClearKey · JioTV+ 16]
 - Fancode HD [DASH · JioTV+ 32]
 
-### Sports - Willow - English (8)
+### Sports - Willow - English (7)
 
 - Willow (720p) [HLS · Tamil World]
 - WILLOW CRICKET HD [HLS · Special]
-- Willow HD TV [HLS · Sports IPTV]
 - WILLOW SPORTS [DASH · Sportlink-wtf/Sports]
 - WILLOW SPORTS [DASH · ClearKey · Sportlink-wtf/Sport]
 - Willow Sports (1080p) [HLS · Tamil World]
@@ -871,21 +870,20 @@ Generated 2026-12-26T13:15:50.288Z by `scripts/curate-live.mjs` — do not edit 
 | amazeyourself/tamil-local-iptv | static | 45 |
 | Vishvakumar/pavish-family-tv | static | 15 |
 | 3DFM07/smartiptv-api-JioTv.m3u8 | static | 33 |
-| iqbal8846/sports-iptv | static | 13 |
+| iqbal8846/sports-iptv | static | 12 |
 | kirubanandem/iptv_playlist | static | 2 |
 | maybetv/Jo/Zoh2.m3u | github | 6 |
-| maybetv/Jo/Zoh.m3u | github | 4 |
-| maybetv/Jo/Zohplx.m3u | github | 5 |
+| maybetv/Jo/Zoh.m3u | github | 10 |
+| maybetv/Jo/Zohplx.m3u | github | 1 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
-| JioTV+ 32 (jiotv_32) | pinned | 15 |
+| JioTV+ 32 (jiotv_32) | pinned | 14 |
 | JioTV+ 16 (jiotv_16) | pinned | 89 |
-| JioTV+ 28 (jiotv_28) | pinned | 73 |
+| JioTV+ 28 (jiotv_28) | pinned | 72 |
 | Special (special) | pinned | 12 |
 | JioTV+ (jiotv) | discovered | 8 |
 | JioTV+ 24 (jiotv_24) | discovered | 34 |
-| Fancode 5 (fancode_five) | discovered | 3 |
 
-Sources that returned nothing this run: 27 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 30 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.
