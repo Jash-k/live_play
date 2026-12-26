@@ -1,16 +1,16 @@
 # Current curated feed
 
-Generated 2026-12-26T06:01:30.610Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-26T13:15:50.288Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-750 stream options in `jash-live.m3u`: 665 Tamil channels, 0 Bigg Boss Tamil, 85 sports feeds.
-34 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+750 stream options in `jash-live.m3u`: 663 Tamil channels, 0 Bigg Boss Tamil, 87 sports feeds.
+37 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
 750 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
 | Tamil - Entertainment | 181 |
 | Tamil - News | 58 |
-| Tamil - Movies | 45 |
+| Tamil - Movies | 43 |
 | Tamil - Music | 39 |
 | Tamil - Kids | 29 |
 | Tamil - Comedy | 8 |
@@ -22,7 +22,7 @@ Generated 2026-12-26T06:01:30.610Z by `scripts/curate-live.mjs` — do not edit 
 | Sports - Star Sports - English | 21 |
 | Sports - Sony Sports - Tamil | 7 |
 | Sports - Sony Sports - English | 29 |
-| Sports - FanCode - English | 2 |
+| Sports - FanCode - English | 4 |
 | Sports - Willow - English | 8 |
 | Sports - Ten Sports - English | 4 |
 | Sports - DD Sports - Tamil | 2 |
@@ -33,9 +33,9 @@ Generated 2026-12-26T06:01:30.610Z by `scripts/curate-live.mjs` — do not edit 
 | Source | Streams |
 |---|---:|
 | TWC Tamil | 204 |
-| Tamil World | 114 |
+| Tamil World | 112 |
 | JTV DRM | 98 |
-| JioTV+ 16 | 85 |
+| JioTV+ 16 | 87 |
 | JioTV+ 28 | 68 |
 | Tamil Local | 45 |
 | JioTV+ 24 | 34 |
@@ -172,7 +172,7 @@ Generated 2026-12-26T06:01:30.610Z by `scripts/curate-live.mjs` — do not edit 
 - Star Vijay Digital [ClearKey · JioTV+ 16]
 - Star Vijay HD [DASH · ClearKey · JTV DRM]
 - Star Vijay HD [DASH · ClearKey · JioTV+ 16]
-- Star Vijay HD [DASH · ClearKey · JioTV+ 16] (2)
+- Star Vijay HD [ClearKey · JioTV+ 16]
 - Star Vijay UK (396p) [HLS · Tamil World]
 - Subin TV (1080p) [HLS · Tamil World]
 - Sun life [DASH · ClearKey · JioTV+ 16]
@@ -299,7 +299,7 @@ Generated 2026-12-26T06:01:30.610Z by `scripts/curate-live.mjs` — do not edit 
 - Thanthi TV (396p) [HLS · Special]
 - Thanthi TV (576p) [HLS · Tamil World]
 
-### Tamil - Movies (45)
+### Tamil - Movies (43)
 
 - J Movies [DASH · ClearKey · JTV DRM]
 - J Movies [DASH · ClearKey · JioTV+ 16]
@@ -309,8 +309,6 @@ Generated 2026-12-26T06:01:30.610Z by `scripts/curate-live.mjs` — do not edit 
 - KTV (Serbia) (1080p) [HLS · Tamil World]
 - KTV (South Korea) (1080p) [HLS · Tamil World]
 - KTV (Uganda) (1080p) [HLS · Tamil World]
-- KTV 1 (1080p) [HLS · Tamil World]
-- KTV 2 (1080p) [HLS · Tamil World]
 - KTV Al Qurain (1080p) [HLS · Tamil World]
 - KTV Arabe (1080p) [HLS · Tamil World]
 - KTV Ethraa (1080p) [HLS · Tamil World]
@@ -826,9 +824,11 @@ Generated 2026-12-26T06:01:30.610Z by `scripts/curate-live.mjs` — do not edit 
 - SONY TEN Cricket [HLS · Sportlink-wtf/Sports]
 - SONY TEN Cricket [HLS · JioTV+ 16]
 
-### Sports - FanCode - English (2)
+### Sports - FanCode - English (4)
 
 - FANCODE 1 [DASH · ClearKey · Sportlink-wtf/Sports]
+- FANCODE 1 [DASH · ClearKey · JioTV+ 16]
+- FANCODE 2 [DASH · ClearKey · JioTV+ 16]
 - Fancode HD [DASH · JioTV+ 32]
 
 ### Sports - Willow - English (8)
@@ -865,7 +865,7 @@ Generated 2026-12-26T06:01:30.610Z by `scripts/curate-live.mjs` — do not edit 
 
 | Source | Kind | Entries used |
 |---|---|---:|
-| snwebdev211-jpg/Tamil-World-IPTV | static | 114 |
+| snwebdev211-jpg/Tamil-World-IPTV | static | 112 |
 | arunnivas85/IPTV-Tamil | static | 204 |
 | SIDDXELCE/JTV1MPD | static | 104 |
 | amazeyourself/tamil-local-iptv | static | 45 |
@@ -879,12 +879,13 @@ Generated 2026-12-26T06:01:30.610Z by `scripts/curate-live.mjs` — do not edit 
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
 | JioTV+ 32 (jiotv_32) | pinned | 15 |
-| JioTV+ 16 (jiotv_16) | pinned | 87 |
+| JioTV+ 16 (jiotv_16) | pinned | 89 |
 | JioTV+ 28 (jiotv_28) | pinned | 73 |
 | Special (special) | pinned | 12 |
 | JioTV+ (jiotv) | discovered | 8 |
 | JioTV+ 24 (jiotv_24) | discovered | 34 |
+| Fancode 5 (fancode_five) | discovered | 3 |
 
-Sources that returned nothing this run: 29 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 27 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.
