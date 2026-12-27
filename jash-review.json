@@ -190,6 +190,56 @@
     }
   },
   {
+    "name": "Sony Sports 1 HD",
+    "family": "Sony Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "iqbal8846_sports-iptv",
+      "label": "iqbal8846/sports-iptv",
+      "origin": "static"
+    }
+  },
+  {
+    "name": "Sony Sports 2 HD",
+    "family": "Sony Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "iqbal8846_sports-iptv",
+      "label": "iqbal8846/sports-iptv",
+      "origin": "static"
+    }
+  },
+  {
+    "name": "Sony Sports 3 HD",
+    "family": "Sony Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "iqbal8846_sports-iptv",
+      "label": "iqbal8846/sports-iptv",
+      "origin": "static"
+    }
+  },
+  {
+    "name": "Sony Sports 4 HD",
+    "family": "Sony Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "iqbal8846_sports-iptv",
+      "label": "iqbal8846/sports-iptv",
+      "origin": "static"
+    }
+  },
+  {
+    "name": "Sony Sports 5 HD",
+    "family": "Sony Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "iqbal8846_sports-iptv",
+      "label": "iqbal8846/sports-iptv",
+      "origin": "static"
+    }
+  },
+  {
     "name": "Sony Sports Ten 3",
     "family": "Sony Sports",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -327,6 +377,16 @@
       "key": "jiotv_16",
       "label": "JioTV+ 16 (jiotv_16)",
       "origin": "index"
+    }
+  },
+  {
+    "name": "TenSports",
+    "family": "Ten Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "iqbal8846_sports-iptv",
+      "label": "iqbal8846/sports-iptv",
+      "origin": "static"
     }
   },
   {
