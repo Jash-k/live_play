@@ -1,16 +1,16 @@
 # Current curated feed
 
-Generated 2026-12-29T12:39:49.161Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-29T21:15:04.490Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-752 stream options in `jash-live.m3u`: 666 Tamil channels, 0 Bigg Boss Tamil, 86 sports feeds.
-36 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-752 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
+753 stream options in `jash-live.m3u`: 667 Tamil channels, 0 Bigg Boss Tamil, 86 sports feeds.
+35 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+753 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
 | Tamil - Entertainment | 181 |
 | Tamil - News | 58 |
-| Tamil - Movies | 45 |
+| Tamil - Movies | 46 |
 | Tamil - Music | 40 |
 | Tamil - Kids | 29 |
 | Tamil - Comedy | 8 |
@@ -42,8 +42,8 @@ Generated 2026-12-29T12:39:49.161Z by `scripts/curate-live.mjs` — do not edit 
 | SmartIPTV Jio | 29 |
 | Pavish TV | 15 |
 | JioTV+ 32 | 11 |
+| Sports IPTV | 11 |
 | Special | 10 |
-| Sports IPTV | 10 |
 | Jo/Zoh2 | 6 |
 | Jo/Zohplx | 5 |
 | Sportlink-wtf/Sports | 5 |
@@ -299,7 +299,7 @@ Generated 2026-12-29T12:39:49.161Z by `scripts/curate-live.mjs` — do not edit 
 - Thanthi TV (396p) [HLS · Special]
 - Thanthi TV (576p) [HLS · Tamil World]
 
-### Tamil - Movies (45)
+### Tamil - Movies (46)
 
 - J Movies [DASH · ClearKey · JTV DRM]
 - J Movies [DASH · ClearKey · JioTV+ 16]
@@ -318,6 +318,7 @@ Generated 2026-12-29T12:39:49.161Z by `scripts/curate-live.mjs` — do not edit 
 - KTV HD [DASH · ClearKey · JTV DRM]
 - KTV News (1080p) [HLS · Tamil World]
 - KTV Sport (1080p) [HLS · Tamil World]
+- KTV Sport Plus [HLS · Sports IPTV]
 - KTV Sport Plus (1080p) [HLS · Tamil World]
 - Max Movies [HLS · TWC Tamil]
 - Raj Digital Plus [DASH · ClearKey · JTV DRM]
@@ -873,7 +874,7 @@ Generated 2026-12-29T12:39:49.161Z by `scripts/curate-live.mjs` — do not edit 
 | amazeyourself/tamil-local-iptv | static | 45 |
 | Vishvakumar/pavish-family-tv | static | 15 |
 | 3DFM07/smartiptv-api-JioTv.m3u8 | static | 33 |
-| iqbal8846/sports-iptv | static | 11 |
+| iqbal8846/sports-iptv | static | 12 |
 | kirubanandem/iptv_playlist | static | 2 |
 | maybetv/Jo/Zoh2.m3u | github | 6 |
 | maybetv/Jo/Zoh.m3u | github | 4 |
@@ -886,7 +887,7 @@ Generated 2026-12-29T12:39:49.161Z by `scripts/curate-live.mjs` — do not edit 
 | Special (special) | pinned | 12 |
 | JioTV+ (jiotv) | discovered | 8 |
 | JioTV+ 24 (jiotv_24) | discovered | 34 |
-| Fancode 5 (fancode_five) | discovered | 2 |
+| Fancode 5 (fancode_five) | discovered | 1 |
 
 Sources that returned nothing this run: 26 of 63. See `jash-live.stats.json`.
 
