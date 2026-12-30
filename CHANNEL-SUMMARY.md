@@ -1,10 +1,10 @@
 # Current curated feed
 
-Generated 2026-12-29T21:15:04.490Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-30T02:44:21.676Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-753 stream options in `jash-live.m3u`: 667 Tamil channels, 0 Bigg Boss Tamil, 86 sports feeds.
+754 stream options in `jash-live.m3u`: 667 Tamil channels, 0 Bigg Boss Tamil, 87 sports feeds.
 35 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-753 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
+754 of those streams are also published in `jash-by-source.m3u`, filed under the 20 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
@@ -21,7 +21,7 @@ Generated 2026-12-29T21:15:04.490Z by `scripts/curate-live.mjs` — do not edit 
 | Sports - Star Sports - Tamil | 8 |
 | Sports - Star Sports - English | 21 |
 | Sports - Sony Sports - Tamil | 7 |
-| Sports - Sony Sports - English | 29 |
+| Sports - Sony Sports - English | 30 |
 | Sports - FanCode - English | 4 |
 | Sports - Willow - English | 7 |
 | Sports - Ten Sports - English | 4 |
@@ -50,6 +50,7 @@ Generated 2026-12-29T21:15:04.490Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ | 3 |
 | Jo/Zoh | 3 |
 | Kirubanandem | 2 |
+| SonyLIV 3 | 1 |
 | Sportlink-wtf/Sport | 1 |
 
 ## Channels (alternate streams of the same brand may repeat)
@@ -796,11 +797,12 @@ Generated 2026-12-29T21:15:04.490Z by `scripts/curate-live.mjs` — do not edit 
 - Sony Ten 4 Tamil [HLS · SmartIPTV Jio]
 - Sony Ten 4 Tamil [DASH · ClearKey · JioTV+ 24]
 
-### Sports - Sony Sports - English (29)
+### Sports - Sony Sports - English (30)
 
 - [BD] Sony Ten Cricket [HLS · Sports IPTV]
 - [BD] Sony Ten Sports 1 HD [HLS · Sports IPTV]
 - [BD] Sony Ten Sports 5 HD [HLS · Sports IPTV]
+- Northern Brave vs Central Hinds - 30 Dec 2026  [ENG] [HLS · SonyLIV 3]
 - Sony Sports Ten 1 [HLS · Sports IPTV]
 - Sony Sports Ten 1 [HLS · Jo/Zoh2]
 - Sony Sports Ten 1 HD [HLS · Jo/Zoh2]
@@ -887,8 +889,9 @@ Generated 2026-12-29T21:15:04.490Z by `scripts/curate-live.mjs` — do not edit 
 | Special (special) | pinned | 12 |
 | JioTV+ (jiotv) | discovered | 8 |
 | JioTV+ 24 (jiotv_24) | discovered | 34 |
+| SonyLIV 3 (sonyliv_three) | discovered | 1 |
 | Fancode 5 (fancode_five) | discovered | 1 |
 
-Sources that returned nothing this run: 26 of 63. See `jash-live.stats.json`.
+Sources that returned nothing this run: 21 of 63. See `jash-live.stats.json`.
 
 Playback was **not** verified: entries carry upstream playback properties unchanged, and a stream may still need a compatible player, legitimate access or region availability.
