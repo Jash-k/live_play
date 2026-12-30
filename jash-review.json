@@ -380,6 +380,16 @@
     }
   },
   {
+    "name": "Star Sports Khel",
+    "family": "Star Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "jiotv_20",
+      "label": "JioTV+ 20 (jiotv_20)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "TenSports",
     "family": "Ten Sports",
     "reason": "sports feed without an explicit Tamil/English label",

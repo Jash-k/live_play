@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:56:36.711Z",
+  "generatedAt": "2026-12-30T19:38:12.716Z",
   "configVersion": 2,
   "playlistTitle": "JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil",
   "filters": {
@@ -22,7 +22,7 @@
     {
       "id": "snwebdev211-jpg_tamil-world-iptv",
       "url": "https://raw.githubusercontent.com/snwebdev211-jpg/Tamil-World-IPTV/HEAD/playlists/all-sources.m3u",
-      "used": 115
+      "used": 108
     },
     {
       "id": "arunnivas85_iptv-tamil",
@@ -42,17 +42,17 @@
     {
       "id": "vishvakumar_pavish-family-tv",
       "url": "https://raw.githubusercontent.com/Vishvakumar/pavish-family-tv/HEAD/playlist-full.m3u",
-      "used": 15
+      "used": 12
     },
     {
       "id": "3dfm07_smartiptv-jiotv",
       "url": "https://raw.githubusercontent.com/3DFM07/smartiptv-api-JioTv.m3u8/HEAD/smartiptv-api-JioTv.m3u8_playlist.m3u",
-      "used": 33
+      "used": 29
     },
     {
       "id": "iqbal8846_sports-iptv",
       "url": "https://raw.githubusercontent.com/iqbal8846/sports-iptv/HEAD/output/sports_all.m3u",
-      "used": 22
+      "used": 20
     },
     {
       "id": "shivaprakashr16dev_tamil-working",
@@ -116,9 +116,9 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 11072,
+      "parsed": 11080,
       "matched": 131,
-      "used": 115,
+      "used": 108,
       "error": "",
       "tamil": 126,
       "sports": 5
@@ -178,7 +178,7 @@
       "ok": true,
       "parsed": 2389,
       "matched": 56,
-      "used": 15,
+      "used": 12,
       "error": "",
       "tamil": 55,
       "sports": 1
@@ -193,7 +193,7 @@
       "ok": true,
       "parsed": 1051,
       "matched": 92,
-      "used": 33,
+      "used": 29,
       "error": "",
       "tamil": 72,
       "sports": 20
@@ -206,11 +206,11 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 963,
-      "matched": 36,
-      "used": 22,
+      "parsed": 718,
+      "matched": 34,
+      "used": 20,
       "error": "",
-      "tamil": 5,
+      "tamil": 3,
       "sports": 31
     },
     {
@@ -268,7 +268,7 @@
       "ok": true,
       "parsed": 62,
       "matched": 12,
-      "used": 6,
+      "used": 3,
       "error": "",
       "tamil": 0,
       "sports": 12
@@ -281,7 +281,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 91,
+      "parsed": 92,
       "matched": 5,
       "used": 4,
       "error": "",
@@ -400,11 +400,11 @@
       "skipped": false,
       "ok": true,
       "parsed": 1196,
-      "matched": 2,
-      "used": 1,
+      "matched": 61,
+      "used": 52,
       "error": "",
-      "tamil": 0,
-      "sports": 2
+      "tamil": 55,
+      "sports": 6
     },
     {
       "key": "jiotv_16",
@@ -414,9 +414,9 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 1508,
+      "parsed": 1506,
       "matched": 159,
-      "used": 83,
+      "used": 75,
       "error": "",
       "tamil": 141,
       "sports": 18
@@ -461,7 +461,7 @@
       "ok": true,
       "parsed": 1175,
       "matched": 103,
-      "used": 72,
+      "used": 57,
       "error": "",
       "tamil": 83,
       "sports": 20
@@ -489,7 +489,7 @@
       "discovery": false,
       "skipped": false,
       "ok": true,
-      "parsed": 459,
+      "parsed": 466,
       "matched": 7,
       "used": 0,
       "error": "",
@@ -643,7 +643,7 @@
       "parsed": 0,
       "matched": 0,
       "used": 0,
-      "error": "HTTP 503"
+      "error": "HTTP 502"
     },
     {
       "key": "sonylive_5",
@@ -738,7 +738,7 @@
       "ok": true,
       "parsed": 620,
       "matched": 53,
-      "used": 34,
+      "used": 27,
       "error": "",
       "tamil": 49,
       "sports": 4,
@@ -980,50 +980,50 @@
     }
   ],
   "main": {
-    "total": 751,
+    "total": 752,
     "tamilChannels": 669,
     "biggBoss": 0,
-    "sports": 82,
-    "assertedLanguage": 47,
+    "sports": 83,
+    "assertedLanguage": 50,
     "streamTypes": {
       "protocol": {
-        "HLS": 493,
-        "DASH": 253,
-        "unknown": 5
+        "HLS": 473,
+        "DASH": 275,
+        "unknown": 4
       },
       "drm": {
-        "none": 521,
-        "ClearKey": 230
+        "none": 501,
+        "ClearKey": 251
       },
       "source": {
         "TWC Tamil": 204,
-        "Tamil World": 115,
+        "Tamil World": 108,
         "JTV DRM": 98,
-        "JioTV+ 16": 82,
-        "JioTV+ 28": 67,
+        "JioTV+ 16": 74,
+        "JioTV+ 28": 52,
+        "JioTV+ 20": 51,
         "Tamil Local": 45,
-        "JioTV+ 24": 34,
-        "SmartIPTV Jio": 29,
-        "Pavish TV": 15,
-        "Sports IPTV": 15,
+        "JioTV+ 24": 27,
+        "SmartIPTV Jio": 25,
+        "Sports IPTV": 13,
+        "Pavish TV": 12,
         "JioTV+ 32": 11,
         "Special": 10,
-        "Jo/Zoh2": 6,
         "Jo/Zohplx": 5,
         "Sportlink-wtf/Sports": 5,
+        "Jo/Zoh2": 3,
         "Jo/Zoh": 3,
         "JioTV+": 3,
         "Kirubanandem": 2,
-        "JioTV+ 20": 1,
         "Sportlink-wtf/Sport": 1
       }
     },
     "channelsWithAlternates": 149,
-    "brands": 496,
+    "brands": 497,
     "byGroup": {
-      "Tamil - Entertainment": 180,
-      "Tamil - News": 58,
-      "Tamil - Movies": 49,
+      "Tamil - Entertainment": 181,
+      "Tamil - News": 59,
+      "Tamil - Movies": 47,
       "Tamil - Music": 40,
       "Tamil - Kids": 29,
       "Tamil - Comedy": 8,
@@ -1033,7 +1033,7 @@
       "Tamil - General": 226,
       "Sports - Star Sports - Tamil": 6,
       "Sports - Star Sports - English": 17,
-      "Sports - Sony Sports - Tamil": 7,
+      "Sports - Sony Sports - Tamil": 8,
       "Sports - Sony Sports - English": 29,
       "Sports - FanCode - English": 4,
       "Sports - Willow - English": 8,
@@ -1043,46 +1043,46 @@
     }
   },
   "review": {
-    "total": 40,
+    "total": 41,
     "byGroup": {
-      "Review - language uncertain": 40
+      "Review - language uncertain": 41
     }
   },
   "bySource": {
-    "total": 751,
+    "total": 752,
     "catalogues": {
       "TWC Tamil": 204,
-      "Tamil World": 115,
+      "Tamil World": 108,
       "JTV DRM": 98,
-      "JioTV+ 16": 82,
-      "JioTV+ 28": 67,
+      "JioTV+ 16": 74,
+      "JioTV+ 28": 52,
+      "JioTV+ 20": 51,
       "Tamil Local": 45,
-      "JioTV+ 24": 34,
-      "SmartIPTV Jio": 29,
-      "Pavish TV": 15,
-      "Sports IPTV": 15,
+      "JioTV+ 24": 27,
+      "SmartIPTV Jio": 25,
+      "Sports IPTV": 13,
+      "Pavish TV": 12,
       "JioTV+ 32": 11,
       "Special": 10,
-      "Jo/Zoh2": 6,
       "Jo/Zohplx": 5,
       "Sportlink-wtf/Sports": 5,
       "JioTV+": 3,
       "Jo/Zoh": 3,
+      "Jo/Zoh2": 3,
       "Kirubanandem": 2,
-      "JioTV+ 20": 1,
       "Sportlink-wtf/Sport": 1
     }
   },
   "dropped": {
-    "not https": 5029,
-    "unusable name": 1515,
-    "other regional language": 3255,
-    "not Tamil": 14353,
-    "raw container or audio-only": 47,
-    "expired token": 3762,
+    "not https": 4929,
+    "unusable name": 1511,
+    "other regional language": 3252,
+    "not Tamil": 14772,
+    "raw container or audio-only": 46,
+    "expired token": 3163,
     "radio/audio channel": 219,
     "duplicate stream": 229,
-    "alternate stream beyond cap": 244
+    "alternate stream beyond cap": 299
   },
   "remapped": [],
   "missingSportsFamilies": [

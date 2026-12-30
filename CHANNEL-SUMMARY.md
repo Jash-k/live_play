@@ -1,16 +1,16 @@
 # Current curated feed
 
-Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2026-12-30T19:38:12.716Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-751 stream options in `jash-live.m3u`: 669 Tamil channels, 0 Bigg Boss Tamil, 82 sports feeds.
-40 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-751 of those streams are also published in `jash-by-source.m3u`, filed under the 20 sources that supplied them.
+752 stream options in `jash-live.m3u`: 669 Tamil channels, 0 Bigg Boss Tamil, 83 sports feeds.
+41 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+752 of those streams are also published in `jash-by-source.m3u`, filed under the 20 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
-| Tamil - Entertainment | 180 |
-| Tamil - News | 58 |
-| Tamil - Movies | 49 |
+| Tamil - Entertainment | 181 |
+| Tamil - News | 59 |
+| Tamil - Movies | 47 |
 | Tamil - Music | 40 |
 | Tamil - Kids | 29 |
 | Tamil - Comedy | 8 |
@@ -20,7 +20,7 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 | Tamil - General | 226 |
 | Sports - Star Sports - Tamil | 6 |
 | Sports - Star Sports - English | 17 |
-| Sports - Sony Sports - Tamil | 7 |
+| Sports - Sony Sports - Tamil | 8 |
 | Sports - Sony Sports - English | 29 |
 | Sports - FanCode - English | 4 |
 | Sports - Willow - English | 8 |
@@ -33,29 +33,29 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 | Source | Streams |
 |---|---:|
 | TWC Tamil | 204 |
-| Tamil World | 115 |
+| Tamil World | 108 |
 | JTV DRM | 98 |
-| JioTV+ 16 | 82 |
-| JioTV+ 28 | 67 |
+| JioTV+ 16 | 74 |
+| JioTV+ 28 | 52 |
+| JioTV+ 20 | 51 |
 | Tamil Local | 45 |
-| JioTV+ 24 | 34 |
-| SmartIPTV Jio | 29 |
-| Pavish TV | 15 |
-| Sports IPTV | 15 |
+| JioTV+ 24 | 27 |
+| SmartIPTV Jio | 25 |
+| Sports IPTV | 13 |
+| Pavish TV | 12 |
 | JioTV+ 32 | 11 |
 | Special | 10 |
-| Jo/Zoh2 | 6 |
 | Jo/Zohplx | 5 |
 | Sportlink-wtf/Sports | 5 |
 | JioTV+ | 3 |
 | Jo/Zoh | 3 |
+| Jo/Zoh2 | 3 |
 | Kirubanandem | 2 |
-| JioTV+ 20 | 1 |
 | Sportlink-wtf/Sport | 1 |
 
 ## Channels (alternate streams of the same brand may repeat)
 
-### Tamil - Entertainment (180)
+### Tamil - Entertainment (181)
 
 - Aadhavan Tamil TV [TamilStream] [HLS · Tamil Local]
 - Aaryaa TV [HLS · JioTV+ 24]
@@ -80,8 +80,8 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - COLORS Tamil HD [DASH · TWC Tamil]
 - Colors Tamil USA [HLS · JioTV+ 16]
 - D Tamil [DASH · ClearKey · JTV DRM]
+- D Tamil [DASH · ClearKey · JioTV+ 20]
 - D Tamil [DASH · ClearKey · JioTV+ 16]
-- D Tamil [DASH · ClearKey · JioTV+ 28]
 - DD Podhigai [HLS · Special]
 - DD Tamil (1080p) [HLS · Pavish TV]
 - DD Tamil (576p) [HLS · Tamil World]
@@ -100,27 +100,27 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Imai TV (1080p) [HLS · Pavish TV]
 - Imai TV (576i) [HLS · Tamil World]
 - Jaya Plus [DASH · ClearKey · JTV DRM]
+- Jaya Plus [DASH · ClearKey · JioTV+ 20]
 - Jaya Plus [DASH · ClearKey · JioTV+ 16]
-- Jaya Plus [DASH · ClearKey · JioTV+ 28]
 - Jaya TV HD [DASH · ClearKey · JTV DRM]
+- Jaya TV HD [DASH · ClearKey · JioTV+ 20]
 - Jaya TV HD [DASH · ClearKey · JioTV+ 16]
-- Jaya TV HD [DASH · ClearKey · JioTV+ 28]
 - Jothi TV [DASH · ClearKey · JTV DRM]
+- Jothi TV [DASH · ClearKey · JioTV+ 20]
 - Jothi TV [DASH · ClearKey · JioTV+ 16]
-- Jothi TV [DASH · ClearKey · JioTV+ 28]
 - JR Malar TV [HLS · TWC Tamil]
 - JR Malar TV [HLS · Tamil Local]
 - Kalaignar Murasu (396p) [HLS · Tamil World]
 - Kalaignar TV [DASH · ClearKey · JTV DRM]
+- Kalaignar TV [DASH · ClearKey · JioTV+ 20]
 - Kalaignar TV [DASH · ClearKey · JioTV+ 16]
-- Kalaignar TV [DASH · ClearKey · JioTV+ 28]
 - Kalaignar TV (396p) [HLS · Tamil World]
 - Maalai Murasu TV(Not 24*7) [HLS · Kirubanandem]
 - Madhimugam TV [DASH · ClearKey · JTV DRM]
-- Madhimugam TV [DASH · ClearKey · JioTV+ 28]
+- Madhimugam TV [DASH · ClearKey · JioTV+ 20]
 - Madhimugam TV (576p) [HLS · Tamil World]
-- Makkal TV [HLS · SmartIPTV Jio]
 - Makkal TV [DASH · ClearKey · JTV DRM]
+- Makkal TV [DASH · ClearKey · JioTV+ 20]
 - Makkal TV [DASH · ClearKey · JioTV+ 28]
 - Makkal TV (576i) [HLS · Tamil World]
 - Malai Murasu TV (1080p) [HLS · Pavish TV]
@@ -133,8 +133,8 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - MK TV [HLS · SmartIPTV Jio]
 - Monara TV (720p) [HLS · Tamil World]
 - Moon TV [DASH · ClearKey · JTV DRM]
+- Moon TV [DASH · ClearKey · JioTV+ 20]
 - Moon TV [DASH · ClearKey · JioTV+ 28]
-- Moon TV [DASH · ClearKey · JioTV+ 24]
 - Murasu TV [HLS · Kirubanandem]
 - NDTV LANKA (1080p) [HLS · Tamil World]
 - NH Tamil Gold [HLS · JioTV+ 16]
@@ -143,17 +143,17 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Okey (1080p) [HLS · Tamil World]
 - Oli TV (India) (1080p) [HLS · Tamil World]
 - Polimer TV [DASH · ClearKey · JTV DRM]
+- Polimer TV [DASH · ClearKey · JioTV+ 20]
 - Polimer TV [DASH · ClearKey · JioTV+ 28]
-- Polimer TV (720p) [HLS · Tamil World]
 - Pothigai Thendral [HLS · TWC Tamil]
 - Pothigai Thendral [HLS · Tamil Local]
-- Puthu Yugam [HLS · SmartIPTV Jio]
 - Puthu Yugam [DASH · ClearKey · JTV DRM]
+- Puthu Yugam [DASH · ClearKey · JioTV+ 20]
 - Puthu Yugam [DASH · ClearKey · JioTV+ 28]
 - Puthuyugam TV (576p) [HLS · Tamil World]
 - Raj TV [DASH · ClearKey · JTV DRM]
+- Raj TV [DASH · ClearKey · JioTV+ 20]
 - Raj TV [DASH · ClearKey · JioTV+ 28]
-- Raj TV (1080p) [HLS · Tamil World]
 - Sana TV (1080p) [HLS · Tamil World]
 - Sankara TV (576p) [HLS · Tamil World]
 - Sankara TV (576p) [HLS · Pavish TV]
@@ -168,16 +168,17 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Sooriyan TV [HLS · Tamil Local]
 - Sooriyan TV (1080p) [HLS · Tamil World]
 - Sooriyan TV Cinema [HLS · Tamil Local]
+- Sri Sankara TV [DASH · ClearKey · JioTV+ 20]
 - Sri Vasanth Tv [HLS · JioTV+ 16]
 - Sri Vasanth TV [HLS · Tamil Local]
+- Star Vijay [DASH · ClearKey · JioTV+ 20]
 - Star Vijay HD [DASH · ClearKey · JTV DRM]
-- Star Vijay HD [DASH · ClearKey · JioTV+ 16]
-- Star Vijay HD [ClearKey · JioTV+ 16]
+- Star Vijay HD [DASH · ClearKey · JioTV+ 20]
 - Star Vijay UK (396p) [HLS · Tamil World]
 - Subin TV (1080p) [HLS · Tamil World]
-- Sun life [DASH · ClearKey · JioTV+ 16]
 - Sun Life [DASH · JioTV+ 32]
 - Sun Life [DASH · ClearKey · JTV DRM]
+- Sun Life [DASH · ClearKey · JioTV+ 20]
 - Sun TV HD [DASH · TWC Tamil]
 - Sun TV HD [DASH · JioTV+ 32]
 - Sun TV HD [DASH · ClearKey · JTV DRM]
@@ -203,10 +204,10 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - V Tamil [NOTV] [HLS · Tamil Local]
 - V Tamil [VK Digital] [HLS · Tamil Local]
 - Vaanavil TV [DASH · ClearKey · JTV DRM]
+- Vaanavil TV [DASH · ClearKey · JioTV+ 20]
 - Vaanavil TV [DASH · ClearKey · JioTV+ 28]
-- Vaanavil TV (720p) [HLS · Tamil World]
 - Vasanth TV [DASH · ClearKey · JTV DRM]
-- Vasanth TV [DASH · ClearKey · JioTV+ 28]
+- Vasanth TV [DASH · ClearKey · JioTV+ 20]
 - Vasanth TV (576p) [HLS · Tamil World]
 - Vasantham [DASH · TWC Tamil]
 - Vasantham [DASH · ClearKey · JioTV+ 16]
@@ -217,20 +218,20 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Velicham (360p) [HLS · Special]
 - Velicham Tv [DASH · ClearKey · JTV DRM]
 - Velicham Tv [DASH · ClearKey · JioTV+ 28]
-- Velicham Tv [DASH · ClearKey · JioTV+ 24]
+- Velicham TV [DASH · ClearKey · JioTV+ 20]
 - Vendhar TV [DASH · ClearKey · JTV DRM]
-- Vendhar TV [DASH · ClearKey · JioTV+ 28]
+- Vendhar TV [DASH · ClearKey · JioTV+ 20]
 - Vendhar TV (576p) [HLS · Tamil World]
 - Vijay Super [DASH · ClearKey · JTV DRM]
 - Vijay Super HD [DASH · ClearKey · JTV DRM]
-- Vijay Super HD [DASH · ClearKey · JioTV+ 16]
+- Vijay Super HD [DASH · ClearKey · JioTV+ 20]
 - Vijay Takkar [DASH · ClearKey · JTV DRM]
+- Vijay Takkar [DASH · ClearKey · JioTV+ 20]
 - Vijay Takkar [DASH · ClearKey · JioTV+ 16]
-- Vijay Takkar [DASH · ClearKey · JioTV+ 28]
 - Vijay Takkar APAC (1080p) [DASH · Tamil World]
 - Win TV [DASH · ClearKey · JTV DRM]
+- Win TV [DASH · ClearKey · JioTV+ 20]
 - Win TV [DASH · ClearKey · JioTV+ 28]
-- Win TV (576p) [HLS · Pavish TV]
 - Zee Tamil [DASH · ClearKey · JTV DRM]
 - Zee Tamil HD [DASH · TWC Tamil]
 - Zee Tamil HD [DASH · ClearKey · JTV DRM]
@@ -238,7 +239,7 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Zee Tamil News (720p) [HLS · Pavish TV]
 - Zee Tamil SA [DASH · ClearKey · JioTV+ 16]
 
-### Tamil - News (58)
+### Tamil - News (59)
 
 - Asianet News Tamil (360p) [HLS · Special]
 - Berita RTM (1080p) [HLS · Tamil World]
@@ -247,49 +248,50 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - JJ News Tamil [HLS · Tamil Local]
 - JJ News Tamil [HLS · JioTV+ 16]
 - Kalaignar Seithigal [DASH · ClearKey · JTV DRM]
+- Kalaignar Seithigal [DASH · ClearKey · JioTV+ 20]
 - Kalaignar Seithigal [DASH · ClearKey · JioTV+ 28]
-- Kalaignar Seithigal [DASH · ClearKey · JioTV+ 24]
 - M Nadu [HLS · SmartIPTV Jio]
 - M Nadu TV (576p) [HLS · Tamil World]
 - Malai Murasu [HLS · SmartIPTV Jio]
 - Malaimurasu Seithigal [DASH · ClearKey · JTV DRM]
+- Malaimurasu Seithigal [DASH · ClearKey · JioTV+ 20]
 - Malaimurasu Seithigal [DASH · ClearKey · JioTV+ 28]
 - ME24 Tamil (720p) [HLS · Tamil World]
 - MK Six [DASH · ClearKey · JTV DRM]
+- MK Six [DASH · ClearKey · JioTV+ 20]
 - MK Six [DASH · ClearKey · JioTV+ 28]
-- MK Six [DASH · ClearKey · JioTV+ 24]
-- News 7 Tamil (576p) [HLS · Tamil World]
 - News 80 Tamil [HLS · Tamil Local]
 - News J [DASH · ClearKey · JTV DRM]
+- News J [DASH · ClearKey · JioTV+ 20]
 - News J [DASH · ClearKey · JioTV+ 28]
-- News J [DASH · ClearKey · JioTV+ 24]
 - News Tamil 24x7 [DASH · ClearKey · JTV DRM]
+- News Tamil 24x7 [DASH · ClearKey · JioTV+ 20]
 - News Tamil 24x7 [DASH · ClearKey · JioTV+ 28]
-- News Tamil 24x7 [DASH · ClearKey · JioTV+ 24]
 - News18 Tamil nadu [DASH · ClearKey · JTV DRM]
-- News18 Tamil nadu [DASH · ClearKey · JioTV+ 28]
+- News18 Tamil Nadu [DASH · ClearKey · JioTV+ 20]
 - News18 Tamil Nadu. [DASH · ClearKey · JTV DRM]
 - News7 Tamil [DASH · ClearKey · JTV DRM]
+- News7 Tamil [DASH · ClearKey · JioTV+ 20]
 - News7 Tamil [DASH · ClearKey · JioTV+ 28]
 - Polimer News [DASH · ClearKey · JTV DRM]
+- Polimer News [DASH · ClearKey · JioTV+ 20]
 - Polimer News [DASH · ClearKey · JioTV+ 28]
-- Polimer News (576p) [HLS · Tamil World]
 - Puthiya Thalaimurai [HLS · TWC Tamil]
+- Puthiya Thalaimurai [DASH · ClearKey · JioTV+ 20]
 - Puthiya Thalaimurai (576p) [HLS · Tamil World]
-- Puthiya Thalaimurai (576p) [HLS · Pavish TV]
 - Puthiya Thalaimurai Express (720p) [HLS · Tamil World]
 - Puthiya Thalimurai [HLS · SmartIPTV Jio]
 - Puthiya Thalimurai [DASH · ClearKey · JTV DRM]
 - Puthiya Thalimurai [DASH · ClearKey · JioTV+ 28]
 - Raj News 24x7 [DASH · ClearKey · JTV DRM]
+- Raj News 24x7 [DASH · ClearKey · JioTV+ 20]
 - Raj News 24x7 [DASH · ClearKey · JioTV+ 16]
-- Raj News 24x7 [DASH · ClearKey · JioTV+ 28]
 - Sathiyam TV [DASH · ClearKey · JTV DRM]
+- Sathiyam TV [DASH · ClearKey · JioTV+ 20]
 - Sathiyam TV [DASH · ClearKey · JioTV+ 28]
-- Sathiyam TV (576p) [HLS · Tamil World]
 - Sun News [DASH · JioTV+ 32]
 - Sun News [DASH · ClearKey · JTV DRM]
-- Sun News [DASH · ClearKey · JioTV+ 16]
+- Sun News [DASH · ClearKey · JioTV+ 20]
 - Tamilan Television [HLS · SmartIPTV Jio]
 - Thanthi One [DASH · JioTV+ 24]
 - Thanthi One [DASH · ClearKey · JTV DRM]
@@ -299,11 +301,11 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Thanthi TV (396p) [HLS · Special]
 - Thanthi TV (576p) [HLS · Tamil World]
 
-### Tamil - Movies (49)
+### Tamil - Movies (47)
 
 - J Movies [DASH · ClearKey · JTV DRM]
+- J Movies [DASH · ClearKey · JioTV+ 20]
 - J Movies [DASH · ClearKey · JioTV+ 16]
-- J Movies [DASH · ClearKey · JioTV+ 28]
 - KTV [DASH · JioTV+ 32]
 - KTV (Indonesia) (720p) [HLS · Tamil World]
 - KTV (Serbia) (1080p) [HLS · Tamil World]
@@ -317,8 +319,6 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - KTV HD [DASH · TWC Tamil]
 - KTV HD [DASH · ClearKey · JTV DRM]
 - KTV News (1080p) [HLS · Tamil World]
-- KTV Sport [HLS · Sports IPTV]
-- KTV Sport [HLS · Sports IPTV] (2)
 - KTV Sport (1080p) [HLS · Tamil World]
 - KTV Sport Plus [HLS · Sports IPTV]
 - KTV Sport Plus (1080p) [HLS · Tamil World]
@@ -328,7 +328,7 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Raj Digital Plus (1080p) [HLS · Tamil World]
 - Roja Movies [HLS · JioTV+ 24]
 - Roja Movies [HLS · TWC Tamil]
-- Sony Vizha [DASH · ClearKey · JioTV+ 16]
+- Sony Vizha HD [DASH · ClearKey · JioTV+ 20]
 - Sony Vizha HD [DASH · ClearKey · JioTV+ 16]
 - Sony Vizha HD [DASH · ClearKey · JioTV+ 16] (2)
 - Star Tamil Television (360p) [HLS · Tamil World]
@@ -353,7 +353,7 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 
 ### Tamil - Music (40)
 
-- 7S Music [HLS · JioTV+ 16]
+- 7S Music [DASH · ClearKey · JioTV+ 20]
 - 7S Music (576p) [HLS · Tamil World]
 - 7S Music (576p) [HLS · Pavish TV]
 - Coke Studio Tamil [HLS · SmartIPTV Jio]
@@ -365,18 +365,18 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Isai Aruvi (396p) [HLS · Tamil World]
 - Isai Aruvi 1 [HLS · TWC Tamil]
 - Jaya Max [DASH · ClearKey · JTV DRM]
+- Jaya Max [DASH · ClearKey · JioTV+ 20]
 - Jaya Max [DASH · ClearKey · JioTV+ 16]
-- Jaya Max [DASH · ClearKey · JioTV+ 28]
 - Max Music [HLS · TWC Tamil]
 - MK Music [HLS · SmartIPTV Jio]
 - MN Music [HLS · TWC Tamil]
-- Peppers TV [HLS · SmartIPTV Jio]
 - Peppers TV [DASH · ClearKey · JTV DRM]
+- Peppers TV [DASH · ClearKey · JioTV+ 20]
 - Peppers TV [DASH · ClearKey · JioTV+ 28]
 - Peppers TV (751p) [HLS · Tamil World]
 - Peppers TV (751p) [HLS · Pavish TV]
-- Raj Musix [HLS · SmartIPTV Jio]
 - Raj Musix [DASH · ClearKey · JTV DRM]
+- Raj Musix [DASH · ClearKey · JioTV+ 20]
 - Raj Musix [DASH · ClearKey · JioTV+ 28]
 - Raj Musix Tamil (1080p) [HLS · Tamil World]
 - Roja TV [HLS · JioTV+ 24]
@@ -390,8 +390,8 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Sun Music HD [DASH · ClearKey · JTV DRM]
 - Tamil Songs [HLS · JioTV+ 16]
 - Tunes 6 [DASH · ClearKey · JTV DRM]
+- Tunes 6 [DASH · ClearKey · JioTV+ 20]
 - Tunes 6 [DASH · ClearKey · JioTV+ 28]
-- Tunes 6 (720p) [HLS · Tamil World]
 - Tunes 6 Music [HLS · Tamil Local]
 
 ### Tamil - Kids (29)
@@ -401,13 +401,13 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Cartoon Network Tamil [DASH · ClearKey · JioTV+ 28]
 - Chintu TV [DASH · JioTV+ 32]
 - Chintu TV [DASH · ClearKey · JTV DRM]
-- Chintu TV [DASH · ClearKey · JioTV+ 28]
+- Chintu TV [DASH · ClearKey · JioTV+ 20]
 - Chithiram [DASH · ClearKey · JioTV+ 16]
 - Chithiram (576p) [HLS · Tamil World]
 - Chithiram (576p) [HLS · Pavish TV]
 - Chutti TV [DASH · JioTV+ 32]
 - Chutti TV [DASH · ClearKey · JTV DRM]
-- Chutti TV [DASH · ClearKey · JioTV+ 16]
+- Chutti TV [DASH · ClearKey · JioTV+ 20]
 - CN HD+ Tamil [HLS · SmartIPTV Jio]
 - Discovery Kids Tamil [DASH · ClearKey · JTV DRM]
 - Discovery Kids Tamil [DASH · ClearKey · JioTV+ 28]
@@ -442,7 +442,7 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Aaseervatham TV (576p) [HLS · Tamil World]
 - Aastha Tamil [HLS · SmartIPTV Jio]
 - Aastha Tamil (480p) [HLS · Tamil World]
-- Angel TV (720p) [HLS · Pavish TV]
+- Angel TV [DASH · ClearKey · JioTV+ 20]
 - Angel TV Africa (720p) [HLS · Tamil World]
 - Angel TV America (720p) [HLS · Tamil World]
 - Angel TV Arabia (720p) [HLS · Tamil World]
@@ -470,8 +470,8 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Joy TV (1080p) [HLS · Tamil World]
 - Life TV (India) (720p) [HLS · Tamil World]
 - Madha TV [DASH · ClearKey · JTV DRM]
+- Madha TV [DASH · ClearKey · JioTV+ 20]
 - Madha TV [DASH · ClearKey · JioTV+ 28]
-- Madha TV [DASH · ClearKey · JioTV+ 24]
 - Madha TV (600p) [HLS · Special]
 - Mahimai TV (1080p) [HLS · Tamil World]
 - MTA6 Asia (1080p) [HLS · Tamil World]
@@ -508,7 +508,7 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - NDTV Good Times (1080p) [HLS · Tamil World]
 - Travelxp Tamil [DASH · ClearKey · JTV DRM]
 - Travelxp Tamil [DASH · ClearKey · JioTV+ 16]
-- Travelxp Tamil [DASH · ClearKey · JioTV+ 28]
+- TravelXP Tamil [DASH · ClearKey · JioTV+ 20]
 
 ### Tamil - Infotainment (12)
 
@@ -517,7 +517,7 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Animal Planet Tamil [DASH · ClearKey · JTV DRM]
 - Discovery HD Tamil [DASH · ClearKey · JTV DRM]
 - Discovery Tamil [DASH · ClearKey · JTV DRM]
-- Discovery Tamil [DASH · ClearKey · JioTV+ 28]
+- Discovery Tamil [DASH · ClearKey · JioTV+ 20]
 - History TV18 HD Tamil [DASH · ClearKey · JTV DRM]
 - History TV18 HD Tamil [DASH · ClearKey · JioTV+ 28]
 - History TV18 HD Tamil [DASH · ClearKey · JioTV+ 24]
@@ -781,14 +781,15 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - Star Sports Select 1 HD [DASH · ClearKey · JTV DRM]
 - Star Sports Select 2 [DASH · ClearKey · JTV DRM]
 - Star Sports Select 2 HD [DASH · ClearKey · JTV DRM]
-- Star Sports Select 2 HD [DASH · ClearKey · JioTV+ 20]
+- Star Sports Select 2 HD [DASH · ClearKey · JioTV+ 28]
 
-### Sports - Sony Sports - Tamil (7)
+### Sports - Sony Sports - Tamil (8)
 
 - Sony LIV Sports 4 Tamil [DASH · JioTV+ 32]
 - Sony LIV Sports 4 Tamil [DASH · ClearKey · JTV DRM]
 - Sony LIV Sports 4 Tamil [DASH · ClearKey · JioTV+ 28]
 - Sony Sports Ten 4 Tamil [HLS · JioTV+ 16]
+- Sony Sports Ten 4 Tamil [DASH · ClearKey · JioTV+ 20]
 - Sony Ten 4 HD Tamil [HLS · SmartIPTV Jio]
 - Sony Ten 4 Tamil [HLS · SmartIPTV Jio]
 - Sony Ten 4 Tamil [DASH · ClearKey · JioTV+ 24]
@@ -800,16 +801,16 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 - [BD] Sony Ten Sports 5 HD [HLS · Sports IPTV]
 - Sony Sports Ten 1 [HLS · Sports IPTV]
 - Sony Sports Ten 1 [HLS · Jo/Zoh2]
-- Sony Sports Ten 1 HD [HLS · Jo/Zoh2]
+- Sony Sports Ten 1 HD [DASH · ClearKey · JioTV+ 20]
 - Sony Sports Ten 1 HD SonyLiv [HLS · Jo/Zoh]
 - Sony Sports Ten 2 [HLS · Sports IPTV]
 - Sony Sports Ten 2 [HLS · Jo/Zoh2]
-- Sony Sports Ten 2 HD [HLS · Jo/Zoh2]
+- Sony Sports Ten 2 HD [DASH · ClearKey · JioTV+ 20]
 - Sony Sports Ten 2 HD SonyLiv [HLS · Jo/Zoh]
 - Sony Sports Ten 2 SD SonyLiv [HLS · JioTV+]
 - Sony Sports Ten 5 [HLS · Sports IPTV]
 - Sony Sports Ten 5 [HLS · Jo/Zoh2]
-- Sony Sports Ten 5 HD [HLS · Jo/Zoh2]
+- Sony Sports Ten 5 HD [DASH · ClearKey · JioTV+ 20]
 - Sony Sports Ten 5 HD SonyLiv [HLS · Jo/Zoh]
 - Sony Sports Ten 5 SD SonyLiv [HLS · JioTV+]
 - Sony Ten 1 [DASH · ClearKey · JioTV+ 24]
@@ -867,26 +868,26 @@ Generated 2026-12-30T11:56:36.711Z by `scripts/curate-live.mjs` — do not edit 
 
 | Source | Kind | Entries used |
 |---|---|---:|
-| snwebdev211-jpg/Tamil-World-IPTV | static | 115 |
+| snwebdev211-jpg/Tamil-World-IPTV | static | 108 |
 | arunnivas85/IPTV-Tamil | static | 204 |
 | SIDDXELCE/JTV1MPD | static | 104 |
 | amazeyourself/tamil-local-iptv | static | 45 |
-| Vishvakumar/pavish-family-tv | static | 15 |
-| 3DFM07/smartiptv-api-JioTv.m3u8 | static | 33 |
-| iqbal8846/sports-iptv | static | 22 |
+| Vishvakumar/pavish-family-tv | static | 12 |
+| 3DFM07/smartiptv-api-JioTv.m3u8 | static | 29 |
+| iqbal8846/sports-iptv | static | 20 |
 | kirubanandem/iptv_playlist | static | 2 |
-| maybetv/Jo/Zoh2.m3u | github | 6 |
+| maybetv/Jo/Zoh2.m3u | github | 3 |
 | maybetv/Jo/Zoh.m3u | github | 4 |
 | maybetv/Jo/Zohplx.m3u | github | 5 |
 | sportlive18/Sportlink-wtf/Sports.m3u | github | 9 |
 | sportlive18/Sportlink-wtf/Sport.m3u | github | 1 |
 | JioTV+ 32 (jiotv_32) | pinned | 15 |
-| JioTV+ 20 (jiotv_20) | pinned | 1 |
-| JioTV+ 16 (jiotv_16) | pinned | 83 |
-| JioTV+ 28 (jiotv_28) | pinned | 72 |
+| JioTV+ 20 (jiotv_20) | pinned | 52 |
+| JioTV+ 16 (jiotv_16) | pinned | 75 |
+| JioTV+ 28 (jiotv_28) | pinned | 57 |
 | Special (special) | pinned | 12 |
 | JioTV+ (jiotv) | discovered | 8 |
-| JioTV+ 24 (jiotv_24) | discovered | 34 |
+| JioTV+ 24 (jiotv_24) | discovered | 27 |
 | Fancode 5 (fancode_five) | discovered | 1 |
 
 Sources that returned nothing this run: 26 of 63. See `jash-live.stats.json`.
