@@ -1,8 +1,8 @@
 #EXTM3U
 #PLAYLIST:JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil - review queue
 #NOTE:Not part of the main feed: sports rows without a verifiable Tamil/English label.
-#GENERATED:2026-12-30T02:44:21.676Z
-#ENTRIES:35
+#GENERATED:2026-12-30T11:56:36.711Z
+#ENTRIES:40
 
 #EXTINF:-1 tvg-id="" tvg-name="Athletic Club vs CA Osasuna [HLS · JioTV+]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/131151_5427_ATH_OSN_FC-Web.png" group-title="Review - language uncertain" base-name="Athletic Club vs CA Osasuna" stream-type="HLS" stream-source="JioTV+",Athletic Club vs CA Osasuna [HLS · JioTV+]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -124,6 +124,21 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3399
 #KODIPROP:inputstream=inputstream.adaptive
 https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_5_MOB/WDVLive/index.mpd
 
+#EXTINF:-1 tvg-id="" tvg-name="Sony Sports 1 HD [HLS · Sports IPTV]" tvg-logo="https://i.postimg.cc/m2sv0bW0/Sony-Sports-1-HD.jpg" group-title="Review - language uncertain" base-name="Sony Sports 1 HD" stream-type="HLS" stream-source="Sports IPTV",Sony Sports 1 HD [HLS · Sports IPTV]
+https://tataplay.slivcdn.com//hls/live/2011747/TEN1HD/master.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Sony Sports 2 HD [HLS · Sports IPTV]" tvg-logo="https://i.postimg.cc/v8rY12Yw/Sony-Sports-2-HD.jpg" group-title="Review - language uncertain" base-name="Sony Sports 2 HD" stream-type="HLS" stream-source="Sports IPTV",Sony Sports 2 HD [HLS · Sports IPTV]
+https://tataplay.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Sony Sports 3 HD [HLS · Sports IPTV]" tvg-logo="https://i.postimg.cc/3xXCW92d/Sony-Sports-3-HD.jpg" group-title="Review - language uncertain" base-name="Sony Sports 3 HD" stream-type="HLS" stream-source="Sports IPTV",Sony Sports 3 HD [HLS · Sports IPTV]
+https://tataplay.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Sony Sports 4 HD [HLS · Sports IPTV]" tvg-logo="https://i.postimg.cc/7YH1WSzz/Sony-Sports-4-HD.jpg" group-title="Review - language uncertain" base-name="Sony Sports 4 HD" stream-type="HLS" stream-source="Sports IPTV",Sony Sports 4 HD [HLS · Sports IPTV]
+https://tataplay.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Sony Sports 5 HD [HLS · Sports IPTV]" tvg-logo="https://i.ibb.co.com/8gykwqxf/Sony-Sports-5-HD.jpg" group-title="Review - language uncertain" base-name="Sony Sports 5 HD" stream-type="HLS" stream-source="Sports IPTV",Sony Sports 5 HD [HLS · Sports IPTV]
+https://tataplay.slivcdn.com/hls/live/2020593/SONYSIXHD/master.m3u8
+
 #EXTINF:-1 tvg-id="SonySportsTen3Hindi.in@SD" tvg-name="Sony Sports Ten 3 [HLS · Sports IPTV]" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-3-hindi.png" group-title="Review - language uncertain" base-name="Sony Sports Ten 3" stream-type="HLS" stream-source="Sports IPTV",Sony Sports Ten 3 [HLS · Sports IPTV]
 https://r2.amml.in/sony-ten-3-hd/live.m3u8
 
@@ -171,7 +186,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1389
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2904732c8fb55ebeaa0f59316916997e:f69101b71872dcfb2cd1987d3773c0f4,82dc7db814ef5165a3d93102f40a5142:f767c4c59fbfeaf84754994a0ed5dc8b
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1798589278~exp=1798610878~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=1f3aa204378b481869128fbf9d37b0e122076f91adc733275a3f49c704320d8f
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1798623075~exp=1798644675~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=e0513efcdf3ce4deee177ab2251d7e09f9c75c21d56d15e87d50ff1952fb6b6f
 
 #EXTINF:-1 tvg-id="1389" tvg-name="Star Sports 3 [DASH · ClearKey · JioTV+ 28]" tvg-logo="https://img.media.jio.com/tvpimages/78/2/302117_1749666092192_l_medium.jpg" group-title="Review - language uncertain" base-name="Star Sports 3" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 28",Star Sports 3 [DASH · ClearKey · JioTV+ 28]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -179,11 +194,8 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdn
 #KODIPROP:inputstream=inputstream.adaptive
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd
 
-#EXTINF:-1 tvg-id="1717370" tvg-name="Star Sports 3 Digital [ClearKey · JioTV+ 16]" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/259a7f7956c1436fb09ce89b3f09b890/version/0/width/300/height/300/" group-title="Review - language uncertain" base-name="Star Sports 3 Digital" stream-drm="ClearKey" stream-source="JioTV+ 16",Star Sports 3 Digital [ClearKey · JioTV+ 16]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd|Cookie="hdntl=exp=1798616632~acl=%2f*~id=145062d618d2b5cf941a87d766848415~data=hdntl~hmac=f7ba514f9c6c3c806719bb28f9c1966c8f97ccd8d5b916e47b70e4c205a4576f"
+#EXTINF:-1 tvg-id="" tvg-name="TenSports [Sports IPTV]" tvg-logo="https://wapka-img.zuna.id/785a58ff.png" group-title="Review - language uncertain" base-name="TenSports" stream-source="Sports IPTV",TenSports [Sports IPTV]
+https://cdn.dadocric.st/embed2.php?id=tensp
 
 #EXTINF:-1 tvg-id="" tvg-name="Windward Islands Volcanoes vs Guyana Harpy Eagles [HLS · JioTV+]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-Test_web.jpg" group-title="Review - language uncertain" base-name="Windward Islands Volcanoes vs Guyana Harpy Eagles" stream-type="HLS" stream-source="JioTV+",Windward Islands Volcanoes vs Guyana Harpy Eagles [HLS · JioTV+]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
