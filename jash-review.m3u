@@ -1,12 +1,8 @@
 #EXTM3U
 #PLAYLIST:JaSH - Tamil channels, Tamil/English sports and Bigg Boss Tamil - review queue
 #NOTE:Not part of the main feed: sports rows without a verifiable Tamil/English label.
-#GENERATED:2026-12-31T17:55:53.900Z
-#ENTRIES:32
-
-#EXTINF:-1 tvg-id="4251006" tvg-name="Al Ittihad Vs Al Taawoun Fc [HLS · Fancode 5]" tvg-logo="" group-title="Review - language uncertain" base-name="Al Ittihad Vs Al Taawoun Fc" stream-type="HLS" stream-source="Fancode 5",Al Ittihad Vs Al Taawoun Fc [HLS · Fancode 5]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-https://in-mc-vod.fancode.com/mumbai/4251006_english_hls_e0cbd2ea1946156_1ta-di_h264/index.m3u8
+#GENERATED:2026-12-31T23:40:14.081Z
+#ENTRIES:31
 
 #EXTINF:-1 tvg-id="" tvg-name="Athletic Club vs CA Osasuna [HLS · JioTV+]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/131151_5427_ATH_OSN_FC-Web.png" group-title="Review - language uncertain" base-name="Athletic Club vs CA Osasuna" stream-type="HLS" stream-source="JioTV+",Athletic Club vs CA Osasuna [HLS · JioTV+]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -145,7 +141,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1389
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2904732c8fb55ebeaa0f59316916997e:f69101b71872dcfb2cd1987d3773c0f4,82dc7db814ef5165a3d93102f40a5142:f767c4c59fbfeaf84754994a0ed5dc8b
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1798731249~exp=1798752849~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=ed7711d8146767bae763cac3f8bad045056179249f594ab6c97923f37b8eba73
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1798752687~exp=1798774287~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=ff6d6b529cf3be0c304d88785d0ae75f8bb783a4aaf9e4fd8f544d682fb8d83e
 
 #EXTINF:-1 tvg-id="1389" tvg-name="Star Sports 3 [DASH · ClearKey · JioTV+ 28]" tvg-logo="https://img.media.jio.com/tvpimages/78/2/302117_1749666092192_l_medium.jpg" group-title="Review - language uncertain" base-name="Star Sports 3" stream-type="DASH" stream-drm="ClearKey" stream-source="JioTV+ 28",Star Sports 3 [DASH · ClearKey · JioTV+ 28]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
