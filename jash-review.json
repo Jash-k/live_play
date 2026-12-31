@@ -1,5 +1,15 @@
 [
   {
+    "name": "Al Ittihad Vs Al Taawoun Fc",
+    "family": "FanCode",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "fancode_five",
+      "label": "Fancode 5 (fancode_five)",
+      "origin": "index"
+    }
+  },
+  {
     "name": "Athletic Club vs CA Osasuna",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -74,16 +84,6 @@
     "family": "Sony Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "jiotv_32",
-      "label": "JioTV+ 32 (jiotv_32)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Sony LIV Sports 1",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
       "key": "siddxelce_jtv1mpd",
       "label": "SIDDXELCE/JTV1MPD",
       "origin": "static"
@@ -100,12 +100,12 @@
     }
   },
   {
-    "name": "Sony LIV Sports 2",
+    "name": "Sony LIV Sports 1",
     "family": "Sony Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "jiotv_32",
-      "label": "JioTV+ 32 (jiotv_32)",
+      "key": "jiotv_24",
+      "label": "JioTV+ 24 (jiotv_24)",
       "origin": "index"
     }
   },
@@ -134,16 +134,6 @@
     "family": "Sony Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "jiotv_32",
-      "label": "JioTV+ 32 (jiotv_32)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Sony LIV Sports 3",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
       "key": "siddxelce_jtv1mpd",
       "label": "SIDDXELCE/JTV1MPD",
       "origin": "static"
@@ -156,16 +146,6 @@
     "source": {
       "key": "jiotv_28",
       "label": "JioTV+ 28 (jiotv_28)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Sony LIV Sports 5",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "jiotv_32",
-      "label": "JioTV+ 32 (jiotv_32)",
       "origin": "index"
     }
   },
@@ -187,56 +167,6 @@
       "key": "jiotv_28",
       "label": "JioTV+ 28 (jiotv_28)",
       "origin": "index"
-    }
-  },
-  {
-    "name": "Sony Sports 1 HD",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
-    }
-  },
-  {
-    "name": "Sony Sports 2 HD",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
-    }
-  },
-  {
-    "name": "Sony Sports 3 HD",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
-    }
-  },
-  {
-    "name": "Sony Sports 4 HD",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
-    }
-  },
-  {
-    "name": "Sony Sports 5 HD",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
     }
   },
   {
@@ -377,16 +307,6 @@
       "key": "jiotv_16",
       "label": "JioTV+ 16 (jiotv_16)",
       "origin": "index"
-    }
-  },
-  {
-    "name": "TenSports",
-    "family": "Ten Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
     }
   },
   {
