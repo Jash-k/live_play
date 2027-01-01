@@ -1,16 +1,16 @@
 # Current curated feed
 
-Generated 2027-01-01T07:02:54.077Z by `scripts/curate-live.mjs` — do not edit by hand.
+Generated 2027-01-01T16:45:06.557Z by `scripts/curate-live.mjs` — do not edit by hand.
 
-764 stream options in `jash-live.m3u`: 676 Tamil channels, 0 Bigg Boss Tamil, 88 sports feeds.
-38 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
-764 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
+762 stream options in `jash-live.m3u`: 675 Tamil channels, 0 Bigg Boss Tamil, 87 sports feeds.
+41 further stream options are parked in `jash-review.m3u` because upstream states no Tamil/English language.
+762 of those streams are also published in `jash-by-source.m3u`, filed under the 19 sources that supplied them.
 
 | Group | Streams |
 |---|---:|
 | Tamil - Entertainment | 182 |
 | Tamil - News | 58 |
-| Tamil - Movies | 51 |
+| Tamil - Movies | 50 |
 | Tamil - Music | 42 |
 | Tamil - Kids | 30 |
 | Tamil - Comedy | 8 |
@@ -23,7 +23,7 @@ Generated 2027-01-01T07:02:54.077Z by `scripts/curate-live.mjs` — do not edit 
 | Sports - Sony Sports - Tamil | 6 |
 | Sports - Sony Sports - English | 30 |
 | Sports - FanCode - English | 4 |
-| Sports - Willow - English | 8 |
+| Sports - Willow - English | 7 |
 | Sports - Ten Sports - English | 5 |
 | Sports - DD Sports - Tamil | 2 |
 | Sports - Sports18 - English | 4 |
@@ -33,7 +33,7 @@ Generated 2027-01-01T07:02:54.077Z by `scripts/curate-live.mjs` — do not edit 
 | Source | Streams |
 |---|---:|
 | TWC Tamil | 213 |
-| Tamil World | 115 |
+| Tamil World | 114 |
 | JTV DRM | 98 |
 | JioTV+ 16 | 93 |
 | JioTV+ 28 | 70 |
@@ -41,7 +41,7 @@ Generated 2027-01-01T07:02:54.077Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ 24 | 34 |
 | SmartIPTV Jio | 29 |
 | Pavish TV | 15 |
-| Sports IPTV | 15 |
+| Sports IPTV | 14 |
 | Special | 10 |
 | Jo/Zoh2 | 6 |
 | Sportlink-wtf/Sports | 6 |
@@ -300,7 +300,7 @@ Generated 2027-01-01T07:02:54.077Z by `scripts/curate-live.mjs` — do not edit 
 - Thanthi TV (396p) [HLS · Special]
 - Thanthi TV (576p) [HLS · Tamil World]
 
-### Tamil - Movies (51)
+### Tamil - Movies (50)
 
 - J Movies [DASH · ClearKey · JTV DRM]
 - J Movies [DASH · ClearKey · JioTV+ 16]
@@ -319,7 +319,6 @@ Generated 2027-01-01T07:02:54.077Z by `scripts/curate-live.mjs` — do not edit 
 - KTV HD [DASH · ClearKey · JioTV+ 16]
 - KTV News (1080p) [HLS · Tamil World]
 - KTV Sport [HLS · Sports IPTV]
-- KTV Sport [HLS · Sports IPTV] (2)
 - KTV Sport (1080p) [HLS · Tamil World]
 - KTV Sport Plus [HLS · Sports IPTV]
 - KTV Sport Plus (1080p) [HLS · Tamil World]
@@ -844,9 +843,8 @@ Generated 2027-01-01T07:02:54.077Z by `scripts/curate-live.mjs` — do not edit 
 - FANCODE 2 [DASH · ClearKey · Sportlink-wtf/Sports]
 - FANCODE 2 [DASH · ClearKey · JioTV+ 16]
 
-### Sports - Willow - English (8)
+### Sports - Willow - English (7)
 
-- Willow (720p) [HLS · Tamil World]
 - WILLOW CRICKET HD [HLS · Special]
 - Willow HD (2) [Sports IPTV]
 - WILLOW SPORTS [DASH · Sportlink-wtf/Sports]
@@ -879,13 +877,13 @@ Generated 2027-01-01T07:02:54.077Z by `scripts/curate-live.mjs` — do not edit 
 
 | Source | Kind | Entries used |
 |---|---|---:|
-| snwebdev211-jpg/Tamil-World-IPTV | static | 115 |
+| snwebdev211-jpg/Tamil-World-IPTV | static | 114 |
 | arunnivas85/IPTV-Tamil | static | 213 |
 | SIDDXELCE/JTV1MPD | static | 104 |
 | amazeyourself/tamil-local-iptv | static | 45 |
 | Vishvakumar/pavish-family-tv | static | 15 |
 | 3DFM07/smartiptv-api-JioTv.m3u8 | static | 33 |
-| iqbal8846/sports-iptv | static | 22 |
+| iqbal8846/sports-iptv | static | 21 |
 | kirubanandem/iptv_playlist | static | 2 |
 | maybetv/Jo/Zoh2.m3u | github | 6 |
 | maybetv/Jo/Zoh.m3u | github | 4 |
@@ -898,7 +896,7 @@ Generated 2027-01-01T07:02:54.077Z by `scripts/curate-live.mjs` — do not edit 
 | JioTV+ (jiotv) | discovered | 8 |
 | JioTV+ 24 (jiotv_24) | discovered | 35 |
 | SonyLIV 3 (sonyliv_three) | discovered | 1 |
-| Fancode 5 (fancode_five) | discovered | 1 |
+| Fancode 5 (fancode_five) | discovered | 4 |
 
 Sources that returned nothing this run: 19 of 63. See `jash-live.stats.json`.
 
