@@ -1,25 +1,5 @@
 [
   {
-    "name": "Accrington Stanley Vs Shrewsbury Town",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Al Nassr Fc Vs Al Hilal Sfc",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
-      "origin": "index"
-    }
-  },
-  {
     "name": "Athletic Club vs CA Osasuna",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -86,16 +66,6 @@
     "source": {
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Seven Rings Vs Blue Star",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   },
@@ -187,56 +157,6 @@
       "key": "jiotv_28",
       "label": "JioTV+ 28 (jiotv_28)",
       "origin": "index"
-    }
-  },
-  {
-    "name": "Sony Sports 1 HD",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
-    }
-  },
-  {
-    "name": "Sony Sports 2 HD",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
-    }
-  },
-  {
-    "name": "Sony Sports 3 HD",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
-    }
-  },
-  {
-    "name": "Sony Sports 4 HD",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
-    }
-  },
-  {
-    "name": "Sony Sports 5 HD",
-    "family": "Sony Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
     }
   },
   {
@@ -344,9 +264,9 @@
     "family": "Star Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "siddxelce_jtv1mpd",
-      "label": "SIDDXELCE/JTV1MPD",
-      "origin": "static"
+      "key": "maybetv_Jo__Zoh2.m3u",
+      "label": "maybetv/Jo/Zoh2.m3u",
+      "origin": "github"
     }
   },
   {
@@ -354,9 +274,9 @@
     "family": "Star Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "jiotv_16",
-      "label": "JioTV+ 16 (jiotv_16)",
-      "origin": "index"
+      "key": "siddxelce_jtv1mpd",
+      "label": "SIDDXELCE/JTV1MPD",
+      "origin": "static"
     }
   },
   {
@@ -380,32 +300,12 @@
     }
   },
   {
-    "name": "TenSports",
-    "family": "Ten Sports",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "iqbal8846_sports-iptv",
-      "label": "iqbal8846/sports-iptv",
-      "origin": "static"
-    }
-  },
-  {
     "name": "Windward Islands Volcanoes vs Guyana Harpy Eagles",
     "family": "FanCode",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
       "key": "jiotv",
       "label": "JioTV+ (jiotv)",
-      "origin": "index"
-    }
-  },
-  {
-    "name": "Wrexham A.f.c. Vs Bolton Wanderers",
-    "family": "FanCode",
-    "reason": "sports feed without an explicit Tamil/English label",
-    "source": {
-      "key": "fancode_five",
-      "label": "Fancode 5 (fancode_five)",
       "origin": "index"
     }
   }
