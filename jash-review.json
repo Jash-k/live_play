@@ -160,6 +160,56 @@
     }
   },
   {
+    "name": "Sony Sports 1 HD",
+    "family": "Sony Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "iqbal8846_sports-iptv",
+      "label": "iqbal8846/sports-iptv",
+      "origin": "static"
+    }
+  },
+  {
+    "name": "Sony Sports 2 HD",
+    "family": "Sony Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "iqbal8846_sports-iptv",
+      "label": "iqbal8846/sports-iptv",
+      "origin": "static"
+    }
+  },
+  {
+    "name": "Sony Sports 3 HD",
+    "family": "Sony Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "iqbal8846_sports-iptv",
+      "label": "iqbal8846/sports-iptv",
+      "origin": "static"
+    }
+  },
+  {
+    "name": "Sony Sports 4 HD",
+    "family": "Sony Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "iqbal8846_sports-iptv",
+      "label": "iqbal8846/sports-iptv",
+      "origin": "static"
+    }
+  },
+  {
+    "name": "Sony Sports 5 HD",
+    "family": "Sony Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "iqbal8846_sports-iptv",
+      "label": "iqbal8846/sports-iptv",
+      "origin": "static"
+    }
+  },
+  {
     "name": "Sony Sports Ten 3",
     "family": "Sony Sports",
     "reason": "sports feed without an explicit Tamil/English label",
@@ -264,9 +314,9 @@
     "family": "Star Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "maybetv_Jo__Zoh2.m3u",
-      "label": "maybetv/Jo/Zoh2.m3u",
-      "origin": "github"
+      "key": "siddxelce_jtv1mpd",
+      "label": "SIDDXELCE/JTV1MPD",
+      "origin": "static"
     }
   },
   {
@@ -274,9 +324,9 @@
     "family": "Star Sports",
     "reason": "sports feed without an explicit Tamil/English label",
     "source": {
-      "key": "siddxelce_jtv1mpd",
-      "label": "SIDDXELCE/JTV1MPD",
-      "origin": "static"
+      "key": "jiotv_16",
+      "label": "JioTV+ 16 (jiotv_16)",
+      "origin": "index"
     }
   },
   {
@@ -297,6 +347,16 @@
       "key": "jiotv_16",
       "label": "JioTV+ 16 (jiotv_16)",
       "origin": "index"
+    }
+  },
+  {
+    "name": "TenSports",
+    "family": "Ten Sports",
+    "reason": "sports feed without an explicit Tamil/English label",
+    "source": {
+      "key": "iqbal8846_sports-iptv",
+      "label": "iqbal8846/sports-iptv",
+      "origin": "static"
     }
   },
   {
